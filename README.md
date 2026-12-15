@@ -133,3 +133,10 @@ The first milestone is automated astronomical data generation. The next mileston
 
 SVM is designed for long-term maintenance, but no GitHub Actions schedule can promise exact-minute delivery or lifelong uptime. Scheduled runs can be delayed or disabled by GitHub inactivity policies; keep the repository active, monitor Actions, and test the Discord connection. The bot's actual delivery also depends on valid Discord credentials, channel permissions, GitHub availability and a functioning Discord service. A manual workflow dispatch in TEST_MODE sends only a connection-test message, not calendar announcements.
 
+
+## Daily Tiruppāvai posting
+
+For the 2026–27 season, the bot maps the 30 pāsurams in order to the configured 30-day Dhanurmasam window (16 December 2026–14 January 2027). Each daily Discord post links directly to the corresponding original-text page and its explanation on Ramanuja Dasa; SVM does not rehost or alter the Tamil text. The daily post has its own date-based ledger key, so a rerun will not send it twice. The 30-day date mapping is a bot configuration and should be checked against the local temple's published recitation schedule before reuse in another year.
+
+Source for the sequence and pāsuram titles: https://www.ramanujadasa.com/en/texts/tiruppavai/
+TTD's published Dhanurmasam notice confirms the seasonal Tiruppāvai recitation at Tirumala; local temple recitation dates may differ: https://news.tirumala.org/significance-of-andal-sri-godai-tiruppavai-pasura-parayanam-_-%E0%B0%A4%E0%B0%BF%E0%B0%B0%E0%B1%81%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B0%BE%E0%B0%B5%E0%B1%88-%E0%B0%AA%E0%B0%BE%E0%B0%B6%E0%B1%81%E0%B0%B0/
