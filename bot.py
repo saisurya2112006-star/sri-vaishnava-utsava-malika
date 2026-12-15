@@ -28,7 +28,8 @@ def render(item):
     lines=["🌸 **Śrī Vaiṣṇava Utsava Mālikā**","📅 **Today's observance**",f"🙏 **{item['canonical_name']}**"]
     if len(item["titles"])>1: lines.append("**Also listed as:** "+"; ".join(item["titles"]))
     if item["categories"]: lines.append("**Category:** "+" / ".join(item["categories"]))
-    if item["details"]: lines.extend(item["details"])
+    if item["details"]:
+        lines.extend("• "+str(detail) for detail in item["details"])
     lines.append("**Calendar source(s):**");lines.extend("• "+s for s in item["sources"])
     lines.append("\n*Śrīmate Rāmānujāya Namaḥ*");return "\n".join(lines)
 async def main():
