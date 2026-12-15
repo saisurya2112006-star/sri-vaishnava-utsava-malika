@@ -12,8 +12,8 @@ class LegacyCalendarSafetyTests(unittest.TestCase):
         cls.events=cls.payload["events"]
 
     def test_all_legacy_records_are_present_and_unverified(self):
-        self.assertEqual(len(self.events),55)
-        self.assertGreaterEqual(sum(e["review_status"]=="verified" for e in self.events),14)
+        self.assertEqual(len(self.events),59)
+        self.assertGreaterEqual(sum(e["review_status"]=="verified" for e in self.events),17)
         pending=[e for e in self.events if e["review_status"]=="needs_review"]
         self.assertTrue(all(e["identity_status"]=="needs_review" for e in pending))
         self.assertTrue(all(e["verification"]["status"]=="pending" for e in pending))
@@ -31,7 +31,7 @@ class LegacyCalendarSafetyTests(unittest.TestCase):
 
     def test_verified_records_have_complete_audit(self):
         approved=[e for e in self.events if e["review_status"]=="verified"]
-        self.assertGreaterEqual(len(approved),14)
+        self.assertGreaterEqual(len(approved),17)
         for event in approved:
             self.assertTrue(event["source_url"])
             self.assertEqual(event["verification"]["status"],"verified")
