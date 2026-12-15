@@ -10,7 +10,7 @@ class PanchangaConfigurationTests(unittest.TestCase):
         ids=[x["id"] for x in config["locations"]]
         self.assertEqual(len(ids),len(set(ids)))
         self.assertIn("tirupati",ids)
-        self.assertIn("ahobilam",ids)
+        self.assertNotIn("ahobilam",ids)
         self.assertIn("bhadrachalam",ids)
         for loc in config["locations"]:
             self.assertTrue(-90 <= loc["latitude"] <= 90)
