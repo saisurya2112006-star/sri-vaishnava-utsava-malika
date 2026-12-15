@@ -9,12 +9,48 @@
   ],
   "events": [
     {
+      "date": "2026-12-09",
+      "title": "Commencement of Adhyayanotsavams at Śrī Venkateśvara Temple",
+      "canonical_name": "Commencement of Adhyayanotsavams at Śrī Venkateśvara Temple",
+      "name_variants": [
+        "Commencement of Adhyayanotsavams at Śrī Venkateśvara Temple"
+      ],
+      "category": "Temple utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "TTD lists the commencement of Adhyayanotsavams at the Śrī Venkateśvara Temple on 9 December 2026.",
+      "source": "TTD official December 2026 religious-events notice, 30 November 2026 — https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
+      "source_label": "TTD official December 2026 religious-events notice, 30 November 2026",
+      "source_url": "https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
+      "source_year": "2026",
+      "authority": "Tirumala Tirupati Devasthanams (TTD)",
+      "source_region": "Tirumala, Andhra Pradesh",
+      "event_id": "svm-ttd-adhyayanotsavam-start-2026",
+      "claim_id": "claim-ttd-adhyayanotsavam-start-2026-12-09",
+      "date_basis": "source_published_civil_date",
+      "region": "Tirumala, Andhra Pradesh",
+      "identity_status": "verified",
+      "announcement_group_id": null,
+      "review_status": "verified",
+      "verification": {
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
       "date": "2026-12-16",
       "title": "Dhanurmasam Commencement",
       "category": "Dhanurmasam",
-      "details": "Dhanurmasam begins at 7:04 PM in Tirumala. Āṇḍāḷ Godā Devī's Tiruppāvai observance is associated with this sacred month.",
+      "details": "TTD states Dhanurmasam begins in Tirumala at 7:04 PM on 16 December 2026.",
       "source": "TTD official announcement, 11 December 2026 — https://news.tirumala.org/dhanurmasam-to-commence-from-december-16/",
-      "event_id": "svm-event-0b1c48b3",
+      "event_id": "svm-ttd-dhanurmasam-2026",
       "canonical_name": "Dhanurmasam Commencement",
       "name_variants": [
         "Dhanurmasam Commencement"
@@ -22,25 +58,25 @@
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-6459ce3f",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
       "event_type": "Seasonal observance",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/dhanurmasam-to-commence-from-december-16/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 11 December 2026",
+      "source_year": "2026",
+      "source_label": "TTD official press release, 11 December 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
@@ -48,9 +84,9 @@
       "date": "2026-12-17",
       "title": "Commencement of Daily Āṇḍāḷ Tiruppāvai Recitation",
       "category": "Tiruppāvai",
-      "details": "TTD states that Tiruppāvai recitation replaces Suprabhātam from 17 December through 14 January 2027. This is the first day of the daily recitation, not Āṇḍāḷ's Thirunakṣatram.",
+      "details": "TTD states Tiruppāvai replaces Suprabhātam from 17 December 2026 through 14 January 2027. This is the start of the daily recitation, not Āṇḍāḷ's Thirunakṣatram.",
       "source": "TTD official announcement, 11 December 2026 — https://news.tirumala.org/dhanurmasam-to-commence-from-december-16/",
-      "event_id": "svm-event-90112c58",
+      "event_id": "svm-ttd-tiruppavai-start-2026",
       "canonical_name": "Commencement of Daily Āṇḍāḷ Tiruppāvai Recitation",
       "name_variants": [
         "Commencement of Daily Āṇḍāḷ Tiruppāvai Recitation"
@@ -58,25 +94,25 @@
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-542ff014",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
       "event_type": "Daily recitation observance",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/dhanurmasam-to-commence-from-december-16/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 11 December 2026",
+      "source_year": "2026",
+      "source_label": "TTD official press release, 11 December 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
@@ -84,9 +120,9 @@
       "date": "2026-12-19",
       "title": "Chinna Sattumora at Śrī Venkateśvara Temple",
       "category": "Temple observance",
-      "details": "A scheduled Śrīvāri temple observance in Tirumala.",
+      "details": "TTD lists Chinna Sattumora at the Śrī Venkateśvara Temple on 19 December 2026.",
       "source": "TTD official announcement, 30 November 2026 — https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
-      "event_id": "svm-event-12235404",
+      "event_id": "svm-ttd-chinna-sattumora-2026",
       "canonical_name": "Chinna Sattumora at Śrī Venkateśvara Temple",
       "name_variants": [
         "Chinna Sattumora at Śrī Venkateśvara Temple"
@@ -94,25 +130,25 @@
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-ce6f4b7a",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
       "event_type": "Temple observance",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 30 November 2026",
+      "source_year": "2026",
+      "source_label": "TTD official December 2026 religious-events notice, 30 November 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
@@ -153,38 +189,74 @@
       "correction_history": []
     },
     {
+      "date": "2026-12-21",
+      "title": "Śrī Swāmi Tīrtha Mukkōṭi and Cakrasnānam at Tirumala",
+      "canonical_name": "Śrī Swāmi Tīrtha Mukkōṭi and Cakrasnānam at Tirumala",
+      "name_variants": [
+        "Śrī Swāmi Tīrtha Mukkōṭi and Cakrasnānam at Tirumala"
+      ],
+      "category": "Temple observance",
+      "event_type": "Temple observance",
+      "details": "TTD lists Śrī Swāmi Tīrtha Mukkōṭi and Cakrasnānam at Tirumala on 21 December 2026. This is recorded as a distinct named temple observance, not as an Ekadashi or Dwadashi notice.",
+      "source": "TTD official December 2026 religious-events notice, 30 November 2026 — https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
+      "source_label": "TTD official December 2026 religious-events notice, 30 November 2026",
+      "source_url": "https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
+      "source_year": "2026",
+      "authority": "Tirumala Tirupati Devasthanams (TTD)",
+      "source_region": "Tirumala, Andhra Pradesh",
+      "event_id": "svm-ttd-teertha-mukkoti-chakrasnanam-2026",
+      "claim_id": "claim-ttd-teertha-mukkoti-chakrasnanam-2026-12-21",
+      "date_basis": "source_published_civil_date",
+      "region": "Tirumala, Andhra Pradesh",
+      "identity_status": "verified",
+      "announcement_group_id": null,
+      "review_status": "verified",
+      "verification": {
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
       "date": "2026-12-22",
       "title": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "category": "Temple utsavam",
-      "details": "The ten-day Vaikuṇṭha Dvāra Darśanam at Tirumala continues. This entry covers the temple observance after the Ekādaśī and Dvādaśī dates, which are excluded from this bot.",
+      "details": "TTD schedules the ten-day Vaikuṇṭha Dvāra Darśanam from 20 to 29 December 2026. This dated entry records the observance on this civil date; 20 and 21 December are not entered here because the separate Ekadashi/Dwadashi bot handles those dates.",
       "source": "TTD official announcement, 10 December 2026 — https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "event_id": "svm-event-a536b93c",
-      "canonical_name": "Vaikuṇṭha Dvāra Darśanam",
+      "event_id": "svm-ttd-vaikuntha-dwara-2026",
+      "canonical_name": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "name_variants": [
         "Vaikuṇṭha Dvāra Darśanam — continuing"
       ],
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-71dec8c7",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
       "event_type": "Temple Utsavam",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 10 December 2026",
+      "source_year": "2026",
+      "source_label": "TTD official press release, 10 December 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
@@ -192,35 +264,35 @@
       "date": "2026-12-23",
       "title": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "category": "Temple utsavam",
-      "details": "The ten-day Vaikuṇṭha Dvāra Darśanam at Tirumala continues.",
+      "details": "TTD schedules the ten-day Vaikuṇṭha Dvāra Darśanam from 20 to 29 December 2026. This dated entry records the observance on this civil date; 20 and 21 December are not entered here because the separate Ekadashi/Dwadashi bot handles those dates.",
       "source": "TTD official announcement, 10 December 2026 — https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "event_id": "svm-event-ad24ec01",
-      "canonical_name": "Vaikuṇṭha Dvāra Darśanam",
+      "event_id": "svm-ttd-vaikuntha-dwara-2026",
+      "canonical_name": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "name_variants": [
         "Vaikuṇṭha Dvāra Darśanam — continuing"
       ],
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-fe641454",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
       "event_type": "Temple Utsavam",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 10 December 2026",
+      "source_year": "2026",
+      "source_label": "TTD official press release, 10 December 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
@@ -228,35 +300,35 @@
       "date": "2026-12-24",
       "title": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "category": "Temple utsavam",
-      "details": "The ten-day Vaikuṇṭha Dvāra Darśanam at Tirumala continues.",
+      "details": "TTD schedules the ten-day Vaikuṇṭha Dvāra Darśanam from 20 to 29 December 2026. This dated entry records the observance on this civil date; 20 and 21 December are not entered here because the separate Ekadashi/Dwadashi bot handles those dates.",
       "source": "TTD official announcement, 10 December 2026 — https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "event_id": "svm-event-42c273af",
-      "canonical_name": "Vaikuṇṭha Dvāra Darśanam",
+      "event_id": "svm-ttd-vaikuntha-dwara-2026",
+      "canonical_name": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "name_variants": [
         "Vaikuṇṭha Dvāra Darśanam — continuing"
       ],
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-64ed3865",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
       "event_type": "Temple Utsavam",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 10 December 2026",
+      "source_year": "2026",
+      "source_label": "TTD official press release, 10 December 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
@@ -264,9 +336,9 @@
       "date": "2026-12-25",
       "title": "Pranaya Kalaha Mahotsavam at Śrī Venkateśvara Temple",
       "category": "Temple utsavam",
-      "details": "A scheduled festival observance at Tirumala.",
+      "details": "TTD lists Pranaya Kalaha Mahotsavam on 25 December 2026.",
       "source": "TTD official announcement, 30 November 2026 — https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
-      "event_id": "svm-event-609d33f2",
+      "event_id": "svm-ttd-pranaya-kalaha-2026",
       "canonical_name": "Pranaya Kalaha Mahotsavam at Śrī Venkateśvara Temple",
       "name_variants": [
         "Pranaya Kalaha Mahotsavam at Śrī Venkateśvara Temple"
@@ -274,25 +346,25 @@
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-e809aeec",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
       "event_type": "Temple Utsavam",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 30 November 2026",
+      "source_year": "2026",
+      "source_label": "TTD official December 2026 religious-events notice, 30 November 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
@@ -300,35 +372,35 @@
       "date": "2026-12-26",
       "title": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "category": "Temple utsavam",
-      "details": "The ten-day Vaikuṇṭha Dvāra Darśanam at Tirumala continues.",
+      "details": "TTD schedules the ten-day Vaikuṇṭha Dvāra Darśanam from 20 to 29 December 2026. This dated entry records the observance on this civil date; 20 and 21 December are not entered here because the separate Ekadashi/Dwadashi bot handles those dates.",
       "source": "TTD official announcement, 10 December 2026 — https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "event_id": "svm-event-d89ea4c9",
-      "canonical_name": "Vaikuṇṭha Dvāra Darśanam",
+      "event_id": "svm-ttd-vaikuntha-dwara-2026",
+      "canonical_name": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "name_variants": [
         "Vaikuṇṭha Dvāra Darśanam — continuing"
       ],
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-7b02dcd3",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
       "event_type": "Temple Utsavam",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 10 December 2026",
+      "source_year": "2026",
+      "source_label": "TTD official press release, 10 December 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
@@ -336,35 +408,35 @@
       "date": "2026-12-27",
       "title": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "category": "Temple utsavam",
-      "details": "The ten-day Vaikuṇṭha Dvāra Darśanam at Tirumala continues.",
+      "details": "TTD schedules the ten-day Vaikuṇṭha Dvāra Darśanam from 20 to 29 December 2026. This dated entry records the observance on this civil date; 20 and 21 December are not entered here because the separate Ekadashi/Dwadashi bot handles those dates.",
       "source": "TTD official announcement, 10 December 2026 — https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "event_id": "svm-event-4b3faa6e",
-      "canonical_name": "Vaikuṇṭha Dvāra Darśanam",
+      "event_id": "svm-ttd-vaikuntha-dwara-2026",
+      "canonical_name": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "name_variants": [
         "Vaikuṇṭha Dvāra Darśanam — continuing"
       ],
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-9bdecdc0",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
       "event_type": "Temple Utsavam",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 10 December 2026",
+      "source_year": "2026",
+      "source_label": "TTD official press release, 10 December 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
@@ -372,71 +444,107 @@
       "date": "2026-12-28",
       "title": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "category": "Temple utsavam",
-      "details": "The ten-day Vaikuṇṭha Dvāra Darśanam at Tirumala continues.",
+      "details": "TTD schedules the ten-day Vaikuṇṭha Dvāra Darśanam from 20 to 29 December 2026. This dated entry records the observance on this civil date; 20 and 21 December are not entered here because the separate Ekadashi/Dwadashi bot handles those dates.",
       "source": "TTD official announcement, 10 December 2026 — https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "event_id": "svm-event-1245bfb3",
-      "canonical_name": "Vaikuṇṭha Dvāra Darśanam",
+      "event_id": "svm-ttd-vaikuntha-dwara-2026",
+      "canonical_name": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "name_variants": [
         "Vaikuṇṭha Dvāra Darśanam — continuing"
       ],
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-83746331",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
       "event_type": "Temple Utsavam",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 10 December 2026",
+      "source_year": "2026",
+      "source_label": "TTD official press release, 10 December 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
     {
       "date": "2026-12-29",
-      "title": "Pedda Sattumora and concluding day of Vaikuṇṭha Dvāra Darśanam",
+      "title": "Concluding Day of Vaikuṇṭha Dvāra Darśanam",
       "category": "Temple utsavam",
-      "details": "TTD lists Pedda Sattumora on this date; the ten-day Vaikuṇṭha Dvāra Darśanam also concludes.",
+      "details": "TTD schedules the ten-day Vaikuṇṭha Dvāra Darśanam from 20 to 29 December 2026. This dated entry records the observance on this civil date; 20 and 21 December are not entered here because the separate Ekadashi/Dwadashi bot handles those dates.",
       "source": "TTD official announcement, 30 November 2026 — https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
-      "event_id": "svm-event-549d27e2",
-      "canonical_name": "Pedda Sattumora and concluding day of Vaikuṇṭha Dvāra Darśanam",
+      "event_id": "svm-ttd-vaikuntha-dwara-2026",
+      "canonical_name": "Concluding Day of Vaikuṇṭha Dvāra Darśanam",
+      "name_variants": [
+        "Pedda Sattumora and concluding day of Vaikuṇṭha Dvāra Darśanam"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Tirumala, Andhra Pradesh",
+      "claim_id": "claim-ttd-vaikuntha-dwara-2026-12-29",
+      "review_status": "verified",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "verified",
+      "announcement_group_id": null,
+      "event_type": "Temple Utsavam",
+      "authority": "Tirumala Tirupati Devasthanams (TTD)",
+      "source_url": "https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
+      "source_year": "2026",
+      "source_label": "TTD official press release, 10 December 2026",
+      "source_region": "Tirumala, Andhra Pradesh",
+      "verification": {
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
+      },
+      "correction_history": []
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Pedda Sattumora at Śrī Venkateśvara Temple",
+      "category": "Temple observance",
+      "details": "TTD lists Pedda Sattumora at the Śrī Venkateśvara Temple on 29 December 2026.",
+      "source": "TTD official announcement, 30 November 2026 — https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
+      "event_id": "svm-ttd-pedda-sattumora-2026",
+      "canonical_name": "Pedda Sattumora at Śrī Venkateśvara Temple",
       "name_variants": [
         "Pedda Sattumora and concluding day of Vaikuṇṭha Dvāra Darśanam"
       ],
       "date_basis": "source_published_civil_date",
       "region": "Tirumala, Andhra Pradesh",
       "claim_id": "claim-6897217d",
-      "review_status": "needs_review",
+      "review_status": "verified",
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
       },
-      "identity_status": "needs_review",
+      "identity_status": "verified",
       "announcement_group_id": null,
-      "event_type": "Temple Utsavam",
+      "event_type": "Temple observance",
       "authority": "Tirumala Tirupati Devasthanams (TTD)",
       "source_url": "https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
-      "source_year": null,
-      "source_label": "TTD official announcement, 30 November 2026",
+      "source_year": "2026",
+      "source_label": "TTD official December 2026 religious-events notice, 30 November 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
     },
