@@ -36,8 +36,10 @@ def validate_event(event: dict) -> list[str]:
         if parsed.isoformat()!=event.get("date"): errors.append("invalid:date_format_use_YYYY_MM_DD")
     except (TypeError,ValueError): errors.append("invalid:date")
     url=event.get("source_url")
-    if url is not None and (not isinstance(url,str) or urlparse(url).scheme not in {"http","https"} or not urlparse(url).netloc): errors.append("invalid:source_url")
-    elif event.get("review_status")=="verified": errors.append("verified_event_missing_source_url")
+    if url is None:
+        if event.get("review_status")=="verified": errors.append("verified_event_missing_source_url")
+    elif not isinstance(url,str) or urlparse(url).scheme not in {"http","https"} or not urlparse(url).netloc:
+        errors.append("invalid:source_url")
     rel=event.get("relationship")
     if not isinstance(rel,dict) or rel.get("type") not in ALLOWED_RELATIONSHIPS: errors.append("invalid:relationship")
     elif rel.get("type") in {"component","part_of"} and not rel.get("parent_event_id"): errors.append("missing:parent_event_id")
