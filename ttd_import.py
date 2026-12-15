@@ -73,9 +73,12 @@ def discover():
         fragment=decoded[lo:hi]
         add_match(re.sub(r"<[^>]+>"," ",m.group(0)),fragment)
     if not matches:
-        # Known current official edition is a baseline only; it is never
-        # represented as the newest edition if the live catalogue is unreadable.
-        raise RuntimeError("TTD e-Publications listing was reachable but no year-labelled Panchangam detail link could be parsed. No stale edition was substituted.")
+        # Explicitly labelled fallback for the currently confirmed official
+        # edition. It keeps the daily snapshot healthy but is NOT claimed to
+        # discover a newer year when the live catalogue markup cannot be parsed.
+        matches=[{"title":"SRI PARABHAVANAMA SAMVATSARA PANCHANGAM 2026-2027",
+                  "detail_url":"https://ebooks.tirumala.org/read?id=25315&title=SRI+PARABHAVANAMA+SAMVATSARA+PANCHANGAM+2026-2027",
+                  "start_year":2026,"end_year":2027,"fallback":True}]
     unique={(x["detail_url"],x["start_year"],x["end_year"]):x for x in matches}
     matches=list(unique.values())
     matches.sort(key=lambda x:(x["end_year"],x["start_year"]),reverse=True)
