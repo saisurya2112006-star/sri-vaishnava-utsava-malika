@@ -23,6 +23,8 @@ def normalise_name(value: str) -> str:
     value = re.sub(r"\([^)]*\)", " ", value)
     value = re.sub(r"[^a-z0-9]+", " ", value)
     value = re.sub(r"\b(thirunakshatram|tirunakshatram)\b", " ", value)
+    # Normalise common English transliteration of Sanskrit ś as "sh" vs "s".
+    value = value.replace("sh", "s")
     return " ".join(value.split())
 
 
