@@ -1163,6 +1163,42 @@
       "correction_history": []
     },
     {
+      "date": "2027-05-18",
+      "title": "Śrī Narasiṃha Jayanti — 2027 (Hyderabad Panchangam cross-check)",
+      "canonical_name": "Śrī Narasiṃha Jayanti — 2027 (Hyderabad Panchangam cross-check)",
+      "name_variants": [
+        "Śrī Narasiṃha Jayanti — 2027 (Hyderabad Panchangam cross-check)"
+      ],
+      "category": "Viṣṇu Avatāra Jayanti",
+      "event_type": "Avatara Jayanti",
+      "details": "The Hyderabad 2027 Panchangam lists Narasimha Jayanti on 18 May 2027. This is a regional secondary date claim, not a Maṭham or temple confirmation.",
+      "source": "USA Panchang Hyderabad 2027 daily Panchang and festival list (secondary) — https://usapanchang.com/panchang/2027/Hyderabad/Telangana/India/",
+      "source_label": "USA Panchang Hyderabad 2027 daily Panchang and festival list (secondary)",
+      "source_url": "https://usapanchang.com/panchang/2027/Hyderabad/Telangana/India/",
+      "source_year": "2027",
+      "authority": "Hyderabad regional Panchangam (secondary date calculation)",
+      "source_region": "Hyderabad, Telangana (secondary cross-check)",
+      "event_id": "svm-pending-20270518-060",
+      "claim_id": "claim-svm-pending-20270518-060",
+      "date_basis": "secondary_panchangam_civil_date",
+      "region": "Hyderabad, Telangana (secondary cross-check)",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary Panchangam date only. Awaiting Andhra Pradesh/Sampradaya authority calendar confirmation; not eligible for announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
       "date": "2027-05-20",
       "title": "Nammāḻvār Thirunakṣatram",
       "category": "Āḻvār Thirunakṣatram",
@@ -1595,6 +1631,42 @@
         "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
       },
       "correction_history": []
+    },
+    {
+      "date": "2027-08-25",
+      "title": "Śrī Kṛṣṇa Janmāṣṭamī — Vaiṣṇava observance (2027 Hyderabad cross-check)",
+      "canonical_name": "Śrī Kṛṣṇa Janmāṣṭamī — Vaiṣṇava observance (2027 Hyderabad cross-check)",
+      "name_variants": [
+        "Śrī Kṛṣṇa Janmāṣṭamī — Vaiṣṇava observance (2027 Hyderabad cross-check)"
+      ],
+      "category": "Viṣṇu Avatāra Jayanti",
+      "event_type": "Avatara Jayanti",
+      "details": "The Hyderabad 2027 Panchangam distinguishes Smārta Janmāṣṭamī on 24 August from Vaiṣṇava Janmāṣṭamī on 25 August 2027. The date remains pending local Sampradaya calendar confirmation.",
+      "source": "USA Panchang Hyderabad 2027 daily Panchang and festival list (secondary) — https://usapanchang.com/panchang/2027/Hyderabad/Telangana/India/",
+      "source_label": "USA Panchang Hyderabad 2027 daily Panchang and festival list (secondary)",
+      "source_url": "https://usapanchang.com/panchang/2027/Hyderabad/Telangana/India/",
+      "source_year": "2027",
+      "authority": "Hyderabad regional Panchangam (secondary date calculation)",
+      "source_region": "Hyderabad, Telangana (secondary cross-check)",
+      "event_id": "svm-pending-20270825-061",
+      "claim_id": "claim-svm-pending-20270825-061",
+      "date_basis": "secondary_panchangam_civil_date",
+      "region": "Hyderabad, Telangana (secondary cross-check)",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary Panchangam date only. Awaiting Andhra Pradesh/Sampradaya authority calendar confirmation; not eligible for announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     },
     {
       "date": "2027-09-12",
