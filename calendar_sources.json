@@ -41,8 +41,10 @@
         "Dhanurmasam",
         "Adhyayanotsavam"
       ],
-      "availability": "The official 2026-27 Parabhava Panchangam listing has been identified but its full contents have not yet been extracted. Official TTD press releases have independently verified selected December 2026 Tirumala observances (Adhyayanotsavams commencement, Dhanurmasam, Tiruppavai commencement, Chinna Sattumora, Pranaya Kalaha Mahotsavam, Vaikuntha Dwara Darshanam dates, Pedda Sattumora, and Sri Swami Teertha Mukkoti/Cakrasnanam).",
-      "status": "selected December 2026 observances verified; full annual Panchangam transcription pending"
+      "availability": "Official TTD 2026–27 Telugu Panchangam is publicly listed with a direct PDF download. Full page-by-page transcription and review are pending; selected December 2026 temple observances are independently verified from TTD press releases.",
+      "status": "official 2026-27 Telugu Panchangam located; transcription and review pending",
+      "annual_panchangam_title": "Śrī Parabhavanāma Saṃvatsara Pañcāṅgam 2026–2027",
+      "annual_panchangam_url": "https://ebooks.tirumala.org/downloads/SRI%20PARABHAVANAMA%20SAMVATSARA%20PANCHANGAM%202026-2027.PDF"
     },
     {
       "authority": "Śrī Sītārāmacandra Swāmy Devasthanam, Bhadrachalam",
@@ -133,11 +135,10 @@
     "vishnu_avatar_jayantis": "Partial. Varaha Jayanti remains pending from a secondary Parakāla listing; Rama Navami (15 Apr), Narasimha Jayanti (18 May) and Vaiṣṇava Janmāṣṭamī (25 Aug) 2027 Hyderabad Panchangam claims are added as needs_review. Other avatāra observances and primary calendar validation remain outstanding.",
     "sampradaya_observances": "partial",
     "divya_desam_annual_utsavams": "not yet comprehensively collected",
-    "ttd_annual_calendar": "Selected December 2026 observances verified from official TTD press releases; complete 2026-27 annual Panchangam not yet transcribed.",
+    "ttd_annual_calendar": "Official TTD Parabhavanama Samvatsara Panchangam 2026-2027 is publicly listed in TTD e-Publications (Telugu); full transcription and event-by-event review remain pending.",
     "bhadrachalam_annual_calendar": "Partial source capture only: Adhyayanotsavams programme range, Teppotsavam and Vilasotsavams from a secondary report quoting the temple EO; all remain needs_review pending official notice. 2027 Rama Navami regional date is a Panchangam cross-check, not the temple's 2027 schedule.",
     "daily_tiruppavai": "commencement date entered; the daily 30-pasuram sequence and reminder feature are not implemented",
-    "srirangam_andavan_ashram": "Public 2026-27 monthly calendar identified; not yet comprehensively transcribed.",
-    "ahobila_matham": "Two dated public official website listings captured (25th Thiru Adhyayana Uthsavam, Los Angeles, 18–27 Dec 2026; 100 Tada Uthsavam, Srirangam, 11 Jan 2027). Full annual Ahobila Maṭham calendar remains pending."
+    "srirangam_andavan_ashram": "Public 2026-27 monthly calendar identified; not yet comprehensively transcribed."
   },
   "source_audit_notes": {
     "parakala_official_panchangam": "Official Maṭham page embeds a city-selectable Panchangam for Thirunakṣatrams, utsavams and daily Panchangam. Use the requested Indian city (Warangal/Hyderabad as relevant) and year when checking; preserve city-specific results. Do not promote Mypanchang secondary search snippets alone.",
