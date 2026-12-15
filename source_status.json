@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T10:29:37+00:00",
+  "checked_at_utc": "2026-12-15T10:41:52+00:00",
   "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
   "results": [
     {
@@ -52,14 +52,14 @@
       "labels": [
         "TTD [calendar_url]"
       ],
-      "status": "unreachable",
-      "http_status": null,
-      "final_url": null,
-      "content_type": null,
-      "bytes_sampled": 0,
-      "sha256_sample": null,
-      "title": null,
-      "error": "TimeoutError: The read operation timed out",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://ebooks.tirumala.org/search?key=search&value=PANCHANGAM",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 43724,
+      "sha256_sample": "475794e204a4c2d033fc9f88b3dc0c25b68e7f7ef59d3476a1a7e9a990068809",
+      "title": "Welcome to Tirumala Tirupati Devasthanams | e-Publications",
+      "error": null,
       "content_changed": false
     },
     {
@@ -102,7 +102,7 @@
       "final_url": "https://tirumala.org/",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 229115,
-      "sha256_sample": "87d9146aa5f67a22d3412eb26f239f747cdbc418f34c25477732e088bfa48fd2",
+      "sha256_sample": "cd61eb5061e0cf4df5a75244f69158aa6ba4fcac760b2702886e884259975245",
       "title": "Tirumala Tirupati Devasthanams (Official Website)",
       "error": null,
       "content_changed": true
@@ -132,7 +132,7 @@
       "final_url": "https://www.andavan.org/srivaishnavacalendar/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 158210,
-      "sha256_sample": "2de11adc1c26b393f0cf28a1cfa5d919ed9b15c6edac1fe95997f6cb2e3168af",
+      "sha256_sample": "1f93d6d11fa41bdb03afe1b3193c4effecce6bcf423bdc5063174dbee21a4e92",
       "title": "Srivaishnava Calendar - Srirangam Srimad Andavan Ashramam",
       "error": null,
       "content_changed": true
@@ -147,7 +147,7 @@
       "final_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 117905,
-      "sha256_sample": "556506e35831c21304745a945122ffbc757cf56446a2751c07b3963a0ebc9ef2",
+      "sha256_sample": "5ca7e4f120d7f0f62e1bd3b4248ce083e8dd600351726c37278841586eeafbf8",
       "title": "Bhadrachalam Vaikunta Ekadasi Adhyayanotsavams underway: Kurmavatara darshan today ahead of Dec 20 Uttara Dwara | ఆంధ్రావని",
       "error": null,
       "content_changed": true
