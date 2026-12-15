@@ -90,12 +90,22 @@
       ],
       "availability": "Used for some date calculations; not a substitute for primary Parakala Matham calendar.",
       "status": "secondary cross-check only"
+    },
+    {
+      "authority": "USA Panchang Hyderabad 2027",
+      "type": "secondary regional Panchangam",
+      "url": "https://usapanchang.com/panchang/2027/Hyderabad/Telangana/India/",
+      "coverage": [
+        "Regional 2027 tithi and festival date cross-checks"
+      ],
+      "availability": "Used only as a secondary Hyderabad sunrise-based date cross-check for Rama Navami, Narasimha Jayanti and Vaishnava Janmashtami. Not a substitute for AP or Maṭham/temple calendar.",
+      "status": "secondary cross-check; all imported claims remain needs_review"
     }
   ],
   "coverage_checklist": {
     "all_12_alvars": "All twelve names are represented for 2027, but the dates currently come from secondary regional Panchangams; each date remains needs_review until checked against the relevant Maṭham/temple authority calendar.",
     "major_sri_vaishnava_acharyas": "Partial. Three Parakāla Peethadhipati dates (20 Dec 2026, 11 Jan 2027, 18 Jan 2027) verified against the official Maṭham India date table; the remaining lineage and regional date reconciliation are pending.",
-    "vishnu_avatar_jayantis": "Still incomplete. Varaha Jayanti record remains pending; Śrī Rāma Navamī 2027 regional date added as a secondary Panchangam claim and withheld pending local/authority confirmation. Other avatāra Jayantis require year-specific Panchangam and Sampradaya validation.",
+    "vishnu_avatar_jayantis": "Partial. Varaha Jayanti remains pending from a secondary Parakāla listing; Rama Navami (15 Apr), Narasimha Jayanti (18 May) and Vaiṣṇava Janmāṣṭamī (25 Aug) 2027 Hyderabad Panchangam claims are added as needs_review. Other avatāra observances and primary calendar validation remain outstanding.",
     "sampradaya_observances": "partial",
     "divya_desam_annual_utsavams": "not yet comprehensively collected",
     "ttd_annual_calendar": "Selected December 2026 observances verified from official TTD press releases; complete 2026-27 annual Panchangam not yet transcribed.",
