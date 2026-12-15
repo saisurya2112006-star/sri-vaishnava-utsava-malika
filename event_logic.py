@@ -102,9 +102,12 @@ def select_announcements(events: list[dict], target_date: str) -> list[dict]:
         if key not in grouped:
             grouped[key]={"event_id":event["event_id"],"date":event["date"],"date_basis":event["date_basis"],"region":event["source_region"],"canonical_name":event.get("canonical_name") or event["title"],"titles":[],"categories":[],"details":[],"sources":[],"claim_ids":[],"announcement_group_id":event.get("announcement_group_id"),"relationship":event["relationship"]}
         item=grouped[key]
-        for field,target in (("title","titles"),("category","categories"),("details","details"),("source_label","sources"),("claim_id","claim_ids")):
+        for field,target in (("title","titles"),("category","categories"),("details","details"),("claim_id","claim_ids")):
             value=event.get(field)
             if value and value not in item[target]: item[target].append(value)
+        source_entry=event.get("source_label","")
+        if event.get("source_url"): source_entry += " — " + event["source_url"]
+        if source_entry and source_entry not in item["sources"]: item["sources"].append(source_entry)
     return sorted(grouped.values(),key=lambda x:(x["canonical_name"].casefold(),x["event_id"]))
 
 if __name__=="__main__":
