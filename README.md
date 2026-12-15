@@ -24,6 +24,34 @@ A Discord calendar bot for Śrī Vaiṣṇava observances.
 - `sent_events.json` is the persistent announcement ledger. An event is recorded after Discord accepts its message; later workflow runs skip that event. Workflow runs are serialized to avoid overlapping sends.
 - If an authority publishes a revised date before the event, update the calendar entry deliberately. Do not silently overwrite conflicting dates from another authority.
 
+
+## Event identity and same-day reconciliation
+
+SVM must never identify an event by its display name or civil date alone. A shared date is not evidence that two observances are the same, and different names are not evidence that they are different.
+
+Every calendar record should preserve:
+- `event_id`: stable identity for the underlying observance, only assigned when the identity is supported.
+- `canonical_name`: preferred display-independent name, where established.
+- `name_variants`: source-specific spellings, transliterations, titles, and alternate names.
+- `event_type`: for example, Thirunakshatram, Jayanthi, Utsavam, Seva, or procession.
+- `date` and `date_basis`: civil date plus the relevant tithi, nakshatra, sunrise/location or calendar rule when available.
+- `authority`, `source_url`, `source_year`, and `source_label`: provenance for every date claim.
+- `relationship`: whether a record is an alias of an observance, a component of a larger festival, or a distinct event.
+
+### Reconciliation rules
+1. **Alias / same observance:** Merge records under one `event_id` only when authoritative source context establishes that the names refer to the same observance. Preserve every source's original name and date claim.
+2. **Different observances on one date:** Keep separate `event_id` values and announce both, even if the date, deity, temple, or festival season is shared.
+3. **Festival and components:** Keep a parent festival and its separately meaningful components linked by `parent_event_id`; do not collapse a procession, Kalyanotsavam, or seva into the parent if the source treats it as a distinct observance.
+4. **Conflicting dates:** Keep separate source-specific date claims. Do not resolve a disagreement by majority vote or by choosing a generic Panchangam. Prefer the authority responsible for that observance, and label unresolved differences clearly.
+5. **Uncertain identity:** Do not merge automatically. Mark the records `needs_review` and preserve both until evidence is available.
+6. **Deduplication:** Deduplicate announcements by stable event identity + date claim + source context, not by title alone. An alias from a second source should enrich provenance rather than erase the original record. Distinct events must never be suppressed merely because their titles or dates look similar.
+7. **Corrections:** Retain an audit trail of old and new dates, the source that issued the correction, and when SVM detected it.
+
+### Example
+If two authorities use different names for the same Āḻvār Thirunakṣatram and confirm the same underlying observance, SVM may store both names as variants of one event. If another Ācārya Thirunakṣatram falls on that same date, it remains a second event and receives its own announcement. If a temple lists a procession as part of a Brahmotsavam, it is linked as a component rather than assumed to be a synonym.
+
+The reconciliation engine must prefer **not merging** over an unsupported merge. A false merge can hide a real observance; a temporary duplicate with transparent source labels is safer than losing an event.
+
 ## Setup
 1. Create a Discord bot application and invite it to your server with permission to send messages.
 2. Open **Settings → Secrets and variables → Actions** in this repository.
