@@ -11,8 +11,8 @@ import re
 from datetime import datetime, date
 
 def unescape_ics(value: str) -> str:
-    return (value.replace(r"\\n", "\n").replace(r"\\,", ",")
-            .replace(r"\\;", ";").replace(r"\\\\", "\\"))
+    return (value.replace(r"\n", "\n").replace(r"\,", ",")
+            .replace(r"\;", ";").replace(r"\\", "\\"))
 
 def unfold(text: str) -> list[str]:
     lines=[]
