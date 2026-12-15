@@ -17,7 +17,8 @@ LANDING_URL = "https://www.parakalamatham.org/sri-parakala-swamy-mutt-panchangam
 CITY_PAGES = {
     "warangal": {
         "label": "Warangal, Telangana, India",
-        "url": "https://www.mypanchang.com/parakala?locid=1252948&yr=2027",
+        "url": "https://www.mypanchang.com/parakala?locid=1252948",
+        "fallback_urls": ["https://mypanchang.com/parakala?locid=1252948"],
     }
 }
 OUT = ROOT / "source_candidates" / "parakala.json"
@@ -44,7 +45,13 @@ class Anchors(HTMLParser):
             self.items.append(self.current); self.current=None
 
 def fetch(url):
-    req=Request(url, headers={"User-Agent":UA,"Accept":"text/html"})
+    req=Request(url, headers={
+        "User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept":"text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language":"en-US,en;q=0.9",
+        "Referer":"https://www.parakalamatham.org/sri-parakala-swamy-mutt-panchangam/",
+        "Cache-Control":"no-cache"
+    })
     with urlopen(req, timeout=30) as r:
         body=r.read(5_000_000)
         return body.decode("utf-8","replace"), r.geturl(), r.headers.get("Content-Type","")
@@ -87,9 +94,18 @@ def main():
         raise RuntimeError("Official landing page no longer visibly references Mypanchang; refusing to ingest.")
     pages=[]; all_candidates=[]
     for key,meta in CITY_PAGES.items():
-        html,final_url,ctype=fetch(meta["url"])
-        if "html" not in ctype.lower() and "<html" not in html[:1000].lower():
-            raise RuntimeError(f"Unexpected content type for {meta['url']}: {ctype}")
+        errors=[]
+        urls=[meta["url"],*meta.get("fallback_urls",[])]
+        for candidate_url in urls:
+            try:
+                html,final_url,ctype=fetch(candidate_url)
+                if "html" not in ctype.lower() and "<html" not in html[:1000].lower():
+                    raise RuntimeError(f"Unexpected content type: {ctype}")
+                break
+            except Exception as exc:
+                errors.append(f"{candidate_url}: {type(exc).__name__}: {exc}")
+        else:
+            raise RuntimeError("All configured city-page URLs failed: "+" | ".join(errors))
         candidates=parse_page(html,city_key=key,city_label=meta["label"],page_url=final_url)
         pages.append({"city":key,"label":meta["label"],"requested_url":meta["url"],
                       "final_url":final_url,"sha256":hashlib.sha256(html.encode()).hexdigest(),
