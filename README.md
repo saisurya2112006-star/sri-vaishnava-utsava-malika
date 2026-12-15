@@ -94,3 +94,12 @@ The current event list is only partially populated. It is not yet a complete ann
 - GitHub scheduled workflows are best-effort and may be delayed. Public repositories can have scheduled workflows disabled after 60 days without repository activity. Exact 00:00:00 delivery cannot be guaranteed by GitHub Actions; monitor workflow runs and keep the repository active.
 
 The calendar remains incomplete. Ahobila Maṭham's paid calendar, the full TTD Panchangam, the Bhadrachalam annual schedule, complete Ācārya lineage coverage, all relevant Viṣṇu avatāra Jayanthis, and comprehensive Divya Deśam utsavams still require source acquisition and review. Fourteen selected December 2026 TTD date claims and three Parakāla Maṭham Acharya dates are verified; all other legacy claims remain withheld until their relevant primary calendars are checked.
+
+
+## Source monitoring (availability only)
+
+A weekly GitHub Actions job checks the configured primary and secondary source URLs, records HTTP reachability, final URL, sampled-content fingerprints and detected page changes in `source_status.json`. A changed or unavailable source is a review signal only: the monitor never changes event dates, verifies a festival, or publishes announcements. Human/source-authority review remains required. The monitor also runs when its own configuration changes on `main`.
+
+The Bhadrachalam calendar currently has secondary-reported pending claims for the December 2026 Adhyayanotsavam period, Teppotsavam and Vilasotsavams. The 2027 Śrī Rāma Navamī date has been added as a secondary Hyderabad Panchangam claim. None of these are eligible for Discord announcements until primary temple confirmation.
+
+The annual calendar is not complete: the Ahobila Maṭham paid PDF/ICS has not been obtained; the full TTD Panchangam has not been transcribed; the official Bhadrachalam 2027 programme is not yet available; and the 2027 Āḻvār/Ācārya secondary date lists still need primary-calendar reconciliation.
