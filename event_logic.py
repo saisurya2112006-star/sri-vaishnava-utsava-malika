@@ -1,76 +1,117 @@
-"""Conservative event identity, source-claim and announcement selection logic."""
+"""Conservative event identity, claim validation and announcement selection."""
 from __future__ import annotations
-import hashlib
-import re
+import hashlib,re,unicodedata
 from collections import defaultdict
 from datetime import date
+from urllib.parse import urlparse
 
-EXCLUDED_TERMS = {"ekadashi", "ekādaśī", "dwadashi", "dvādaśī"}
-ALLOWED_REVIEW_STATES = {"verified", "needs_review", "rejected", "superseded"}
+ALLOWED_REVIEW_STATES={"verified","needs_review","rejected","superseded"}
+ALLOWED_IDENTITY_STATES={"verified","needs_review"}
+ALLOWED_RELATIONSHIPS={"standalone","component","part_of"}
 
 def stable_key(*parts: str) -> str:
-    raw = "|".join(str(p).strip() for p in parts)
-    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+    return hashlib.sha256("|".join(str(p).strip() for p in parts).encode("utf-8")).hexdigest()
 
-def validate_event(event: dict) -> list[str]:
-    errors = []
-    for field in ("event_id", "claim_id", "date", "title", "category", "source", "review_status"):
-        if not isinstance(event.get(field), str) or not event[field].strip():
-            errors.append(f"missing_or_invalid:{field}")
-    if event.get("review_status") not in ALLOWED_REVIEW_STATES:
-        errors.append("invalid:review_status")
-    try:
-        parsed_date = date.fromisoformat(event.get("date", ""))
-        if parsed_date.isoformat() != event.get("date"):
-            errors.append("invalid:date_format_use_YYYY_MM_DD")
-    except (TypeError, ValueError):
-        errors.append("invalid:date")
-    rel = event.get("relationship", {"type": "standalone", "parent_event_id": None})
-    if not isinstance(rel, dict) or rel.get("type") not in {"standalone", "component", "part_of"}:
-        errors.append("invalid:relationship")
-    if isinstance(rel, dict) and rel.get("type") in {"component", "part_of"} and not rel.get("parent_event_id"):
-        errors.append("missing:parent_event_id")
-    return errors
+def _normalise(value: str) -> str:
+    value=unicodedata.normalize("NFKD",str(value)).casefold()
+    value="".join(c for c in value if not unicodedata.combining(c))
+    return " ".join(re.sub(r"[^a-z0-9]+"," ",value).split())
 
 def is_excluded(event: dict) -> bool:
-    category = str(event.get("category", "")).casefold()
-    title = str(event.get("title", "")).casefold()
-    tags = " ".join(str(x).casefold() for x in event.get("tags", []))
-    haystack = " ".join((category, title, tags))
-    return any(re.search(r"(?<![\w])" + re.escape(term) + r"(?![\w])", haystack) for term in EXCLUDED_TERMS)
+    tags=event.get("tags",[])
+    if not isinstance(tags,list): tags=[]
+    words=set(_normalise(" ".join([str(event.get("category","")),str(event.get("title","")),*map(str,tags)])).split())
+    return bool(words & {"ekadashi","ekadasi","dwadashi","dvadasi"})
+
+def validate_event(event: dict) -> list[str]:
+    if not isinstance(event,dict): return ["invalid:event_not_object"]
+    errors=[]
+    required=("event_id","claim_id","date","title","category","source","review_status","identity_status","event_type","authority","source_label","source_region","date_basis")
+    for field in required:
+        if not isinstance(event.get(field),str) or not event[field].strip(): errors.append(f"missing_or_invalid:{field}")
+    if event.get("review_status") not in ALLOWED_REVIEW_STATES: errors.append("invalid:review_status")
+    if event.get("identity_status") not in ALLOWED_IDENTITY_STATES: errors.append("invalid:identity_status")
+    try:
+        parsed=date.fromisoformat(event.get("date",""))
+        if parsed.isoformat()!=event.get("date"): errors.append("invalid:date_format_use_YYYY_MM_DD")
+    except (TypeError,ValueError): errors.append("invalid:date")
+    url=event.get("source_url")
+    if url is not None and (not isinstance(url,str) or urlparse(url).scheme not in {"http","https"} or not urlparse(url).netloc): errors.append("invalid:source_url")
+    elif event.get("review_status")=="verified": errors.append("verified_event_missing_source_url")
+    rel=event.get("relationship")
+    if not isinstance(rel,dict) or rel.get("type") not in ALLOWED_RELATIONSHIPS: errors.append("invalid:relationship")
+    elif rel.get("type") in {"component","part_of"} and not rel.get("parent_event_id"): errors.append("missing:parent_event_id")
+    verification=event.get("verification")
+    if not isinstance(verification,dict): errors.append("invalid:verification")
+    elif event.get("review_status")=="verified":
+        if verification.get("status")!="verified" or not verification.get("method") or not verification.get("verified_by") or not verification.get("verified_at"): errors.append("verified_event_missing_verification_audit")
+    group=event.get("announcement_group_id")
+    if group is not None and (not isinstance(group,str) or not group.strip()): errors.append("invalid:announcement_group_id")
+    if event.get("review_status")=="verified" and event.get("identity_status")!="verified": errors.append("verified_event_identity_not_verified")
+    return errors
+
+def validate_dataset(events: list[dict]) -> list[str]:
+    if not isinstance(events,list): return ["events_not_a_list"]
+    errors=[];claims={};ids=defaultdict(list)
+    for i,event in enumerate(events):
+        for err in validate_event(event):
+            label=event.get("title","<untitled>") if isinstance(event,dict) else "<invalid>"
+            errors.append(f"events[{i}] {label}: {err}")
+        if not isinstance(event,dict): continue
+        claim=event.get("claim_id")
+        if claim:
+            if claim in claims: errors.append(f"duplicate_claim_id:{claim}:events[{claims[claim]}],events[{i}]")
+            else: claims[claim]=i
+        if event.get("event_id"): ids[event["event_id"]].append((i,event))
+    for event_id,records in ids.items():
+        if len(records)>1 and any(e.get("identity_status")!="verified" for _,e in records):
+            errors.append(f"unreviewed_event_id_reused:{event_id}")
+        groups={e.get("announcement_group_id") for _,e in records if e.get("announcement_group_id")}
+        if len(groups)>1: errors.append(f"conflicting_announcement_groups:{event_id}")
+    known=set(ids)
+    for i,event in enumerate(events):
+        if not isinstance(event,dict): continue
+        rel=event.get("relationship",{})
+        parent=rel.get("parent_event_id") if isinstance(rel,dict) else None
+        if parent and parent not in known: errors.append(f"missing_parent_event:{event.get('event_id')}:{parent}")
+        if parent==event.get("event_id"): errors.append(f"self_parent_reference:{event.get('event_id')}")
+    parents={e.get("event_id"):e.get("relationship",{}).get("parent_event_id") for e in events if isinstance(e,dict) and isinstance(e.get("relationship"),dict)}
+    for start in parents:
+        seen=set();node=start
+        while node:
+            if node in seen: errors.append(f"parent_cycle:{start}");break
+            seen.add(node);node=parents.get(node)
+    return errors
 
 def announcement_key(event: dict) -> str:
-    # Different source claims for the same event/date/basis are grouped;
-    # different dates or date bases remain separate claims.
-    return stable_key(event["event_id"], event["date"], event.get("date_basis", "unspecified"),
-                      event.get("region", "unspecified"))
+    identity=event.get("announcement_group_id") or event["claim_id"]
+    return stable_key(identity,event["date"],event.get("date_basis","unspecified"),event.get("source_region","unspecified"))
 
 def select_announcements(events: list[dict], target_date: str) -> list[dict]:
-    date.fromisoformat(target_date)
-    grouped = {}
+    parsed=date.fromisoformat(target_date)
+    if parsed.isoformat()!=target_date: raise ValueError("target_date must use YYYY-MM-DD")
+    errors=validate_dataset(events)
+    if errors: raise ValueError("Invalid calendar dataset: "+"; ".join(errors))
+    grouped={}
     for event in events:
-        errors = validate_event(event)
-        if errors:
-            raise ValueError(f"Invalid event {event.get('title', '<untitled>')}: {', '.join(errors)}")
-        if event["date"] != target_date or is_excluded(event):
-            continue
-        if event["review_status"] != "verified":
-            continue
-        key = announcement_key(event)
+        if event["date"]!=target_date or is_excluded(event): continue
+        if event["review_status"]!="verified" or event["identity_status"]!="verified" or event.get("verification",{}).get("status")!="verified": continue
+        key=announcement_key(event)
         if key not in grouped:
-            grouped[key] = {
-                "event_id": event["event_id"], "date": event["date"],
-                "date_basis": event.get("date_basis", "unspecified"),
-                "region": event.get("region", "unspecified"),
-                "canonical_name": event.get("canonical_name") or event["title"],
-                "titles": [], "categories": [], "details": [], "sources": [],
-                "relationship": event.get("relationship", {"type": "standalone", "parent_event_id": None}),
-            }
-        item = grouped[key]
-        for field, target in (("title", "titles"), ("category", "categories"),
-                              ("details", "details"), ("source", "sources")):
-            value = event.get(field)
-            if value and value not in item[target]:
-                item[target].append(value)
-    # No title-based dedupe: event_id is the identity authority.
-    return sorted(grouped.values(), key=lambda x: (x["canonical_name"].casefold(), x["event_id"]))
+            grouped[key]={"event_id":event["event_id"],"date":event["date"],"date_basis":event["date_basis"],"region":event["source_region"],"canonical_name":event.get("canonical_name") or event["title"],"titles":[],"categories":[],"details":[],"sources":[],"claim_ids":[],"relationship":event["relationship"]}
+        item=grouped[key]
+        for field,target in (("title","titles"),("category","categories"),("details","details"),("source_label","sources"),("claim_id","claim_ids")):
+            value=event.get(field)
+            if value and value not in item[target]: item[target].append(value)
+    return sorted(grouped.values(),key=lambda x:(x["canonical_name"].casefold(),x["event_id"]))
+
+if __name__=="__main__":
+    import argparse,json,sys
+    parser=argparse.ArgumentParser(description="Validate SVM calendar data")
+    parser.add_argument("--validate",metavar="JSON_FILE")
+    args=parser.parse_args()
+    if args.validate:
+        with open(args.validate,encoding="utf-8") as h: payload=json.load(h)
+        errors=validate_dataset(payload.get("events"))
+        if errors: print("\n".join(errors),file=sys.stderr);raise SystemExit(1)
+        print(f"Validated {len(payload['events'])} event records; verification state preserved.")
