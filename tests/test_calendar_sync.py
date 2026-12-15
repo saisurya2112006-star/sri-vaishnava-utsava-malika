@@ -44,6 +44,15 @@ class CalendarSyncTests(unittest.TestCase):
         self.assertEqual(added2, 0)
         self.assertEqual(len(updated["events"]), 1)
 
+    def test_common_sanskrit_transliteration_variant_does_not_duplicate(self):
+        existing = candidate(title="Śrīnivāsa Deśikendra (29th) Thirunakṣatram", date="2026-12-20")
+        incoming = candidate(title="Srinivasa Deshikendra Thirunakshatram", date="2026-12-20")
+        first, added1 = promote({"events": []}, {"candidates": [existing]}, "2026-12-15T00:00:00Z")
+        second, added2 = promote(first, {"candidates": [incoming]}, "2026-12-16T00:00:00Z")
+        self.assertEqual(added1, 1)
+        self.assertEqual(added2, 0)
+        self.assertEqual(len(second["events"]), 1)
+
     def test_excludes_ekadashi(self):
         out, added = promote({"events": []}, {"candidates": [candidate(title="Ekadashi Thirunakshatram")]})
         self.assertEqual(added, 0)
