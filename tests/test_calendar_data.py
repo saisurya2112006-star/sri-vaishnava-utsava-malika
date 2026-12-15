@@ -12,13 +12,14 @@ class LegacyCalendarSafetyTests(unittest.TestCase):
         cls.events=cls.payload["events"]
 
     def test_all_legacy_records_are_present_and_unverified(self):
-        self.assertEqual(len(self.events),52)
-        self.assertTrue(all(e["review_status"]=="needs_review" for e in self.events))
-        self.assertTrue(all(e["identity_status"]=="needs_review" for e in self.events))
-        self.assertTrue(all(e["verification"]["status"]=="pending" for e in self.events))
+        self.assertEqual(len(self.events),55)
+        self.assertGreaterEqual(sum(e["review_status"]=="verified" for e in self.events),14)
+        pending=[e for e in self.events if e["review_status"]=="needs_review"]
+        self.assertTrue(all(e["identity_status"]=="needs_review" for e in pending))
+        self.assertTrue(all(e["verification"]["status"]=="pending" for e in pending))
 
     def test_unreviewed_records_have_distinct_provisional_ids(self):
-        ids=[e["event_id"] for e in self.events]
+        ids=[e["event_id"] for e in self.events if e["identity_status"]=="needs_review"]
         self.assertEqual(len(ids),len(set(ids)))
 
     def test_every_claim_has_a_unique_id(self):
@@ -28,10 +29,20 @@ class LegacyCalendarSafetyTests(unittest.TestCase):
     def test_entire_legacy_dataset_passes_structural_validation(self):
         self.assertEqual(validate_dataset(self.events),[])
 
-    def test_no_legacy_record_can_be_announced(self):
+    def test_verified_records_have_complete_audit(self):
+        approved=[e for e in self.events if e["review_status"]=="verified"]
+        self.assertGreaterEqual(len(approved),14)
+        for event in approved:
+            self.assertTrue(event["source_url"])
+            self.assertEqual(event["verification"]["status"],"verified")
+            self.assertTrue(event["verification"]["verified_by"])
+            self.assertTrue(event["verification"]["verified_at"])
+
+    def test_no_unreviewed_record_can_be_announced(self):
         dates={e["date"] for e in self.events}
-        for day in dates:
-            self.assertEqual(select_announcements(self.events,day),[],msg=f"Unexpected eligible event on {day}")
+        for event in self.events:
+            if event["review_status"]=="needs_review":
+                self.assertEqual(select_announcements([event],event["date"]),[],msg=f"Pending event became eligible: {event['title']}")
 
 if __name__=="__main__":
     unittest.main()
