@@ -36,7 +36,8 @@ def parse_public_notices(html, source_url=URL):
         positions=[i for i,w in enumerate(words) if w.strip(".,:;|•-").casefold() in endings]
         if not positions: continue
         i=positions[-1]
-        title=" ".join(words[max(0,i-3):i+1]).strip(" :;|•-")
+        width=2 if i>0 and words[i-1].strip(" :;|•-").casefold()=="tada" else 3
+        title=" ".join(words[max(0,i-width):i+1]).strip(" :;|•-")
         if not any(k in title.casefold() for k in allowed): continue
         try: start=datetime.strptime(f"{m.group('month')} {m.group('day')} {m.group('year')}","%b %d %Y").date()
         except ValueError: continue
