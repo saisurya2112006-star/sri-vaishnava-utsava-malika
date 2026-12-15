@@ -51,10 +51,17 @@ async def main():
     async def on_ready():
         try:
             channel = client.get_channel(channel_id) or await client.fetch_channel(channel_id)
-            for event in matches:
-                await channel.send(render(event, is_evening))
-            if not matches:
-                print(f"No verified observances for {target.isoformat()}.")
+            if os.environ.get("TEST_MODE", "").lower() == "true":
+                await channel.send(
+                    "🌸 **Śrī Vaiṣṇava Utsava Mālikā**\n"
+                    "✅ Test message: the bot has successfully connected to this channel.\n"
+                    "*Śrīmate Rāmānujāya Namaḥ* 🙏"
+                )
+            else:
+                for event in matches:
+                    await channel.send(render(event, is_evening))
+                if not matches:
+                    print(f"No verified observances for {target.isoformat()}.")
         finally:
             await client.close()
 
