@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-15T10:50:27.589857+00:00",
+  "source_url": "https://ahobilamutt.org/",
+  "source_sha256": "e93051ae7ca4fadb94471db429ce4bddcc1977f8c7c2beb0f620dbef7fb883df",
+  "candidate_count": 1,
+  "policy": "Public notices only; review-only; never changes events.json or accesses paid calendars.",
+  "candidates": [
+    {
+      "date": "2027-01-11",
+      "end_date": null,
+      "title": ",\"performer\":\"Organization\"}] Sancharam Photos Sri Ahobila Muth Religious Calender and Reference Books 100 Tada Uthsavam",
+      "authority": "Ahobila Maṭham",
+      "source_label": "Ahobila Maṭham public website notice",
+      "source_url": "https://ahobilamutt.org/",
+      "source_region": "As stated in source notice",
+      "source_year": "2027",
+      "date_basis": "official_public_notice_civil_date",
+      "review_status": "needs_review",
+      "identity_status": "needs_review",
+      "announcement_eligible": false,
+      "review_note": "Public notice extracted automatically. Verify exact title, venue, timezone and date span before promotion. This is not the annual Maṭham calendar."
+    }
+  ]
+}
