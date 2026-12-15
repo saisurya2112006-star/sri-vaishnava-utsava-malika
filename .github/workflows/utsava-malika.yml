@@ -1,20 +1,17 @@
 name: Utsava Malika Announcements
-
 on:
   schedule:
-    - cron: "30 18 * * *" # 12:00 AM IST; announces today's observances
+    - cron: "30 18 * * *" # 00:00 IST; GitHub scheduling is best-effort
   workflow_dispatch:
-
 permissions:
   contents: write
-
 concurrency:
   group: utsava-malika-daily-announcement
   cancel-in-progress: false
-
 jobs:
   announce:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,15 +19,17 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Validate calendar data and run unit tests
-        run: python -m unittest discover -s tests -v
+      - name: Validate calendar and regression tests
+        run: |
+          python -m unittest discover -s tests -v
+          python -m event_logic --validate events.json
       - name: Send announcements
         env:
-          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
-          DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
-          TEST_MODE: ${{ github.event_name == 'workflow_dispatch' }}
+          DISCORD_TOKEN: \${{ secrets.DISCORD_TOKEN }}
+          DISCORD_CHANNEL_ID: \${{ secrets.DISCORD_CHANNEL_ID }}
+          TEST_MODE: \${{ github.event_name == 'workflow_dispatch' }}
         run: python bot.py
-      - name: Save announcement ledger
+      - name: Persist announcement ledger
         if: always()
         run: |
           if [ -f sent_events.json ] && ! git diff --quiet -- sent_events.json; then
