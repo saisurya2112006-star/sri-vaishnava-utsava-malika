@@ -103,7 +103,7 @@ def main():
         "policy":"Candidates require human/authority review; never auto-verified or announced.",
         "candidates":candidates
     }
-    Path(args.output).write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    Path(args.output).write_text(json.dumps(result,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
     print(f"Generated {len(candidates)} review-only candidates from {len(rules.get('rules',[]))} rules.")
 
 if __name__=="__main__":
