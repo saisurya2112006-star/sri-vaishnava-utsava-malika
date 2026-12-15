@@ -7,7 +7,7 @@ on:
       - "source_monitor.py"
       - ".github/workflows/source-monitor.yml"
   schedule:
-    - cron: "17 2 * * 3" # Every Wednesday, 07:47 IST; weekly source-change review
+    - cron: "17 2 * * *" # Daily, 07:47 IST; detect source changes and outages
   workflow_dispatch:
 permissions:
   contents: write
