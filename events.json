@@ -2,7 +2,6 @@
   "timezone": "Asia/Kolkata",
   "region": "Andhra Pradesh",
   "calendar_authorities": [
-    "Ahobila Maṭham",
     "Parakāla Maṭham",
     "Tirumala Tirupati Devasthanams (TTD)",
     "Śrī Sītārāmacandra Swāmy Temple, Bhadrachalam"
@@ -151,42 +150,6 @@
         "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
-    },
-    {
-      "date": "2026-12-18",
-      "title": "25th Thiru Adhyayana Uthsavam — commencement (Los Angeles)",
-      "canonical_name": "25th Thiru Adhyayana Uthsavam — commencement (Los Angeles)",
-      "name_variants": [
-        "25th Thiru Adhyayana Uthsavam — commencement (Los Angeles)"
-      ],
-      "category": "Temple utsavam",
-      "event_type": "Temple Utsavam",
-      "details": "Ahobila Maṭham's official website lists the 25th Thiru Adhyayana Uthsavam in Los Angeles from 18–27 December 2026. This record announces the published commencement date; the listing is specific to that venue.",
-      "source": "Official Ahobila Maṭham website — https://ahobilamutt.org/",
-      "source_label": "Official Ahobila Maṭham website, Upcoming Events / Religious Calendar",
-      "source_url": "https://ahobilamutt.org/",
-      "source_year": "2026",
-      "authority": "Ahobila Maṭham",
-      "source_region": "Ahobila Maṭham event listing; venue as published",
-      "event_id": "svm-ahobila-adhyayana-2026-la",
-      "claim_id": "claim-svm-ahobila-adhyayana-2026-la",
-      "date_basis": "source_published_civil_date",
-      "region": "Ahobila Maṭham event listing; venue as published",
-      "identity_status": "verified",
-      "announcement_group_id": null,
-      "review_status": "verified",
-      "verification": {
-        "status": "verified",
-        "method": "Exact event name and published civil date/range checked against the official Ahobila Maṭham website event listing.",
-        "verified_by": "SVM source audit",
-        "verified_at": "2026-12-15T00:00:00+05:30",
-        "notes": "Verified only for the specific event listing and date range published by Ahobila Maṭham; not a universal date claim."
-      },
-      "correction_history": [],
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      }
     },
     {
       "date": "2026-12-19",
@@ -727,42 +690,6 @@
         "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
       },
       "correction_history": []
-    },
-    {
-      "date": "2027-01-11",
-      "title": "100 Tada Uthsavam at Dasavathara Sannidhi, Srirangam",
-      "canonical_name": "100 Tada Uthsavam at Dasavathara Sannidhi, Srirangam",
-      "name_variants": [
-        "100 Tada Uthsavam at Dasavathara Sannidhi, Srirangam"
-      ],
-      "category": "Temple utsavam",
-      "event_type": "Temple Utsavam",
-      "details": "Ahobila Maṭham's official website lists the 100 Tada Uthsavam at Dasavathara Sannidhi, Srirangam on 11 January 2027.",
-      "source": "Official Ahobila Maṭham website — https://ahobilamutt.org/",
-      "source_label": "Official Ahobila Maṭham website, Upcoming Events / Religious Calendar",
-      "source_url": "https://ahobilamutt.org/",
-      "source_year": "2027",
-      "authority": "Ahobila Maṭham",
-      "source_region": "Ahobila Maṭham event listing; venue as published",
-      "event_id": "svm-ahobila-100-tada-2027",
-      "claim_id": "claim-svm-ahobila-100-tada-2027",
-      "date_basis": "source_published_civil_date",
-      "region": "Ahobila Maṭham event listing; venue as published",
-      "identity_status": "verified",
-      "announcement_group_id": null,
-      "review_status": "verified",
-      "verification": {
-        "status": "verified",
-        "method": "Exact event name and published civil date/range checked against the official Ahobila Maṭham website event listing.",
-        "verified_by": "SVM source audit",
-        "verified_at": "2026-12-15T00:00:00+05:30",
-        "notes": "Verified only for the specific event listing and date range published by Ahobila Maṭham; not a universal date claim."
-      },
-      "correction_history": [],
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      }
     },
     {
       "date": "2027-01-11",
