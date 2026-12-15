@@ -20,7 +20,9 @@ def validate_event(event: dict) -> list[str]:
     if event.get("review_status") not in ALLOWED_REVIEW_STATES:
         errors.append("invalid:review_status")
     try:
-        date.fromisoformat(event.get("date", ""))
+        parsed_date = date.fromisoformat(event.get("date", ""))
+        if parsed_date.isoformat() != event.get("date"):
+            errors.append("invalid:date_format_use_YYYY_MM_DD")
     except (TypeError, ValueError):
         errors.append("invalid:date")
     rel = event.get("relationship", {"type": "standalone", "parent_event_id": None})
