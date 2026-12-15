@@ -139,3 +139,9 @@ For the 2026–27 season, the bot maps the 30 pāsurams in order to the configur
 
 Source for the sequence and pāsuram titles: https://www.ramanujadasa.com/en/texts/tiruppavai/
 TTD's published Dhanurmasam notice confirms the seasonal Tiruppāvai recitation at Tirumala; local temple recitation dates may differ: https://news.tirumala.org/significance-of-andal-sri-godai-tiruppavai-pasura-parayanam-_-%E0%B0%A4%E0%B0%BF%E0%B0%B0%E0%B1%81%E0%B0%AA%E0%B1%8D%E0%B0%AA%E0%B0%BE%E0%B0%B5%E0%B1%88-%E0%B0%AA%E0%B0%BE%E0%B0%B6%E0%B1%81%E0%B0%B0/
+
+## Automatic TTD annual Panchangam discovery
+
+A separate daily workflow runs `ttd_import.py`. It searches the official TTD e-Publications Panchangam listing, selects the newest year-labelled TTD edition, follows its official publication page to the PDF, downloads it, records source hashes and extracts available PDF text into `source_candidates/ttd.json`. The year is discovered from the publication title; no year is hard-coded, so later annual editions (2027–28, 2028–29, and onward) are detected automatically when TTD lists them.
+
+**Important limitation:** the currently listed 2026–27 Telugu PDF uses text encoding that does not extract as readable Telugu in the PDF text layer. The importer therefore stores a review snapshot and extraction diagnostics only. It does not guess dates, mark OCR output verified, or add uncertain dates to `events.json`. TTD dates become announcement-eligible only after the observance/date can be reliably checked against the official publication or a clear official TTD notice. The Discord announcement workflow remains unchanged and will announce verified TTD records once added.
