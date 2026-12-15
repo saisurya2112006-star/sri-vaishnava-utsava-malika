@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T08:39:44+00:00",
+  "checked_at_utc": "2026-12-15T09:06:51+00:00",
   "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
   "results": [
     {
@@ -86,8 +86,8 @@
       "http_status": 200,
       "final_url": "https://tirumala.org/",
       "content_type": "text/html; charset=utf-8",
-      "bytes_sampled": 229116,
-      "sha256_sample": "aab077d68e3eb2d8ddfce23d9e6267c3599be9578ea2bd3542f5cd7520f7733b",
+      "bytes_sampled": 229115,
+      "sha256_sample": "3a8a2d1ea9000ad9f0d6ce8ffe0e0d8b9b5a68fc182be9a98f7cd78ef1cd9688",
       "title": "Tirumala Tirupati Devasthanams (Official Website)",
       "error": null,
       "content_changed": true
@@ -108,6 +108,21 @@
       "content_changed": false
     },
     {
+      "url": "https://www.andavan.org/srivaishnavacalendar/",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 158210,
+      "sha256_sample": "13aca43d1ccd19aeafba0f738a1fd1b71e6910a37f974d07a14c979561e7eb4e",
+      "title": "Srivaishnava Calendar - Srirangam Srimad Andavan Ashramam",
+      "error": null,
+      "content_changed": false
+    },
+    {
       "url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
       "labels": [
         "Śrī Sītārāmacandra Swāmy Devasthanam, Bhadrachalam [secondary_schedule_url]"
@@ -117,7 +132,7 @@
       "final_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 117905,
-      "sha256_sample": "e4b7c95c473fa03ec2e02e8481bcc7ce04c89d72b10c0d330a30ef44c5cbeeab",
+      "sha256_sample": "8abc681179bc27043e1b5a4ba50fbd5a38a2e60c0c67a846ea41c1dcaef48957",
       "title": "Bhadrachalam Vaikunta Ekadasi Adhyayanotsavams underway: Kurmavatara darshan today ahead of Dec 20 Uttara Dwara | ఆంధ్రావని",
       "error": null,
       "content_changed": true
