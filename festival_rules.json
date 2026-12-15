@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "purpose": "Map astronomical Panchanga conditions to candidate observances only after a tradition-specific rule has been sourced and reviewed.",
+    "default_review_status": "needs_review",
+    "auto_verify": false,
+    "auto_announce": false,
+    "no_title_date_deduplication": true,
+    "region_specific": true,
+    "rule_sources_required": true,
+    "rule_changes_require_review": true
+  },
+  "rules": [],
+  "rule_authoring_contract": {
+    "required": ["rule_id", "title", "event_type", "category", "authority", "source_url", "source_label", "region", "condition", "review_status"],
+    "condition_fields": ["tithi_number", "paksha", "nakshatra_number", "masa_number", "adhika_masa", "location_ids"],
+    "note": "Do not add a festival rule from generic memory. Enter it only after recording the relevant Maṭham/temple rule and how it handles sunrise, tithi overlap, kṣaya/vriddhi tithi, nakṣatra and regional location."
+  }
+}
