@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T11:49:16+00:00",
+  "checked_at_utc": "2026-12-15T14:00:53+00:00",
   "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
   "results": [
     {
@@ -41,11 +41,11 @@
       "http_status": 200,
       "final_url": "https://ebooks.tirumala.org/search?key=search&value=PANCHANGAM",
       "content_type": "text/html; charset=UTF-8",
-      "bytes_sampled": 39,
-      "sha256_sample": "810739b8343d1c5c7da0c1da5bec5f9ddfc6adaa36c4d268b39a07edb39388f1",
-      "title": null,
+      "bytes_sampled": 43693,
+      "sha256_sample": "b8b0dc81fb3e0ceb36209ae8e57ae568432d3bc9811f49c687010089fbfcc579",
+      "title": "Welcome to Tirumala Tirupati Devasthanams | e-Publications",
       "error": null,
-      "content_changed": false
+      "content_changed": true
     },
     {
       "url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
@@ -72,10 +72,10 @@
       "final_url": "https://news.tirumala.org/ttd-2027-calendars-and-diaries-available-for-online-booking-_-%E0%B0%AD%E0%B0%95%E0%B1%8D%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B0%95%E0%B1%81-%E0%B0%86%E0%B0%A8%E0%B1%8D%E0%B0%B2%E0%B1%88%E0%B0%A8/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 102380,
-      "sha256_sample": "26ddd4dc0710b9796a3552867a9028f8d7baf92ac3468270d49bfbd4809a75b7",
+      "sha256_sample": "0a757bd4457a8b8f770decdba15a20e8273b5ba89ebcf3e4ade3a90c438df33d",
       "title": "TTD 2027 CALENDARS AND DIARIES AVAILABLE FOR ONLINE BOOKING _ భక్తులకు ఆన్‌లైన్‌లో టీటీడీ 2027 క్యాలెండర్లు, డైరీల బుకింగ్ సదుపాయం &#8211; TTD News",
       "error": null,
-      "content_changed": false
+      "content_changed": true
     },
     {
       "url": "https://tirumala.org/",
@@ -87,7 +87,7 @@
       "final_url": "https://tirumala.org/",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 229115,
-      "sha256_sample": "050b2e7e80bdbf6aa4103880ce2ec8d53f6ebe8f2a0c04656ce6f8c4aa96773d",
+      "sha256_sample": "23c1106cf1726923d6f0925174c95c97b4e7e8008e85f79bb5d042cd822c2978",
       "title": "Tirumala Tirupati Devasthanams (Official Website)",
       "error": null,
       "content_changed": true
@@ -117,7 +117,7 @@
       "final_url": "https://www.andavan.org/srivaishnavacalendar/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 158210,
-      "sha256_sample": "aa1c5450d86e67f94f00bd78adb5a5e39a0e54728713738b458899c831b8206d",
+      "sha256_sample": "4b4b948f919b0e9976467d8748cfcab6ab36127238aeab7c2af021e852b78784",
       "title": "Srivaishnava Calendar - Srirangam Srimad Andavan Ashramam",
       "error": null,
       "content_changed": true
@@ -131,8 +131,8 @@
       "http_status": 200,
       "final_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
       "content_type": "text/html; charset=utf-8",
-      "bytes_sampled": 117905,
-      "sha256_sample": "b6ad8af4c1bf17310a6123e45f0086d575a4994ff1920484b7edc909db99ca17",
+      "bytes_sampled": 117907,
+      "sha256_sample": "189e29a214cb64af6cce59ee84d2899c70bf9f028acf0c6d69a7eae918c63092",
       "title": "Bhadrachalam Vaikunta Ekadasi Adhyayanotsavams underway: Kurmavatara darshan today ahead of Dec 20 Uttara Dwara | ఆంధ్రావని",
       "error": null,
       "content_changed": true
@@ -162,10 +162,10 @@
       "final_url": "https://www.parakalamatham.org/events/tirunakshataram-calendar-for-sri-parakala-mutt/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 102070,
-      "sha256_sample": "f104b0492f9a4ba3917643b326b4a021336e8450fe3d175ad5cc6e2928ea51ec",
+      "sha256_sample": "078274a473687f01d0b0ce2b366bc2c79aafa904c441c97644ce100f129e7855",
       "title": "Parakala Mutt Acharya Tirunakshatram Calendar - Parakalamatham",
       "error": null,
-      "content_changed": false
+      "content_changed": true
     },
     {
       "url": "https://www.parakalamatham.org/sri-parakala-swamy-mutt-panchangam/",
@@ -177,10 +177,10 @@
       "final_url": "https://www.parakalamatham.org/sri-parakala-swamy-mutt-panchangam/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 102094,
-      "sha256_sample": "1e85a4d9775e3641bfb940fda08b20506521573dc4f73dac127db25c88b57396",
+      "sha256_sample": "eed363e73512200264a2fecc9cbc6a68a76962041b24618b80548317b040d895",
       "title": "Sri Parakala Swamy Mutt Panchangam - Parakalamatham",
       "error": null,
-      "content_changed": false
+      "content_changed": true
     },
     {
       "url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
@@ -192,10 +192,10 @@
       "final_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 109703,
-      "sha256_sample": "2b61ccd5ed0f6ebc5b099a95e1e8f6a032d017c6c3a0eb96f544bd5c625389c1",
+      "sha256_sample": "b1c8d9f0f06c3cc4eaa76c13009bbbee9797f68b598fb7cc38aadc4d2e6eea6c",
       "title": "Tirunakshatra &amp; Aradhana Dates (India) - Parakalamatham",
       "error": null,
-      "content_changed": false
+      "content_changed": true
     }
   ]
 }
