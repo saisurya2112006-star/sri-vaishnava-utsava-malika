@@ -1,0 +1,111 @@
+"""Fetch the Parakala Mutt embedded Panchangam and extract review-only events.
+
+The official Mutt page embeds the Mypanchang city calendar. This importer stores
+raw source metadata and parsed candidate claims; it never edits events.json,
+verifies dates, or enables announcements.
+"""
+from __future__ import annotations
+import hashlib, json, re, sys
+from datetime import datetime, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urljoin
+from urllib.request import Request, urlopen
+
+ROOT = Path(__file__).resolve().parent
+LANDING_URL = "https://www.parakalamatham.org/sri-parakala-swamy-mutt-panchangam/"
+CITY_PAGES = {
+    "warangal": {
+        "label": "Warangal, Telangana, India",
+        "url": "https://www.mypanchang.com/parakala?locid=1252948&yr=2027",
+    }
+}
+OUT = ROOT / "source_candidates" / "parakala.json"
+UA = "SVM-Calendar-Importer/1.0 (public source extraction; contact repository maintainer)"
+DATE_RE = re.compile(r"\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+"
+                     r"([A-Z][a-z]+)\s+(\d{1,2}),\s+(20\d{2})\b", re.I)
+COUNTDOWN_RE = re.compile(r"^(?:In\s+\d+\s+days?\s+)?", re.I)
+ALLOWED = ("thirunakshatram", "tirunakshatram", "varaha jayanti",
+           "ramanuja", "nammalvar", "azhwar", "alwar",
+           "brahmatantra", "parakala", "parakāla", "desikendra",
+           "ghantavatara", "vagisha", "vageesha", "srinivasa",
+           "ranganatha", "vedanta", "nigamanta")
+
+class Anchors(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.items=[]; self.current=None
+    def handle_starttag(self, tag, attrs):
+        if tag.lower()=="a":
+            self.current={"href":dict(attrs).get("href",""),"text":""}
+    def handle_data(self, data):
+        if self.current is not None: self.current["text"] += data
+    def handle_endtag(self, tag):
+        if tag.lower()=="a" and self.current is not None:
+            self.items.append(self.current); self.current=None
+
+def fetch(url):
+    req=Request(url, headers={"User-Agent":UA,"Accept":"text/html"})
+    with urlopen(req, timeout=30) as r:
+        body=r.read(5_000_000)
+        return body.decode("utf-8","replace"), r.geturl(), r.headers.get("Content-Type","")
+
+def parse_page(html, *, city_key, city_label, page_url):
+    parser=Anchors(); parser.feed(html)
+    found={}
+    for a in parser.items:
+        raw=re.sub(r"\s+"," ",a["text"]).strip()
+        match=DATE_RE.search(raw)
+        if not match: continue
+        title=COUNTDOWN_RE.sub("",raw[:match.start()]).strip(" ·–—-")
+        if not title or not any(k in title.casefold() for k in ALLOWED): continue
+        month,day,year=match.groups()
+        try:
+            dt=datetime.strptime(f"{month} {day} {year}","%B %d %Y").date()
+        except ValueError:
+            continue
+        if not a["href"]: continue
+        source_event_url=urljoin(page_url,a["href"])
+        key=(dt.isoformat(),title.casefold())
+        found[key]={
+            "date":dt.isoformat(),"title":title,"authority":"Parakāla Maṭham",
+            "source_label":"Official Parakāla Maṭham Panchāṅgam (embedded Mypanchang city view)",
+            "source_url":page_url,"source_event_url":source_event_url,
+            "source_region":city_label,"source_city_key":city_key,
+            "source_year":str(dt.year),"date_basis":"source_city_calendar_civil_date",
+            "review_status":"needs_review","identity_status":"needs_review",
+            "announcement_eligible":False,
+            "review_note":"Automatically extracted from the official Mutt embedded city calendar. Confirm event identity, year, local date and any Sampradaya-specific rule before promotion."
+        }
+    return sorted(found.values(),key=lambda x:(x["date"],x["title"].casefold()))
+
+def main():
+    OUT.parent.mkdir(parents=True,exist_ok=True)
+    landing, landing_final, _=fetch(LANDING_URL)
+    if "mypanchang.com" not in landing.lower():
+        raise RuntimeError("Official landing page no longer visibly references Mypanchang; refusing to ingest.")
+    pages=[]; all_candidates=[]
+    for key,meta in CITY_PAGES.items():
+        html,final_url,ctype=fetch(meta["url"])
+        if "html" not in ctype.lower() and "<html" not in html[:1000].lower():
+            raise RuntimeError(f"Unexpected content type for {meta['url']}: {ctype}")
+        candidates=parse_page(html,city_key=key,city_label=meta["label"],page_url=final_url)
+        pages.append({"city":key,"label":meta["label"],"requested_url":meta["url"],
+                      "final_url":final_url,"sha256":hashlib.sha256(html.encode()).hexdigest(),
+                      "candidate_count":len(candidates)})
+        all_candidates.extend(candidates)
+    unique={}
+    for item in all_candidates:
+        unique[(item["date"],item["title"].casefold(),item["source_city_key"])]=item
+    candidates=sorted(unique.values(),key=lambda x:(x["date"],x["title"].casefold()))
+    payload={"schema_version":1,"generated_at_utc":datetime.now(timezone.utc).isoformat(),
+             "source_landing_url":landing_final,"source_landing_sha256":hashlib.sha256(landing.encode()).hexdigest(),
+             "pages":pages,"candidate_count":len(candidates),
+             "policy":"Automated extraction only. Every candidate remains needs_review and announcement_eligible=false. This file never modifies events.json.",
+             "candidates":candidates}
+    OUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print(f"Parakala importer: {len(candidates)} review-only candidates from {len(pages)} city page(s).")
+    if not candidates: raise RuntimeError("No Parakala events parsed; refusing to silently publish an empty update.")
+
+if __name__=="__main__":
+    main()
