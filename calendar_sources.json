@@ -67,8 +67,9 @@
         "Teppotsavam",
         "temple special sevas"
       ],
-      "availability": "Official portal identified; a complete 2026-27 dated annual schedule has not yet been obtained.",
-      "status": "annual schedule pending"
+      "availability": "Official portal remains without an extracted full dated annual schedule. A 11 Dec 2026 secondary report quoting the temple Executive Officer gives the 10–30 Dec 2026 Adhyayanotsavam programme, Teppotsavam on 19 Dec, and Vilasotsavams 31 Dec–2 Jan. These have been entered as pending source claims, not verified announcements. A secondary Hyderabad Panchangam comparison places Rama Navami 2027 on 15 Apr; the temple's 2027 programme is not yet announced.",
+      "status": "secondary schedule claims captured; official annual schedule pending",
+      "secondary_schedule_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara"
     },
     {
       "authority": "Global Panchang Hyderabad 2027 yearbook",
@@ -92,13 +93,13 @@
     }
   ],
   "coverage_checklist": {
-    "all_12_alvars": "all twelve 2027 names are now entered from regional secondary calendars; local Maṭham/temple date reconciliation remains pending",
+    "all_12_alvars": "All twelve names are represented for 2027, but the dates currently come from secondary regional Panchangams; each date remains needs_review until checked against the relevant Maṭham/temple authority calendar.",
     "major_sri_vaishnava_acharyas": "Partial. Three Parakāla Peethadhipati dates (20 Dec 2026, 11 Jan 2027, 18 Jan 2027) verified against the official Maṭham India date table; the remaining lineage and regional date reconciliation are pending.",
-    "vishnu_avatar_jayantis": "partial: Varaha Jayanti entry exists; full list and source verification pending",
+    "vishnu_avatar_jayantis": "Still incomplete. Varaha Jayanti record remains pending; Śrī Rāma Navamī 2027 regional date added as a secondary Panchangam claim and withheld pending local/authority confirmation. Other avatāra Jayantis require year-specific Panchangam and Sampradaya validation.",
     "sampradaya_observances": "partial",
     "divya_desam_annual_utsavams": "not yet comprehensively collected",
     "ttd_annual_calendar": "Selected December 2026 observances verified from official TTD press releases; complete 2026-27 annual Panchangam not yet transcribed.",
-    "bhadrachalam_annual_calendar": "not yet populated",
+    "bhadrachalam_annual_calendar": "Partial source capture only: Adhyayanotsavams programme range, Teppotsavam and Vilasotsavams from a secondary report quoting the temple EO; all remain needs_review pending official notice. 2027 Rama Navami regional date is a Panchangam cross-check, not the temple's 2027 schedule.",
     "daily_tiruppavai": "commencement date entered; the daily 30-pasuram sequence and reminder feature are not implemented"
   }
 }
