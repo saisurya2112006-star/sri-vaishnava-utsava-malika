@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T07:36:59+00:00",
+  "checked_at_utc": "2026-12-15T08:39:44+00:00",
   "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
   "results": [
     {
@@ -63,6 +63,21 @@
       "content_changed": false
     },
     {
+      "url": "https://news.tirumala.org/ttd-2027-calendars-and-diaries-available-for-online-booking-_-%E0%B0%AD%E0%B0%95%E0%B1%8D%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B0%95%E0%B1%81-%E0%B0%86%E0%B0%A8%E0%B1%8D%E0%B0%B2%E0%B1%88%E0%B0%A8/",
+      "labels": [
+        "Tirumala Tirupati Devasthanams (TTD) [url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://news.tirumala.org/ttd-2027-calendars-and-diaries-available-for-online-booking-_-%E0%B0%AD%E0%B0%95%E0%B1%8D%E0%B0%A4%E0%B1%81%E0%B0%B2%E0%B0%95%E0%B1%81-%E0%B0%86%E0%B0%A8%E0%B1%8D%E0%B0%B2%E0%B1%88%E0%B0%A8/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 102380,
+      "sha256_sample": "26ddd4dc0710b9796a3552867a9028f8d7baf92ac3468270d49bfbd4809a75b7",
+      "title": "TTD 2027 CALENDARS AND DIARIES AVAILABLE FOR ONLINE BOOKING _ భక్తులకు ఆన్‌లైన్‌లో టీటీడీ 2027 క్యాలెండర్లు, డైరీల బుకింగ్ సదుపాయం &#8211; TTD News",
+      "error": null,
+      "content_changed": false
+    },
+    {
       "url": "https://tirumala.org/",
       "labels": [
         "TTD [url]"
@@ -72,10 +87,10 @@
       "final_url": "https://tirumala.org/",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 229116,
-      "sha256_sample": "946a9a48269372764a7bdc0c9d8ba69c8fcf13b6d1436be1c662131e4a33968d",
+      "sha256_sample": "aab077d68e3eb2d8ddfce23d9e6267c3599be9578ea2bd3542f5cd7520f7733b",
       "title": "Tirumala Tirupati Devasthanams (Official Website)",
       "error": null,
-      "content_changed": false
+      "content_changed": true
     },
     {
       "url": "https://usapanchang.com/panchang/2027/Hyderabad/Telangana/India/",
@@ -101,11 +116,11 @@
       "http_status": 200,
       "final_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
       "content_type": "text/html; charset=utf-8",
-      "bytes_sampled": 117907,
-      "sha256_sample": "fa69d524ebe29c1a4af3afbe3866f31855b30b0aeb766c8208d5af9711131963",
+      "bytes_sampled": 117905,
+      "sha256_sample": "e4b7c95c473fa03ec2e02e8481bcc7ce04c89d72b10c0d330a30ef44c5cbeeab",
       "title": "Bhadrachalam Vaikunta Ekadasi Adhyayanotsavams underway: Kurmavatara darshan today ahead of Dec 20 Uttara Dwara | ఆంధ్రావని",
       "error": null,
-      "content_changed": false
+      "content_changed": true
     },
     {
       "url": "https://www.mypanchang.com/parakala?locid=1252948",
