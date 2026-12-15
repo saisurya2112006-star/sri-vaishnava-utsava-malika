@@ -16,7 +16,7 @@ A Discord calendar bot for Śrī Vaiṣṇava observances.
 - Do not post political, celebrity, land-dispute, or unrelated news.
 
 ## Notifications
-- The scheduled workflow runs once daily at **12:00 AM IST**.
+- The announcement workflow runs **hourly**. Each run checks the current India calendar date, so a delayed or failed run can be retried later on the same festival day.
 - It announces events dated for that same calendar day (not the previous or following day).
 - Ekadashi and Dwadashi entries are excluded because the separate Sri Ekadashi Seva bot handles them.
 - The bot uses a curated, version-controlled calendar snapshot in `events.json`. Once an annual calendar is transcribed and verified, announcements do **not** depend on the source website being online or updated on the event day.
@@ -58,7 +58,7 @@ The reconciliation engine must prefer **not merging** over an unsupported merge.
 3. Add repository secrets:
    - `DISCORD_TOKEN` — bot token (never share it in chat).
    - `DISCORD_CHANNEL_ID` — destination channel ID.
-4. GitHub Actions runs the bot daily at 12:00 AM IST.
+4. GitHub Actions checks the bot hourly; the persistent ledger prevents duplicate festival announcements.
 
 ## Event data and source archive
 See `events.json`. Each event needs a date in `YYYY-MM-DD`, title, category, and source attribution. If authorities differ, create separate entries with clear source labels.
@@ -98,7 +98,7 @@ The calendar remains incomplete. the full TTD Panchangam, Bhadrachalam's officia
 
 ## Source monitoring (availability only)
 
-A weekly GitHub Actions job checks the configured primary and secondary source URLs, records HTTP reachability, final URL, sampled-content fingerprints and detected page changes in `source_status.json`. A changed or unavailable source is a review signal only: the monitor never changes event dates, verifies a festival, or publishes announcements. Human/source-authority review remains required. The monitor also runs when its own configuration changes on `main`.
+A daily GitHub Actions job checks the configured primary and secondary source URLs, records HTTP reachability, final URL, sampled-content fingerprints and detected page changes in `source_status.json`. A changed or unavailable source is a review signal only: the monitor never changes event dates, verifies a festival, or publishes announcements. Human/source-authority review remains required. The monitor also runs when its own configuration changes on `main`.
 
 The Bhadrachalam calendar currently has secondary-reported pending claims for the December 2026 Adhyayanotsavam period, Teppotsavam and Vilasotsavams. The 2027 Śrī Rāma Navamī date has been added as a secondary Hyderabad Panchangam claim. None of these are eligible for Discord announcements until primary temple confirmation.
 
