@@ -1,7 +1,9 @@
 name: Utsava Malika Announcements
 on:
+  # Run hourly so a delayed or failed scheduled run is retried during the same
+  # festival date. The bot's persistent ledger prevents duplicate messages.
   schedule:
-    - cron: "30 18 * * *" # 00:00 IST; GitHub scheduling is best-effort
+    - cron: "0 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,6 +16,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
