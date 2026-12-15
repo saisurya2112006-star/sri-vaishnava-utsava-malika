@@ -52,7 +52,7 @@ def fetch(url: str, limit: int = 40_000_000):
         "Accept": "text/html,application/pdf,*/*",
         "Accept-Language": "en-US,en;q=0.9",
     })
-    with urlopen(req, timeout=60) as response:
+    with urlopen(req, timeout=30) as response:
         body = response.read(limit)
         return body, response.geturl(), response.headers.get("Content-Type", "")
 
@@ -107,7 +107,16 @@ def discover():
 def locate_pdf(publication):
     if publication.get("fallback"):
         return CURRENT_PDF
-    body, final_url, _ = fetch(publication["detail_url"], 8_000_000)
+    try:
+        body, final_url, _ = fetch(publication["detail_url"], 8_000_000)
+    except Exception as exc:
+        # TTD's detail endpoint intermittently stalls even while its official
+        # catalogue and direct PDF remain available. Use the pinned official
+        # PDF only for the exact known edition; never guess a future PDF URL.
+        if (publication.get("start_year"), publication.get("end_year")) == (2026, 2027):
+            print(f"TTD detail page unavailable ({type(exc).__name__}); using verified official 2026-27 PDF URL.")
+            return CURRENT_PDF
+        raise
     decoded = html.unescape(body.decode("utf-8", "replace"))
     parser = Anchors()
     parser.feed(decoded)
