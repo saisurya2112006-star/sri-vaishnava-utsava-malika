@@ -52,8 +52,8 @@
         "Dhanurmasam",
         "Adhyayanotsavam"
       ],
-      "availability": "Official 2026-27 Parabhava Panchangam listing found; full source document not yet extracted into repository.",
-      "status": "annual calendar identified; full transcription pending"
+      "availability": "The official 2026-27 Parabhava Panchangam listing has been identified but its full contents have not yet been extracted. Official TTD press releases have independently verified selected December 2026 Tirumala observances (Adhyayanotsavams commencement, Dhanurmasam, Tiruppavai commencement, Chinna Sattumora, Pranaya Kalaha Mahotsavam, Vaikuntha Dwara Darshanam dates, Pedda Sattumora, and Sri Swami Teertha Mukkoti/Cakrasnanam).",
+      "status": "selected December 2026 observances verified; full annual Panchangam transcription pending"
     },
     {
       "authority": "Śrī Sītārāmacandra Swāmy Devasthanam, Bhadrachalam",
@@ -96,7 +96,7 @@
     "vishnu_avatar_jayantis": "partial: Varaha Jayanti entry exists; full list and source verification pending",
     "sampradaya_observances": "partial",
     "divya_desam_annual_utsavams": "not yet comprehensively collected",
-    "ttd_annual_calendar": "partial; some December 2026 notices entered",
+    "ttd_annual_calendar": "Selected December 2026 observances verified from official TTD press releases; complete 2026-27 annual Panchangam not yet transcribed.",
     "bhadrachalam_annual_calendar": "not yet populated",
     "daily_tiruppavai": "commencement date entered; the daily 30-pasuram sequence and reminder feature are not implemented"
   }
