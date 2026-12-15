@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'parakala_import.py'
+      - 'calendar_sync.py'
+      - 'events.json'
       - 'tests/test_parakala_import.py'
       - 'tests/fixtures/parakala_sample.html'
       - '.github/workflows/import-parakala.yml'
@@ -27,6 +29,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_parakala_import.py' -v
       - name: Fetch and extract source candidates
         run: python parakala_import.py
+      - name: Test official calendar auto-sync
+        run: python -m unittest discover -s tests -p 'test_calendar_sync.py' -v
       - name: Sync official Parakala dates into approved calendar
         run: python calendar_sync.py
       - name: Validate updated approved calendar
