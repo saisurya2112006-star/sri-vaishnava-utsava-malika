@@ -6,6 +6,7 @@ on:
       - 'calendar_sync.py'
       - 'events.json'
       - 'tests/test_parakala_import.py'
+      - 'tests/test_calendar_sync.py'
       - 'tests/fixtures/parakala_sample.html'
       - '.github/workflows/import-parakala.yml'
   schedule:
