@@ -46,6 +46,48 @@ def is_official_mutt_claim(candidate: dict) -> bool:
     )
 
 
+def collapse_exact_source_aliases(events: list[dict]) -> list[dict]:
+    """Merge only same-date, same-authority, same-URL orthographic aliases."""
+    output = []
+    positions = {}
+    for event in events:
+        if not isinstance(event, dict):
+            output.append(event)
+            continue
+        source = event.get("source_url", "")
+        authority = event.get("authority", "")
+        eligible = (
+            authority == "Parakāla Maṭham"
+            and source.startswith("https://" + OFFICIAL_HOST + OFFICIAL_PATH)
+            and event.get("event_type") == "Thirunakṣatram"
+            and event.get("date")
+        )
+        if not eligible:
+            output.append(event)
+            continue
+        key = (event["date"], authority, source, normalise_name(str(event.get("title", ""))))
+        if key not in positions:
+            positions[key] = len(output)
+            event.setdefault("name_variants", [])
+            if event.get("title") and event["title"] not in event["name_variants"]:
+                event["name_variants"].append(event["title"])
+            output.append(event)
+            continue
+        primary = output[positions[key]]
+        variants = primary.setdefault("name_variants", [])
+        for name in [event.get("title"), *event.get("name_variants", [])]:
+            if name and name not in variants:
+                variants.append(name)
+        for field, value in (
+            ("source_alias_claim_ids", event.get("claim_id")),
+            ("source_alias_event_ids", event.get("event_id")),
+        ):
+            values = primary.setdefault(field, [])
+            if value and value != primary.get("claim_id") and value != primary.get("event_id") and value not in values:
+                values.append(value)
+    return output
+
+
 def promote(calendar: dict, candidate_payload: dict, verified_at: str | None = None) -> tuple[dict, int]:
     if not isinstance(calendar.get("events"), list):
         raise ValueError("events.json must contain an events array")
@@ -53,6 +95,7 @@ def promote(calendar: dict, candidate_payload: dict, verified_at: str | None = N
     if not isinstance(candidates, list):
         raise ValueError("candidate payload must contain a candidates array")
 
+    calendar["events"] = collapse_exact_source_aliases(calendar["events"])
     timestamp = verified_at or datetime.now(timezone.utc).isoformat()
     added = 0
     for candidate in candidates:
