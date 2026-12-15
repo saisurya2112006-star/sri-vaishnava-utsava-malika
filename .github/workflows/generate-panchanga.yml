@@ -1,5 +1,12 @@
 name: Generate Future Panchanga
 on:
+  push:
+    branches: [main]
+    paths:
+      - "panchanga_engine.py"
+      - "panchanga_config.json"
+      - "requirements.txt"
+      - ".github/workflows/generate-panchanga.yml"
   schedule:
     - cron: "0 3 1 1 *"
   workflow_dispatch:
