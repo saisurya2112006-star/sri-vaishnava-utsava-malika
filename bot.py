@@ -14,11 +14,10 @@ def load_events():
         return json.load(f).get("events", [])
 
 
-def render(event, is_evening):
-    heading = "📅 **Tomorrow's observance**" if is_evening else "🪔 **Today's observance**"
+def render(event):
     lines = [
         "🌸 **Śrī Vaiṣṇava Utsava Mālikā**",
-        heading,
+        "📅 **Tomorrow's observance**",
         f"🙏 **{event['title']}**",
         f"**Category:** {event.get('category', 'Śrī Vaiṣṇava observance')}",
     ]
@@ -32,9 +31,9 @@ def render(event, is_evening):
 async def main():
     token = os.environ["DISCORD_TOKEN"]
     channel_id = int(os.environ["DISCORD_CHANNEL_ID"])
-    now = datetime.now(IST)
-    is_evening = now.hour >= 12
-    target = now.date() + (timedelta(days=1) if is_evening else timedelta())
+
+    # At 12:00 AM IST, announce observances for the following calendar date.
+    target = datetime.now(IST).date() + timedelta(days=1)
 
     events = load_events()
     excluded = {"ekadashi", "dwadashi"}
@@ -59,7 +58,7 @@ async def main():
                 )
             else:
                 for event in matches:
-                    await channel.send(render(event, is_evening))
+                    await channel.send(render(event))
                 if not matches:
                     print(f"No verified observances for {target.isoformat()}.")
         finally:
