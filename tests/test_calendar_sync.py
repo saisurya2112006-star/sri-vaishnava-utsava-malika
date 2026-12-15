@@ -53,6 +53,19 @@ class CalendarSyncTests(unittest.TestCase):
         self.assertEqual(added2, 0)
         self.assertEqual(len(second["events"]), 1)
 
+    def test_collapses_existing_same_source_transliteration_aliases(self):
+        base, _ = promote({"events": []}, {"candidates": [candidate(date="2026-12-20")]}, "2026-12-15T00:00:00Z")
+        first = base["events"][0]
+        alias = dict(first)
+        alias["title"] = "Śrīnivāsa Deśikendra (29th) Thirunakṣatram"
+        alias["claim_id"] = "legacy-alias-claim"
+        alias["event_id"] = "legacy-alias-event"
+        calendar, added = promote({"events": [first, alias]}, {"candidates": []}, "2026-12-16T00:00:00Z")
+        self.assertEqual(added, 0)
+        self.assertEqual(len(calendar["events"]), 1)
+        self.assertIn(alias["title"], calendar["events"][0]["name_variants"])
+        self.assertIn("legacy-alias-claim", calendar["events"][0]["source_alias_claim_ids"])
+
     def test_excludes_ekadashi(self):
         out, added = promote({"events": []}, {"candidates": [candidate(title="Ekadashi Thirunakshatram")]})
         self.assertEqual(added, 0)
