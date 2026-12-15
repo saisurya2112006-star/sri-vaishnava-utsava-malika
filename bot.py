@@ -49,7 +49,7 @@ async def main():
             if os.environ.get("TEST_MODE","").lower()=="true":
                 await channel.send("🌸 **Śrī Vaiṣṇava Utsava Mālikā**\n✅ Connection test passed. No calendar announcements were sent.\n*Śrīmate Rāmānujāya Namaḥ* 🙏");return
             for item in announcements:
-                key=announcement_key({"claim_id":item["claim_ids"][0],"announcement_group_id":None,"date":item["date"],"date_basis":item["date_basis"],"source_region":item["region"]})
+                key=announcement_key({"claim_id":item["claim_ids"][0],"announcement_group_id":item.get("announcement_group_id"),"date":item["date"],"date_basis":item["date_basis"],"source_region":item["region"]})
                 if key in sent: print("Already announced; skipping: "+item["canonical_name"]);continue
                 await channel.send(render(item));sent.add(key);save_sent_ids(sent)
                 print("Announced: "+item["canonical_name"])
