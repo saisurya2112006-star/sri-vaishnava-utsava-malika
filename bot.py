@@ -1,7 +1,7 @@
 import asyncio
 import json
 import os
-from datetime import datetime, timedelta
+from datetime import datetime
 from zoneinfo import ZoneInfo
 
 import discord
@@ -17,7 +17,7 @@ def load_events():
 def render(event):
     lines = [
         "🌸 **Śrī Vaiṣṇava Utsava Mālikā**",
-        "📅 **Tomorrow's observance**",
+        "📅 **Today's observance**",
         f"🙏 **{event['title']}**",
         f"**Category:** {event.get('category', 'Śrī Vaiṣṇava observance')}",
     ]
@@ -32,8 +32,8 @@ async def main():
     token = os.environ["DISCORD_TOKEN"]
     channel_id = int(os.environ["DISCORD_CHANNEL_ID"])
 
-    # At 12:00 AM IST, announce observances for the following calendar date.
-    target = datetime.now(IST).date() + timedelta(days=1)
+    # At 12:00 AM IST, announce observances occurring on this same date.
+    target = datetime.now(IST).date()
 
     events = load_events()
     excluded = {"ekadashi", "dwadashi"}
