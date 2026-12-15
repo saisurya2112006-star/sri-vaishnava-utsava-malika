@@ -1,37 +1,7 @@
 {
-  "checked_at_utc": "2026-12-15T11:00:43+00:00",
+  "checked_at_utc": "2026-12-15T11:20:16+00:00",
   "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
   "results": [
-    {
-      "url": "https://ahobilamutt.org/",
-      "labels": [
-        "Ahobila Maṭham [public_event_source_url]"
-      ],
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://ahobilamutt.org/",
-      "content_type": "text/html; charset=UTF-8",
-      "bytes_sampled": 287795,
-      "sha256_sample": "e93051ae7ca4fadb94471db429ce4bddcc1977f8c7c2beb0f620dbef7fb883df",
-      "title": "Main Home Page Home 01 - Ahobilamutt",
-      "error": null,
-      "content_changed": false
-    },
-    {
-      "url": "https://ahobilamutt.org/product-category/calendar/",
-      "labels": [
-        "Ahobila Maṭham [url]"
-      ],
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://ahobilamutt.org/product-category/calendar/",
-      "content_type": "text/html; charset=UTF-8",
-      "bytes_sampled": 145484,
-      "sha256_sample": "486ca72d070cdc61d65577bf84c261092cde7b41efe25ee7b1be3a6c62464d85",
-      "title": "Calendar - Ahobilamutt",
-      "error": null,
-      "content_changed": false
-    },
     {
       "url": "https://bhadradritemple.telangana.gov.in/",
       "labels": [
@@ -52,14 +22,14 @@
       "labels": [
         "TTD [calendar_url]"
       ],
-      "status": "unreachable",
-      "http_status": null,
-      "final_url": null,
-      "content_type": null,
-      "bytes_sampled": 0,
-      "sha256_sample": null,
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://ebooks.tirumala.org/search?key=search&value=PANCHANGAM",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 39,
+      "sha256_sample": "810739b8343d1c5c7da0c1da5bec5f9ddfc6adaa36c4d268b39a07edb39388f1",
       "title": null,
-      "error": "TimeoutError: The read operation timed out",
+      "error": null,
       "content_changed": false
     },
     {
@@ -102,7 +72,7 @@
       "final_url": "https://tirumala.org/",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 229116,
-      "sha256_sample": "583bfda3d2dcb5c738c40382ad54a04ff1b1cafc3b1022a640d19a03f06a9a04",
+      "sha256_sample": "5644f68a8bd71542e3bc5e580d6b65cd3e79167e08636f446b6765e572fdcb9c",
       "title": "Tirumala Tirupati Devasthanams (Official Website)",
       "error": null,
       "content_changed": true
@@ -132,7 +102,7 @@
       "final_url": "https://www.andavan.org/srivaishnavacalendar/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 158210,
-      "sha256_sample": "f5b6dafeb44265adb0a0d1a6cc13074c4d042363d4b9910c82928695995b08da",
+      "sha256_sample": "5393c45e3c6181283f3e073b96984e287f775a58c739fa78f9c504e928ed29f7",
       "title": "Srivaishnava Calendar - Srirangam Srimad Andavan Ashramam",
       "error": null,
       "content_changed": true
@@ -147,7 +117,7 @@
       "final_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 117905,
-      "sha256_sample": "12f03c6e068fb2948b59b8564860986727b9ddbe4ed40eac9f20e15b3da7a9ef",
+      "sha256_sample": "fe3947d7a2534680cf688c331998f90141bf91c4f9ef564159c3102f329cacdf",
       "title": "Bhadrachalam Vaikunta Ekadasi Adhyayanotsavams underway: Kurmavatara darshan today ahead of Dec 20 Uttara Dwara | ఆంధ్రావని",
       "error": null,
       "content_changed": true
