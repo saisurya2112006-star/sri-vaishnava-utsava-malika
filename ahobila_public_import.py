@@ -18,23 +18,23 @@ class Text(HTMLParser):
     def __init__(self):
         super().__init__(); self.parts=[]
     def handle_data(self,data):
-        value=re.sub(r"\\s+"," ",data).strip()
+        value=re.sub(r"\s+"," ",data).strip()
         if value: self.parts.append(value)
 
 def parse_public_notices(html, source_url=URL):
     parser=Text(); parser.feed(html)
     text=" ".join(parser.parts)
     # Restrict to dated public notices containing explicitly identifiable event terms.
-    date_re=re.compile(r"(?P<month>January|February|March|April|May|June|July|August|September|October|November|December)\\s+(?P<day>\\d{1,2})(?:st|nd|rd|th)?(?:\\s*(?:-|to|–|—)\\s*(?P<end>\\d{1,2})(?:st|nd|rd|th)?)?,?\\s*(?P<year>20\\d{2})",re.I)
+    date_re=re.compile(r"(?P<month>Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+(?P<day>\d{1,2})(?:st|nd|rd|th)?(?:\s*(?:-|to|–|—)\s*(?P<end>\d{1,2})(?:st|nd|rd|th)?)?,?\s*(?P<year>20\d{2})",re.I)
     allowed=("utsavam","thirunakshatram","aradhana","brahmotsavam","tada","adhyayana","jayanthi","jayanti")
     found={}
     for m in date_re.finditer(text):
         left=text[max(0,m.start()-180):m.start()]
         # Take the nearest sentence/heading fragment; avoid generic page text.
-        fragment=re.split(r"[.!?]\\s+",left)[-1].strip(" :;|•-")
+        fragment=re.split(r"[.!?]\s+",left)[-1].strip(" :;|•-")
         title=fragment[-120:].strip()
         if not title or not any(k in title.casefold() for k in allowed): continue
-        try: start=datetime.strptime(f"{m.group('month')} {m.group('day')} {m.group('year')}","%B %d %Y").date()
+        try: start=datetime.strptime(f"{m.group('month')} {m.group('day')} {m.group('year')}","%b %d %Y").date()
         except ValueError: continue
         end=start
         if m.group("end"):
@@ -65,6 +65,6 @@ def main():
       "policy":"Public notices only; review-only; never changes events.json or accesses paid calendars.",
       "candidates":candidates}
     OUT.parent.mkdir(parents=True,exist_ok=True)
-    OUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    OUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Ahobila public notice importer: {len(candidates)} review-only candidates.")
 if __name__=="__main__": main()
