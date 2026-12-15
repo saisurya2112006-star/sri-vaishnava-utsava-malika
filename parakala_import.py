@@ -22,8 +22,7 @@ CITY_PAGES = {
 }
 OUT = ROOT / "source_candidates" / "parakala.json"
 UA = "SVM-Calendar-Importer/1.0 (public source extraction; contact repository maintainer)"
-DATE_RE = re.compile(r"\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+"
-                     r"([A-Z][a-z]+)\s+(\d{1,2}),\s+(20\d{2})\b", re.I)
+DATE_RE = re.compile(r"\b([A-Z][a-z]+)\s+(\d{1,2}),\s+(20\d{2})\b", re.I)
 COUNTDOWN_RE = re.compile(r"^(?:In\s+\d+\s+days?\s+)?", re.I)
 ALLOWED = ("thirunakshatram", "tirunakshatram", "varaha jayanti",
            "ramanuja", "nammalvar", "azhwar", "alwar",
