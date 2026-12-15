@@ -153,6 +153,42 @@
       "correction_history": []
     },
     {
+      "date": "2026-12-18",
+      "title": "25th Thiru Adhyayana Uthsavam — commencement (Los Angeles)",
+      "canonical_name": "25th Thiru Adhyayana Uthsavam — commencement (Los Angeles)",
+      "name_variants": [
+        "25th Thiru Adhyayana Uthsavam — commencement (Los Angeles)"
+      ],
+      "category": "Temple utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "Ahobila Maṭham's official website lists the 25th Thiru Adhyayana Uthsavam in Los Angeles from 18–27 December 2026. This record announces the published commencement date; the listing is specific to that venue.",
+      "source": "Official Ahobila Maṭham website — https://ahobilamutt.org/",
+      "source_label": "Official Ahobila Maṭham website, Upcoming Events / Religious Calendar",
+      "source_url": "https://ahobilamutt.org/",
+      "source_year": "2026",
+      "authority": "Ahobila Maṭham",
+      "source_region": "Ahobila Maṭham event listing; venue as published",
+      "event_id": "svm-ahobila-adhyayana-2026-la",
+      "claim_id": "claim-svm-ahobila-adhyayana-2026-la",
+      "date_basis": "source_published_civil_date",
+      "region": "Ahobila Maṭham event listing; venue as published",
+      "identity_status": "verified",
+      "announcement_group_id": null,
+      "review_status": "verified",
+      "verification": {
+        "status": "verified",
+        "method": "Exact event name and published civil date/range checked against the official Ahobila Maṭham website event listing.",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "Verified only for the specific event listing and date range published by Ahobila Maṭham; not a universal date claim."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
       "date": "2026-12-19",
       "title": "Bhadrachalam Teppotsavam (reported schedule)",
       "canonical_name": "Bhadrachalam Teppotsavam (reported schedule)",
@@ -550,42 +586,6 @@
     },
     {
       "date": "2026-12-29",
-      "title": "Concluding Day of Vaikuṇṭha Dvāra Darśanam",
-      "category": "Temple utsavam",
-      "details": "TTD schedules the ten-day Vaikuṇṭha Dvāra Darśanam from 20 to 29 December 2026. This dated entry records the observance on this civil date; 20 and 21 December are not entered here because the separate Ekadashi/Dwadashi bot handles those dates.",
-      "source": "TTD official announcement, 30 November 2026 — https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
-      "event_id": "svm-ttd-vaikuntha-dwara-2026",
-      "canonical_name": "Concluding Day of Vaikuṇṭha Dvāra Darśanam",
-      "name_variants": [
-        "Pedda Sattumora and concluding day of Vaikuṇṭha Dvāra Darśanam"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Tirumala, Andhra Pradesh",
-      "claim_id": "claim-ttd-vaikuntha-dwara-2026-12-29",
-      "review_status": "verified",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "verified",
-      "announcement_group_id": null,
-      "event_type": "Temple Utsavam",
-      "authority": "Tirumala Tirupati Devasthanams (TTD)",
-      "source_url": "https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
-      "source_year": "2026",
-      "source_label": "TTD official press release, 10 December 2026",
-      "source_region": "Tirumala, Andhra Pradesh",
-      "verification": {
-        "status": "verified",
-        "method": "Date and observance checked against the cited official TTD press release",
-        "verified_by": "SVM source audit",
-        "verified_at": "2026-12-15T00:00:00+05:30",
-        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2026-12-29",
       "title": "Pedda Sattumora at Śrī Venkateśvara Temple",
       "category": "Temple observance",
       "details": "TTD lists Pedda Sattumora at the Śrī Venkateśvara Temple on 29 December 2026.",
@@ -610,6 +610,42 @@
       "source_url": "https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
       "source_year": "2026",
       "source_label": "TTD official December 2026 religious-events notice, 30 November 2026",
+      "source_region": "Tirumala, Andhra Pradesh",
+      "verification": {
+        "status": "verified",
+        "method": "Date and observance checked against the cited official TTD press release",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
+      },
+      "correction_history": []
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Concluding Day of Vaikuṇṭha Dvāra Darśanam",
+      "category": "Temple utsavam",
+      "details": "TTD schedules the ten-day Vaikuṇṭha Dvāra Darśanam from 20 to 29 December 2026. This dated entry records the observance on this civil date; 20 and 21 December are not entered here because the separate Ekadashi/Dwadashi bot handles those dates.",
+      "source": "TTD official announcement, 30 November 2026 — https://news.tirumala.org/important-religious-events-in-tirumala-during-december/",
+      "event_id": "svm-ttd-vaikuntha-dwara-2026",
+      "canonical_name": "Concluding Day of Vaikuṇṭha Dvāra Darśanam",
+      "name_variants": [
+        "Pedda Sattumora and concluding day of Vaikuṇṭha Dvāra Darśanam"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Tirumala, Andhra Pradesh",
+      "claim_id": "claim-ttd-vaikuntha-dwara-2026-12-29",
+      "review_status": "verified",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "verified",
+      "announcement_group_id": null,
+      "event_type": "Temple Utsavam",
+      "authority": "Tirumala Tirupati Devasthanams (TTD)",
+      "source_url": "https://news.tirumala.org/elaborate-arrangements-in-offing-for-vaikuntha-dwara-darshanams-eo/",
+      "source_year": "2026",
+      "source_label": "TTD official press release, 10 December 2026",
       "source_region": "Tirumala, Andhra Pradesh",
       "verification": {
         "status": "verified",
@@ -691,6 +727,42 @@
         "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
       },
       "correction_history": []
+    },
+    {
+      "date": "2027-01-11",
+      "title": "100 Tada Uthsavam at Dasavathara Sannidhi, Srirangam",
+      "canonical_name": "100 Tada Uthsavam at Dasavathara Sannidhi, Srirangam",
+      "name_variants": [
+        "100 Tada Uthsavam at Dasavathara Sannidhi, Srirangam"
+      ],
+      "category": "Temple utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "Ahobila Maṭham's official website lists the 100 Tada Uthsavam at Dasavathara Sannidhi, Srirangam on 11 January 2027.",
+      "source": "Official Ahobila Maṭham website — https://ahobilamutt.org/",
+      "source_label": "Official Ahobila Maṭham website, Upcoming Events / Religious Calendar",
+      "source_url": "https://ahobilamutt.org/",
+      "source_year": "2027",
+      "authority": "Ahobila Maṭham",
+      "source_region": "Ahobila Maṭham event listing; venue as published",
+      "event_id": "svm-ahobila-100-tada-2027",
+      "claim_id": "claim-svm-ahobila-100-tada-2027",
+      "date_basis": "source_published_civil_date",
+      "region": "Ahobila Maṭham event listing; venue as published",
+      "identity_status": "verified",
+      "announcement_group_id": null,
+      "review_status": "verified",
+      "verification": {
+        "status": "verified",
+        "method": "Exact event name and published civil date/range checked against the official Ahobila Maṭham website event listing.",
+        "verified_by": "SVM source audit",
+        "verified_at": "2026-12-15T00:00:00+05:30",
+        "notes": "Verified only for the specific event listing and date range published by Ahobila Maṭham; not a universal date claim."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     },
     {
       "date": "2027-01-11",
@@ -946,42 +1018,6 @@
     },
     {
       "date": "2027-05-04",
-      "title": "Abhinava Vāgīśa (36th) Thirunakṣatram",
-      "category": "Ācārya Thirunakṣatram",
-      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
-      "source": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
-      "event_id": "svm-event-84925716",
-      "canonical_name": "Abhinava Vāgīśa (36th) Thirunakṣatram",
-      "name_variants": [
-        "Abhinava Vāgīśa (36th) Thirunakṣatram"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Not specified by source",
-      "claim_id": "claim-a67da9f8",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Acharya Thirunakshatram",
-      "authority": "Parakāla Maṭham (secondary listing)",
-      "source_url": "https://www.mypanchang.com/parakala?locid=1253102",
-      "source_year": null,
-      "source_label": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
-      "source_region": "Not specified by source",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-05-04",
       "title": "Varāha Jayanti — Parakāla Maṭham observance",
       "category": "Viṣṇu Avatāra Jayanti",
       "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
@@ -1002,6 +1038,42 @@
       "identity_status": "needs_review",
       "announcement_group_id": null,
       "event_type": "Viṣṇu Avatāra Jayanti",
+      "authority": "Parakāla Maṭham (secondary listing)",
+      "source_url": "https://www.mypanchang.com/parakala?locid=1253102",
+      "source_year": null,
+      "source_label": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
+      "source_region": "Not specified by source",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+      },
+      "correction_history": []
+    },
+    {
+      "date": "2027-05-04",
+      "title": "Abhinava Vāgīśa (36th) Thirunakṣatram",
+      "category": "Ācārya Thirunakṣatram",
+      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
+      "source": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
+      "event_id": "svm-event-84925716",
+      "canonical_name": "Abhinava Vāgīśa (36th) Thirunakṣatram",
+      "name_variants": [
+        "Abhinava Vāgīśa (36th) Thirunakṣatram"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Not specified by source",
+      "claim_id": "claim-a67da9f8",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Acharya Thirunakshatram",
       "authority": "Parakāla Maṭham (secondary listing)",
       "source_url": "https://www.mypanchang.com/parakala?locid=1253102",
       "source_year": null,
@@ -1054,43 +1126,6 @@
     },
     {
       "date": "2027-05-10",
-      "title": "Bhagavad Rāmānuja Thirunakṣatram",
-      "category": "Ācārya Thirunakṣatram",
-      "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
-      "source": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "canonical_id": "ramanuja-thirunakshatram-2027",
-      "event_id": "svm-event-e48e5a96",
-      "canonical_name": "Bhagavad Rāmānuja Thirunakṣatram",
-      "name_variants": [
-        "Bhagavad Rāmānuja Thirunakṣatram"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Hyderabad, Telangana",
-      "claim_id": "claim-a0d55108",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Acharya Thirunakshatram",
-      "authority": "Global Panchang (regional secondary Panchangam)",
-      "source_url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "source_year": null,
-      "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "source_region": "Hyderabad, Telangana",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-05-10",
       "title": "Bhagavad Rāmānuja Thirunakṣatram — Parakāla Maṭham listing",
       "category": "Ācārya Thirunakṣatram",
       "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
@@ -1117,6 +1152,43 @@
       "source_year": null,
       "source_label": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
       "source_region": "Not specified by source",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+      },
+      "correction_history": []
+    },
+    {
+      "date": "2027-05-10",
+      "title": "Bhagavad Rāmānuja Thirunakṣatram",
+      "category": "Ācārya Thirunakṣatram",
+      "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
+      "source": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "canonical_id": "ramanuja-thirunakshatram-2027",
+      "event_id": "svm-event-e48e5a96",
+      "canonical_name": "Bhagavad Rāmānuja Thirunakṣatram",
+      "name_variants": [
+        "Bhagavad Rāmānuja Thirunakṣatram"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Hyderabad, Telangana",
+      "claim_id": "claim-a0d55108",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Acharya Thirunakshatram",
+      "authority": "Global Panchang (regional secondary Panchangam)",
+      "source_url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "source_year": null,
+      "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "source_region": "Hyderabad, Telangana",
       "verification": {
         "status": "pending",
         "method": null,
@@ -1200,6 +1272,42 @@
     },
     {
       "date": "2027-05-20",
+      "title": "Raṅganātha Brahmatantra (30th) Thirunakṣatram",
+      "category": "Ācārya Thirunakṣatram",
+      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
+      "source": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
+      "event_id": "svm-event-60fabdfe",
+      "canonical_name": "Raṅganātha Brahmatantra (30th) Thirunakṣatram",
+      "name_variants": [
+        "Raṅganātha Brahmatantra (30th) Thirunakṣatram"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Not specified by source",
+      "claim_id": "claim-edbbc781",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Acharya Thirunakshatram",
+      "authority": "Parakāla Maṭham (secondary listing)",
+      "source_url": "https://www.mypanchang.com/parakala?locid=1253102",
+      "source_year": null,
+      "source_label": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
+      "source_region": "Not specified by source",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+      },
+      "correction_history": []
+    },
+    {
+      "date": "2027-05-20",
       "title": "Nammāḻvār Thirunakṣatram",
       "category": "Āḻvār Thirunakṣatram",
       "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
@@ -1273,19 +1381,19 @@
       "correction_history": []
     },
     {
-      "date": "2027-05-20",
-      "title": "Raṅganātha Brahmatantra (30th) Thirunakṣatram",
+      "date": "2027-06-23",
+      "title": "Kṛṣṇa Brahmatantra (31st) Thirunakṣatram",
       "category": "Ācārya Thirunakṣatram",
       "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
       "source": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
-      "event_id": "svm-event-60fabdfe",
-      "canonical_name": "Raṅganātha Brahmatantra (30th) Thirunakṣatram",
+      "event_id": "svm-event-5e20d75e",
+      "canonical_name": "Kṛṣṇa Brahmatantra (31st) Thirunakṣatram",
       "name_variants": [
-        "Raṅganātha Brahmatantra (30th) Thirunakṣatram"
+        "Kṛṣṇa Brahmatantra (31st) Thirunakṣatram"
       ],
       "date_basis": "source_published_civil_date",
       "region": "Not specified by source",
-      "claim_id": "claim-edbbc781",
+      "claim_id": "claim-85d1b30e",
       "review_status": "needs_review",
       "relationship": {
         "type": "standalone",
@@ -1309,19 +1417,19 @@
       "correction_history": []
     },
     {
-      "date": "2027-06-23",
-      "title": "Kṛṣṇa Brahmatantra (31st) Thirunakṣatram",
+      "date": "2027-07-12",
+      "title": "Vāgīśa Brahmatantra (32nd) Thirunakṣatram",
       "category": "Ācārya Thirunakṣatram",
       "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
       "source": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
-      "event_id": "svm-event-5e20d75e",
-      "canonical_name": "Kṛṣṇa Brahmatantra (31st) Thirunakṣatram",
+      "event_id": "svm-event-76ea77f4",
+      "canonical_name": "Vāgīśa Brahmatantra (32nd) Thirunakṣatram",
       "name_variants": [
-        "Kṛṣṇa Brahmatantra (31st) Thirunakṣatram"
+        "Vāgīśa Brahmatantra (32nd) Thirunakṣatram"
       ],
       "date_basis": "source_published_civil_date",
       "region": "Not specified by source",
-      "claim_id": "claim-85d1b30e",
+      "claim_id": "claim-f5c4d7b5",
       "review_status": "needs_review",
       "relationship": {
         "type": "standalone",
@@ -1371,42 +1479,6 @@
       "source_year": null,
       "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
       "source_region": "Hyderabad, Telangana",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-07-12",
-      "title": "Vāgīśa Brahmatantra (32nd) Thirunakṣatram",
-      "category": "Ācārya Thirunakṣatram",
-      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
-      "source": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
-      "event_id": "svm-event-76ea77f4",
-      "canonical_name": "Vāgīśa Brahmatantra (32nd) Thirunakṣatram",
-      "name_variants": [
-        "Vāgīśa Brahmatantra (32nd) Thirunakṣatram"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Not specified by source",
-      "claim_id": "claim-f5c4d7b5",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Acharya Thirunakshatram",
-      "authority": "Parakāla Maṭham (secondary listing)",
-      "source_url": "https://www.mypanchang.com/parakala?locid=1253102",
-      "source_year": null,
-      "source_label": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
-      "source_region": "Not specified by source",
       "verification": {
         "status": "pending",
         "method": null,
@@ -1706,6 +1778,42 @@
     },
     {
       "date": "2027-10-10",
+      "title": "Śrī Vedānta Deśika Thirunakṣatram",
+      "category": "Ācārya Thirunakṣatram",
+      "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
+      "source": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "event_id": "svm-event-13e1d5bb",
+      "canonical_name": "Śrī Vedānta Deśika Thirunakṣatram",
+      "name_variants": [
+        "Śrī Vedānta Deśika Thirunakṣatram"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Hyderabad, Telangana",
+      "claim_id": "claim-febec789",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Acharya Thirunakshatram",
+      "authority": "Global Panchang (regional secondary Panchangam)",
+      "source_url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "source_year": null,
+      "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "source_region": "Hyderabad, Telangana",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+      },
+      "correction_history": []
+    },
+    {
+      "date": "2027-10-10",
       "title": "Nigamānta Mahādeśika Thirunakṣatram — Parakāla Maṭham listing",
       "category": "Ācārya Thirunakṣatram",
       "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
@@ -1767,42 +1875,6 @@
       "source_year": null,
       "source_label": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102",
       "source_region": "Not specified by source",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-10-10",
-      "title": "Śrī Vedānta Deśika Thirunakṣatram",
-      "category": "Ācārya Thirunakṣatram",
-      "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
-      "source": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "event_id": "svm-event-13e1d5bb",
-      "canonical_name": "Śrī Vedānta Deśika Thirunakṣatram",
-      "name_variants": [
-        "Śrī Vedānta Deśika Thirunakṣatram"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Hyderabad, Telangana",
-      "claim_id": "claim-febec789",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Acharya Thirunakshatram",
-      "authority": "Global Panchang (regional secondary Panchangam)",
-      "source_url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "source_year": null,
-      "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "source_region": "Hyderabad, Telangana",
       "verification": {
         "status": "pending",
         "method": null,
@@ -1886,42 +1958,6 @@
     },
     {
       "date": "2027-11-06",
-      "title": "Piḷḷai Lokācārya Thirunakṣatram",
-      "category": "Ācārya Thirunakṣatram",
-      "details": "Srirangam sampradāya calendar date. This is a secondary cross-check and must be reconciled with the Andhra Pradesh Maṭham/temple calendar before final confirmation.",
-      "source": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
-      "event_id": "svm-event-9add679f",
-      "canonical_name": "Piḷḷai Lokācārya Thirunakṣatram",
-      "name_variants": [
-        "Piḷḷai Lokācārya Thirunakṣatram"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Srirangam, Tamil Nadu",
-      "claim_id": "claim-755b8d51",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Acharya Thirunakshatram",
-      "authority": "Vyloka (secondary Śrī Vaiṣṇava calendar)",
-      "source_url": "https://vyloka.in/calendar?m=2027-01",
-      "source_year": null,
-      "source_label": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
-      "source_region": "Srirangam, Tamil Nadu",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-11-06",
       "title": "Poigai Āḻvār Thirunakṣatram",
       "category": "Āḻvār Thirunakṣatram",
       "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
@@ -1947,6 +1983,42 @@
       "source_year": null,
       "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
       "source_region": "Hyderabad, Telangana",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+      },
+      "correction_history": []
+    },
+    {
+      "date": "2027-11-06",
+      "title": "Piḷḷai Lokācārya Thirunakṣatram",
+      "category": "Ācārya Thirunakṣatram",
+      "details": "Srirangam sampradāya calendar date. This is a secondary cross-check and must be reconciled with the Andhra Pradesh Maṭham/temple calendar before final confirmation.",
+      "source": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
+      "event_id": "svm-event-9add679f",
+      "canonical_name": "Piḷḷai Lokācārya Thirunakṣatram",
+      "name_variants": [
+        "Piḷḷai Lokācārya Thirunakṣatram"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Srirangam, Tamil Nadu",
+      "claim_id": "claim-755b8d51",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Acharya Thirunakshatram",
+      "authority": "Vyloka (secondary Śrī Vaiṣṇava calendar)",
+      "source_url": "https://vyloka.in/calendar?m=2027-01",
+      "source_year": null,
+      "source_label": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
+      "source_region": "Srirangam, Tamil Nadu",
       "verification": {
         "status": "pending",
         "method": null,
