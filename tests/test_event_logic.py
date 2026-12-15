@@ -65,5 +65,9 @@ class EventIdentityTests(unittest.TestCase):
         bad = ev("x", "Bad date", "2027-02-30")
         self.assertIn("invalid:date", validate_event(bad))
 
+    def test_noncanonical_date_format_fails_validation(self):
+        bad = ev("x", "Bad date format", "20270510")
+        self.assertTrue(any(x.startswith("invalid:date_format") for x in validate_event(bad)))
+
 if __name__ == "__main__":
     unittest.main()
