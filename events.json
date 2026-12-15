@@ -3,7 +3,24 @@
   "region": "Andhra Pradesh",
   "calendar_authorities": [
     "Ahobila Maṭham",
-    "Parakāla Maṭham"
+    "Parakāla Maṭham",
+    "Tirumala Tirupati Devasthanams (TTD)",
+    "Śrī Sītārāmacandra Swāmy Temple, Bhadrachalam"
   ],
-  "events": []
+  "events": [
+    {
+      "date": "2026-12-16",
+      "title": "Dhanurmasam Commencement",
+      "category": "Dhanurmasam",
+      "details": "Dhanurmasam begins at 7:04 PM in Tirumala. Āṇḍāḷ Godā Devī's Tiruppāvai observance is associated with this sacred month.",
+      "source": "TTD official announcement, 11 December 2026 — https://news.tirumala.org/dhanurmasam-to-commence-from-december-16/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Commencement of Daily Āṇḍāḷ Tiruppāvai Recitation",
+      "category": "Tiruppāvai",
+      "details": "TTD states that Tiruppāvai recitation replaces Suprabhātam from 17 December through 14 January 2027. This is the first day of the daily recitation, not Āṇḍāḷ's Thirunakṣatram.",
+      "source": "TTD official announcement, 11 December 2026 — https://news.tirumala.org/dhanurmasam-to-commence-from-december-16/"
+    }
+  ]
 }
