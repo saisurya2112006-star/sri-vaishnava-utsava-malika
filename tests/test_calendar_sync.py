@@ -54,7 +54,7 @@ class CalendarSyncTests(unittest.TestCase):
         self.assertEqual(len(second["events"]), 1)
 
     def test_collapses_existing_same_source_transliteration_aliases(self):
-        base, _ = promote({"events": []}, {"candidates": [candidate(date="2026-12-20")]}, "2026-12-15T00:00:00Z")
+        base, _ = promote({"events": []}, {"candidates": [candidate(title="Srinivasa Deshikendra Thirunakshatram", date="2026-12-20")]}, "2026-12-15T00:00:00Z")
         first = base["events"][0]
         alias = dict(first)
         alias["title"] = "Śrīnivāsa Deśikendra (29th) Thirunakṣatram"
