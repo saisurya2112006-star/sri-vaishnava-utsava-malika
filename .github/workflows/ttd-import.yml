@@ -1,0 +1,42 @@
+name: Discover Latest TTD Annual Panchangam
+on:
+  push:
+    paths:
+      - 'ttd_import.py'
+      - 'tests/test_ttd_import.py'
+      - '.github/workflows/ttd-import.yml'
+  schedule:
+    - cron: "47 2 * * *" # Daily, 08:17 IST; detects newly published annual editions
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: svm-ttd-import
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install PDF text extractor
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - name: Test TTD year discovery
+        run: python -m unittest discover -s tests -p 'test_ttd_import.py' -v
+      - name: Discover latest official TTD Panchangam
+        run: python ttd_import.py
+      - name: Commit TTD source snapshot
+        run: |
+          git add source_candidates/ttd.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh latest official TTD Panchangam snapshot"
+            git pull --rebase origin main
+            git push
+          else
+            echo "TTD source snapshot unchanged."
+          fi
