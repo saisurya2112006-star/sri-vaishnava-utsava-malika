@@ -4,6 +4,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import discord
 from event_logic import select_announcements,validate_dataset,announcement_key
+from tiruppavai import daily_pasuram,render_pasuram
 IST=ZoneInfo("Asia/Kolkata")
 LEDGER_PATH=Path("sent_events.json")
 def load_events():
@@ -38,6 +39,7 @@ async def main():
     override=os.environ.get("TARGET_DATE")
     target=date.fromisoformat(override).isoformat() if override else datetime.now(IST).date().isoformat()
     events=load_events();announcements=select_announcements(events,target);sent=load_sent_ids()
+    pasuram=daily_pasuram(target)
     if os.environ.get("DRY_RUN","").lower()=="true":
         print(f"DRY RUN {target}: {len(announcements)} eligible announcement(s)")
         for item in announcements: print("---\n"+render(item))
@@ -49,6 +51,12 @@ async def main():
             channel=client.get_channel(int(channel_value)) or await client.fetch_channel(int(channel_value))
             if os.environ.get("TEST_MODE","").lower()=="true":
                 await channel.send("🌸 **Śrī Vaiṣṇava Utsava Mālikā**\n✅ Connection test passed. No calendar announcements were sent.\n*Śrīmate Rāmānujāya Namaḥ* 🙏");return
+            if pasuram:
+                key="tiruppavai:"+target
+                if key not in sent:
+                    await channel.send(render_pasuram(pasuram));sent.add(key);save_sent_ids(sent)
+                    print("Announced Tiruppāvai pāsuram "+str(pasuram["number"]))
+                else: print("Tiruppāvai already announced; skipping")
             for item in announcements:
                 key=announcement_key({"claim_id":item["claim_ids"][0],"announcement_group_id":item.get("announcement_group_id"),"date":item["date"],"date_basis":item["date_basis"],"source_region":item["region"]})
                 if key in sent: print("Already announced; skipping: "+item["canonical_name"]);continue
