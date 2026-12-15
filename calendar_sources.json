@@ -144,5 +144,5 @@
     "parakala_official_panchangam": "Official Maṭham page embeds a city-selectable Panchangam for Thirunakṣatrams, utsavams and daily Panchangam. Use the requested Indian city (Warangal/Hyderabad as relevant) and year when checking; preserve city-specific results. Do not promote Mypanchang secondary search snippets alone.",
     "srirangam_andavan_ashram": "The public calendar page advertises Parabhava 2026-27 monthly PDFs. However, the currently linked English Thai/Masi/Panguni files resolve to January-March 2026 issues headed Viśvāvasu, not the expected 2027 Parabhava months. Treat this as a link/content mismatch; do not transcribe those PDFs as 2027 evidence until corrected or confirmed by the Ashramam."
   },
-  "calendar_years_note": "Ahobila Maṭham is intentionally outside this project's calendar scope."
+  "calendar_years_note": "Calendar scope excludes Ahobila Matham."
 }
