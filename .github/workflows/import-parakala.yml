@@ -1,5 +1,11 @@
 name: Import Parakala Mutt Calendar
 on:
+  push:
+    paths:
+      - 'parakala_import.py'
+      - 'tests/test_parakala_import.py'
+      - 'tests/fixtures/parakala_sample.html'
+      - '.github/workflows/import-parakala.yml'
   schedule:
     - cron: "17 2 * * 1" # Every Monday, 07:47 IST
   workflow_dispatch:
