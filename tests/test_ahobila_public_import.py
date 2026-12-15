@@ -8,7 +8,7 @@ class AhobilaPublicImportTests(unittest.TestCase):
         rows=mod.parse_public_notices(html)
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]["date"],"2027-01-11")
-        self.assertIn("Tada Uthsavam",rows[0]["title"])
+        self.assertEqual(rows[0]["title"],"100 Tada Uthsavam")
         self.assertEqual(rows[0]["review_status"],"needs_review")
         self.assertFalse(rows[0]["announcement_eligible"])
     def test_ignores_undated_or_unrelated_content(self):
