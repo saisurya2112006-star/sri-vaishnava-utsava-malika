@@ -2,7 +2,7 @@ name: Utsava Malika Announcements
 
 on:
   schedule:
-    - cron: "30 18 * * *" # 12:00 AM IST (announces the next day's observances)
+    - cron: "30 18 * * *" # 12:00 AM IST (announces today's observances)
   workflow_dispatch:
 
 permissions:
