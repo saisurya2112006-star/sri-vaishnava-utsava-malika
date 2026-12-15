@@ -16,19 +16,6 @@
   },
   "sources": [
     {
-      "authority": "Ahobila Maṭham",
-      "type": "primary Sampradaya authority",
-      "url": "https://ahobilamutt.org/product-category/calendar/",
-      "coverage": [
-        "Matham calendar",
-        "Acharya observances",
-        "Sampradaya observances"
-      ],
-      "availability": "Paid 2026-2027 calendar PDF/ICS has not been obtained. Separately, the official public homepage currently lists the 25th Thiru Adhyayana Uthsavam in Los Angeles (18–27 Dec 2026) and 100 Tada Uthsavam at Dasavathara Sannidhi, Srirangam (11 Jan 2027); those two dated claims have been entered as verified venue-specific events.",
-      "status": "two public dated events verified; full annual calendar awaiting authorised calendar file",
-      "public_event_source_url": "https://ahobilamutt.org/"
-    },
-    {
       "authority": "Parakāla Maṭham",
       "type": "primary Sampradaya authority",
       "url": "https://www.parakalamatham.org/events/tirunakshataram-calendar-for-sri-parakala-mutt/",
@@ -155,5 +142,6 @@
   "source_audit_notes": {
     "parakala_official_panchangam": "Official Maṭham page embeds a city-selectable Panchangam for Thirunakṣatrams, utsavams and daily Panchangam. Use the requested Indian city (Warangal/Hyderabad as relevant) and year when checking; preserve city-specific results. Do not promote Mypanchang secondary search snippets alone.",
     "srirangam_andavan_ashram": "The public calendar page advertises Parabhava 2026-27 monthly PDFs. However, the currently linked English Thai/Masi/Panguni files resolve to January-March 2026 issues headed Viśvāvasu, not the expected 2027 Parabhava months. Treat this as a link/content mismatch; do not transcribe those PDFs as 2027 evidence until corrected or confirmed by the Ashramam."
-  }
+  },
+  "calendar_years_note": "Ahobila Maṭham is intentionally outside this project's calendar scope."
 }
