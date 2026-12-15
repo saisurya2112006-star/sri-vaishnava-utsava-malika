@@ -7,7 +7,7 @@ on:
       - 'tests/fixtures/parakala_sample.html'
       - '.github/workflows/import-parakala.yml'
   schedule:
-    - cron: "17 2 * * 1" # Every Monday, 07:47 IST
+    - cron: "37 2 * * *" # Daily, 08:07 IST; refresh review-only Parakala candidates
   workflow_dispatch:
 permissions:
   contents: write
