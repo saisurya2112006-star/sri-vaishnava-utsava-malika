@@ -32,7 +32,7 @@ def parse_public_notices(html, source_url=URL):
         left=text[max(0,m.start()-180):m.start()]
         # Keep only the event-name words immediately before the date.
         words=left.split()
-        endings={"utsavam","utsavam","thirunakshatram","aradhana","brahmotsavam","jayanthi","jayanti"}
+        endings={"utsavam","uthsavam","thirunakshatram","aradhana","brahmotsavam","jayanthi","jayanti"}
         positions=[i for i,w in enumerate(words) if w.strip(".,:;|•-").casefold() in endings]
         if not positions: continue
         i=positions[-1]
