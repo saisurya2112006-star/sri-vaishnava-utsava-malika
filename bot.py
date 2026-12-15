@@ -32,7 +32,7 @@ def save_sent_ids(sent_ids):
 
 
 def event_id(event):
-    # Stable identity: same date + title + source is treated as the same event.
+    # Stable identity: same date + canonical event identity (or title when no canonical ID is supplied) is treated as the same event.
     identity = event.get("canonical_id") or event.get("title", "").strip().casefold()
     raw = "|".join([
         event.get("date", "").strip(),
