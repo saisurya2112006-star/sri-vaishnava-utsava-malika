@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent
 SEARCH_URL = "https://ebooks.tirumala.org/search?key=search&value=PANCHANGAM"
 OUT = ROOT / "source_candidates" / "ttd.json"
 UA = "SVM-TTD-Calendar-Importer/1.0 (public calendar indexing)"
-YEAR_RE = re.compile(r"(?<!\d)(20\d{2})\s*[-–/]\s*(20\d{2})(?!\d)")
+YEAR_RE = re.compile(r"(?<!\d)(20\d{2})\s*(?:[-–—‐‑‒/]|to)\s*(20\d{2})(?!\d)", re.I)
 PDF_RE = re.compile(r"\.pdf(?:$|[?#])", re.I)
 
 class Anchors(HTMLParser):
@@ -47,22 +47,18 @@ def discover():
     matches=[]
 
     def add_match(title, nearby):
-        title=re.sub(r"\\s+"," ",html.unescape(title)).strip(" \\t\\r\\n-–—")
+        title=re.sub(r"\s+"," ",html.unescape(title)).strip(" \t\r\n-–—")
         if "panchangam" not in title.casefold():
             return
         years=YEAR_RE.search(title)
         if not years:
-            # Some listing templates place the year range in nearby card text.
             years=YEAR_RE.search(html.unescape(nearby))
         if not years:
             return
-        nums=[int(x) for x in years.groups() if x]
-        if len(nums)<2:
-            return
-        first,last=nums[-2],nums[-1]
+        first,last=map(int,years.groups())
         if last < first or last-first > 2:
             return
-        ids=re.findall(r"(?:read\\?\\?id=|read\\?id=|[?&]id=)(\\d+)",nearby,re.I)
+        ids=re.findall(r"(?:read\?id=|[?&]id=)(\d+)",nearby,re.I)
         detail=("https://ebooks.tirumala.org/read?id="+ids[-1]) if ids else ""
         if detail:
             matches.append({"title":title,"detail_url":detail,
