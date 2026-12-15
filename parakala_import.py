@@ -56,7 +56,9 @@ def parse_page(html, *, city_key, city_label, page_url):
         raw=re.sub(r"\s+"," ",a["text"]).strip()
         match=DATE_RE.search(raw)
         if not match: continue
-        title=COUNTDOWN_RE.sub("",raw[:match.start()]).strip(" ·–—-")
+        tail=raw[match.end():].strip()
+        tail=re.sub(r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s*", "", tail, flags=re.I)
+        title=tail.strip(" ·–—-")
         if not title or not any(k in title.casefold() for k in ALLOWED): continue
         month,day,year=match.groups()
         try:
