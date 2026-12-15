@@ -1,0 +1,103 @@
+{
+  "calendar_years": [
+    "2026-2027",
+    "2027"
+  ],
+  "region": "Andhra Pradesh; Hyderabad/Warangal sunrise-based Panchangam cross-check where a specific local calendar is unavailable",
+  "policy": {
+    "primary_rule": "Use the annual calendar issued by the relevant Sampradaya Matham or temple as the authority for its own observances.",
+    "snapshot_rule": "Store a year-specific copy or structured transcription in this repository. Runtime announcements read local repository data and do not require the source website to be online.",
+    "conflict_rule": "Never silently merge conflicting dates. Keep separate source-labelled entries until the relevant Matham/temple authority resolves the difference; do not announce both as one confirmed date.",
+    "revision_rule": "A source correction requires an explicit reviewed update to the annual snapshot and event database.",
+    "excluded": [
+      "Ekadashi",
+      "Dwadashi"
+    ]
+  },
+  "sources": [
+    {
+      "authority": "Ahobila Maṭham",
+      "type": "primary Sampradaya authority",
+      "url": "https://ahobilamutt.org/product-category/calendar/",
+      "coverage": [
+        "Matham calendar",
+        "Acharya observances",
+        "Sampradaya observances"
+      ],
+      "availability": "2026-2027 Prabhava digital calendar is listed as PDF and ICS; paid access. Its contents have not been obtained or transcribed into this repository yet.",
+      "status": "awaiting calendar file"
+    },
+    {
+      "authority": "Parakāla Maṭham",
+      "type": "primary Sampradaya authority",
+      "url": "https://www.parakalamatham.org/events/tirunakshataram-calendar-for-sri-parakala-mutt/",
+      "coverage": [
+        "Parakala Peethadhipathi Thirunakshatrams",
+        "Nammalvar Thirunakshatram",
+        "Varaha Jayanthi",
+        "Ramanuja observance"
+      ],
+      "availability": "Official page provides month/nakshatra rules and notes 23rd and 24th Peethadhipathi dates are not yet collected. 2027 civil dates are cross-checked separately.",
+      "status": "official star/month rules captured; annual dated schedule still requires review"
+    },
+    {
+      "authority": "TTD",
+      "type": "official temple authority",
+      "url": "https://tirumala.org/",
+      "calendar_url": "https://ebooks.tirumala.org/search?key=search&value=PANCHANGAM",
+      "coverage": [
+        "Tirumala annual festivals",
+        "Brahmotsavams",
+        "temple sevas",
+        "Dhanurmasam",
+        "Adhyayanotsavam"
+      ],
+      "availability": "Official 2026-27 Parabhava Panchangam listing found; full source document not yet extracted into repository.",
+      "status": "annual calendar identified; full transcription pending"
+    },
+    {
+      "authority": "Śrī Sītārāmacandra Swāmy Devasthanam, Bhadrachalam",
+      "type": "official temple authority",
+      "url": "https://bhadradritemple.telangana.gov.in/",
+      "secondary_site": "https://sitaramaswamy.org/",
+      "coverage": [
+        "Śrī Rama Navami Kalyāṇotsavam",
+        "Brahmotsavams",
+        "Teppotsavam",
+        "temple special sevas"
+      ],
+      "availability": "Official portal identified; a complete 2026-27 dated annual schedule has not yet been obtained.",
+      "status": "annual schedule pending"
+    },
+    {
+      "authority": "Global Panchang Hyderabad 2027 yearbook",
+      "type": "regional Panchangam cross-check, not a Matham authority",
+      "url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "coverage": [
+        "Selected Alvar and Acharya Thirunakshatram dates"
+      ],
+      "availability": "2027 table transcribed for selected Alvar/Acharya dates; reconcile with Matham/temple calendars where they differ.",
+      "status": "partial cross-check"
+    },
+    {
+      "authority": "Mypanchang Parakala listing",
+      "type": "secondary date calculation aid",
+      "url": "https://www.mypanchang.com/parakala?locid=1252948",
+      "coverage": [
+        "Parakala observance dates by city/year"
+      ],
+      "availability": "Used for some date calculations; not a substitute for primary Parakala Matham calendar.",
+      "status": "secondary cross-check only"
+    }
+  ],
+  "coverage_checklist": {
+    "all_12_alvars": "partial: selected 2027 dates entered; remaining dates and Matham reconciliation pending",
+    "major_sri_vaishnava_acharyas": "partial: selected entries entered; complete lineage list and date validation pending",
+    "vishnu_avatar_jayantis": "partial: Varaha Jayanti entry exists; full list and source verification pending",
+    "sampradaya_observances": "partial",
+    "divya_desam_annual_utsavams": "not yet comprehensively collected",
+    "ttd_annual_calendar": "partial; some December 2026 notices entered",
+    "bhadrachalam_annual_calendar": "not yet populated",
+    "daily_tiruppavai": "commencement entry only; daily pasuram sequence/reminders not implemented"
+  }
+}
