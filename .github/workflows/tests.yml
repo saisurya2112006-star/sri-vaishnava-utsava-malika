@@ -1,15 +1,12 @@
 name: SVM Code and Calendar Tests
-
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
-
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -24,26 +21,5 @@ jobs:
         run: python -m compileall -q bot.py event_logic.py tests
       - name: Run regression tests
         run: python -m unittest discover -s tests -v
-      - name: Validate all calendar records
-        run: |
-          python - <<'PY'
-          import json
-          from event_logic import validate_event
-          with open("events.json", encoding="utf-8") as f:
-              data = json.load(f)
-          assert data.get("timezone") == "Asia/Kolkata"
-          assert data.get("region") == "Andhra Pradesh"
-          assert isinstance(data.get("events"), list)
-          errors = []
-          seen_claims = set()
-          for i, event in enumerate(data["events"]):
-              for error in validate_event(event):
-                  errors.append(f"events[{i}] {event.get('title')}: {error}")
-              claim = event.get("claim_id")
-              if claim in seen_claims:
-                  errors.append(f"duplicate claim_id: {claim}")
-              seen_claims.add(claim)
-          if errors:
-              raise SystemExit("\n".join(errors))
-          print(f"Validated {len(data['events'])} event records.")
-          PY
+      - name: Validate calendar dataset
+        run: python -m event_logic --validate events.json
