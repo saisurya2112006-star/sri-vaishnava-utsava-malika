@@ -1,0 +1,5 @@
+{
+  "checked_at_utc": null,
+  "note": "Baseline only. First scheduled/manual source-monitor run will populate availability and content fingerprints.",
+  "results": []
+}
