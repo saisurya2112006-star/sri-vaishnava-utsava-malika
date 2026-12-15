@@ -1,5 +1,11 @@
 name: Monitor Sri Vaishnava Calendar Sources
 on:
+  push:
+    branches: [main]
+    paths:
+      - "calendar_sources.json"
+      - "source_monitor.py"
+      - ".github/workflows/source-monitor.yml"
   schedule:
     - cron: "17 2 1 * *"
   workflow_dispatch:
