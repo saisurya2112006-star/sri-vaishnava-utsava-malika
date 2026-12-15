@@ -91,13 +91,13 @@
     }
   ],
   "coverage_checklist": {
-    "all_12_alvars": "partial: selected 2027 dates entered; remaining dates and Matham reconciliation pending",
-    "major_sri_vaishnava_acharyas": "partial: selected entries entered; complete lineage list and date validation pending",
+    "all_12_alvars": "all twelve 2027 names are now entered from regional secondary calendars; local Maṭham/temple date reconciliation remains pending",
+    "major_sri_vaishnava_acharyas": "partial: key Acharyas entered, but full lineage coverage and primary-calendar date reconciliation remain pending",
     "vishnu_avatar_jayantis": "partial: Varaha Jayanti entry exists; full list and source verification pending",
     "sampradaya_observances": "partial",
     "divya_desam_annual_utsavams": "not yet comprehensively collected",
     "ttd_annual_calendar": "partial; some December 2026 notices entered",
     "bhadrachalam_annual_calendar": "not yet populated",
-    "daily_tiruppavai": "commencement entry only; daily pasuram sequence/reminders not implemented"
+    "daily_tiruppavai": "commencement date entered; the daily 30-pasuram sequence and reminder feature are not implemented"
   }
 }
