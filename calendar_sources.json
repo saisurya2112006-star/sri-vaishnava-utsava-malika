@@ -37,8 +37,9 @@
         "Varaha Jayanthi",
         "Ramanuja observance"
       ],
-      "availability": "Official page provides month/nakshatra rules and notes 23rd and 24th Peethadhipathi dates are not yet collected. 2027 civil dates are cross-checked separately.",
-      "status": "official star/month rules captured; annual dated schedule still requires review"
+      "availability": "Official month/nakshatra rule page captured. The official India Tirunakshatra & Aradhana Dates table independently confirms three current database claims (20 Dec 2026, 11 Jan 2027, 18 Jan 2027). The remaining 2027 dates still require official dated confirmation or a source-specific Panchangam calculation.",
+      "status": "three dated claims verified; full 2027 annual coverage pending",
+      "dated_calendar_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/"
     },
     {
       "authority": "TTD",
@@ -92,7 +93,7 @@
   ],
   "coverage_checklist": {
     "all_12_alvars": "all twelve 2027 names are now entered from regional secondary calendars; local Maṭham/temple date reconciliation remains pending",
-    "major_sri_vaishnava_acharyas": "partial: key Acharyas entered, but full lineage coverage and primary-calendar date reconciliation remain pending",
+    "major_sri_vaishnava_acharyas": "Partial. Three Parakāla Peethadhipati dates (20 Dec 2026, 11 Jan 2027, 18 Jan 2027) verified against the official Maṭham India date table; the remaining lineage and regional date reconciliation are pending.",
     "vishnu_avatar_jayantis": "partial: Varaha Jayanti entry exists; full list and source verification pending",
     "sampradaya_observances": "partial",
     "divya_desam_annual_utsavams": "not yet comprehensively collected",
