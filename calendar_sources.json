@@ -25,8 +25,8 @@
         "Varaha Jayanthi",
         "Ramanuja observance"
       ],
-      "availability": "The weekly GitHub Actions importer now fetches this official India dates table and extracts its English rows into source_candidates/parakala.json. The current snapshot contains 15 source claims (12 in 2026 and 3 in 2027); all remain review-only. Full 2027 annual coverage is not present in this table.",
-      "status": "weekly official-table ingestion operational; 15 review-only candidates captured; full 2027 coverage pending",
+      "availability": "Daily importer extracts the official Maṭham India Thirunakshatra & Aradhana Dates table and automatically syncs its published date claims into events.json with source provenance and idempotent duplicate protection. The embedded city-specific Mypanchang calendar remains a separate secondary cross-check and is not auto-promoted.",
+      "status": "official India date-table auto-sync operational; city-specific secondary calendar remains review-only",
       "dated_calendar_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/"
     },
     {
