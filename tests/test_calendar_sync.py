@@ -1,0 +1,52 @@
+import unittest
+from calendar_sync import promote
+
+OFFICIAL = "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/"
+LABEL = "Official Parakāla Maṭham Tirunakshatra & Aradhana Dates (India)"
+
+def candidate(**overrides):
+    item = {
+        "date": "2027-01-11",
+        "title": "Ghantavatara Thirunakshatram",
+        "authority": "Parakāla Maṭham",
+        "source_label": LABEL,
+        "source_url": OFFICIAL,
+        "source_year": "2027",
+        "date_basis": "official_mutt_published_civil_date"
+    }
+    item.update(overrides)
+    return item
+
+class CalendarSyncTests(unittest.TestCase):
+    def test_promotes_official_mutt_date(self):
+        out, added = promote({"events": []}, {"candidates": [candidate()]}, "2026-12-15T00:00:00Z")
+        self.assertEqual(added, 1)
+        event = out["events"][0]
+        self.assertEqual(event["review_status"], "verified")
+        self.assertEqual(event["identity_status"], "verified")
+        self.assertEqual(event["date"], "2027-01-11")
+        self.assertTrue(event["verification"]["verified_by"])
+
+    def test_does_not_promote_secondary_calendar(self):
+        out, added = promote({"events": []}, {"candidates": [candidate(source_url="https://www.mypanchang.com/parakala?yr=2027")]})
+        self.assertEqual(added, 0)
+        self.assertEqual(out["events"], [])
+
+    def test_does_not_promote_wrong_authority_or_basis(self):
+        for changes in ({"authority": "TTD"}, {"date_basis": "secondary_reported_schedule"}):
+            out, added = promote({"events": []}, {"candidates": [candidate(**changes)]})
+            self.assertEqual(added, 0)
+
+    def test_idempotent_and_does_not_duplicate(self):
+        initial, added1 = promote({"events": []}, {"candidates": [candidate()]}, "2026-12-15T00:00:00Z")
+        updated, added2 = promote(initial, {"candidates": [candidate()]}, "2026-12-16T00:00:00Z")
+        self.assertEqual(added1, 1)
+        self.assertEqual(added2, 0)
+        self.assertEqual(len(updated["events"]), 1)
+
+    def test_excludes_ekadashi(self):
+        out, added = promote({"events": []}, {"candidates": [candidate(title="Ekadashi Thirunakshatram")]})
+        self.assertEqual(added, 0)
+
+if __name__ == "__main__":
+    unittest.main()
