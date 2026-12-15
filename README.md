@@ -118,3 +118,20 @@ Generated data includes sunrise/sunset, tithi, paksha, nakṣatra, amānta māsa
 The system's automation policy is fail-closed: generated Panchanga facts and any future rule-derived candidates remain unverified until the relevant Sampradāya/temple rule has been sourced and approved. The generator never upgrades a candidate to verified and never announces a festival solely because a tithi or nakṣatra matched. This prevents confidently publishing the wrong religious date.
 
 The first milestone is automated astronomical data generation. The next milestone is populating the rule registry from the actual Ahobila, Parakāla, TTD and Bhadrachalam annual calendars, then adding source-specific calendar adapters. Public source monitoring is already separate and does not treat a page change as a verified correction.
+
+## Authority registry and calendar-file import
+
+- `calendar_sources.json` is the source-of-truth inventory for primary Maṭham/temple authorities and secondary cross-checks. It records coverage, access restrictions, acquisition status and the rule that source availability is not event verification.
+- TTD's official notice confirms that its 2027 calendars are available through TTD's official booking channel and sales centres. The notice does not itself contain the complete festival dates; the actual calendar still needs to be acquired and reviewed.
+- Ahobila Maṭham's calendar is listed as a paid PDF/ICS product. SVM does not bypass payment or pretend to have read a calendar that has not been obtained.
+- `calendar_import.py` imports an authorised ICS file into a separate review-only candidate file. It does not modify `events.json`, verify claims, merge event identities, or send Discord messages.
+- Example:
+  ```bash
+  python calendar_import.py --ics calendars/ahobila-2026-2027.ics --authority "Ahobila Matham" --source-url "https://ahobilamutt.org/product-category/calendar/" --source-label "Ahobila Matham 2026-2027 calendar" --source-year "2026-2027" --region "India"
+  ```
+- Review every imported item, compare its date and identity with the relevant authority, then deliberately add verified claims to `events.json`. Timed ICS entries are flagged for timezone review.
+
+## Operational limits
+
+SVM is designed for long-term maintenance, but no GitHub Actions schedule can promise exact-minute delivery or lifelong uptime. Scheduled runs can be delayed or disabled by GitHub inactivity policies; keep the repository active, monitor Actions, and test the Discord connection. The bot's actual delivery also depends on valid Discord credentials, channel permissions, GitHub availability and a functioning Discord service. A manual workflow dispatch in TEST_MODE sends only a connection-test message, not calendar announcements.
+
