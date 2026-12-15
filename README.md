@@ -5,11 +5,13 @@ A Discord calendar bot for Śrī Vaiṣṇava observances.
 
 ## Calendar policy
 - Region: Andhra Pradesh.
-- Scope: Jayanthis / appearance celebrations of **all recognised avatāras of Śrī Mahāviṣṇu**, and no other deity's Jayanthis.
-- Include the avatāra Jayanthis only when their observance is supported by a reliable Śrī Vaiṣṇava calendar or official temple / maṭham announcement. Do not invent or assume dates.
-- Calendar authorities: Ahobila Maṭham and Parakāla Maṭham.
+- Scope: **all relevant Śrī Vaiṣṇava and Bhagavān Śrīman Nārāyaṇa-related observances**.
+- Include all recognised Viṣṇu avatāra Jayanthis / appearance days; Āḻvār Thirunakṣatrams; Śrī Vaiṣṇava Ācārya Thirunakṣatrams; important sampradāya observances; and verified utsavams, Brahmotsavams, and special sevas at Divya Deśams and other significant Vaiṣṇava temples.
+- Include Dhanurmasam and daily Tiruppāvai observances when applicable.
+- Cover events across the Śrī Vaiṣṇava tradition, not only a short fixed list. Use the relevant regional and sampradāya calendar traditions, and clearly identify the calendar/source for each date.
+- Calendar authorities: Ahobila Maṭham and Parakāla Maṭham, alongside official temple announcements where needed for temple-specific utsavams.
 - If dates differ, retain both dates and clearly identify the source; never silently merge them.
-- Exclude Āḻvār and Ācārya Thirunakṣatrams, general temple utsavams, Dhanurmasam / daily Tiruppāvai, and unrelated deity festivals.
+- Add dates to `events.json` only after verification against a relevant sampradāya calendar or official temple / maṭham announcement. Never invent or assume dates.
 - Exclude Ekadashi and Dwadashi; those are handled by the separate Sri Ekadashi Seva bot.
 - Do not post political, celebrity, land-dispute, or unrelated news.
 
