@@ -45,6 +45,42 @@
       }
     },
     {
+      "date": "2026-12-10",
+      "title": "Bhadrachalam Vaikuṇṭha Dvāra Adhyayanotsavams — commencement (reported schedule)",
+      "canonical_name": "Bhadrachalam Vaikuṇṭha Dvāra Adhyayanotsavams — commencement (reported schedule)",
+      "name_variants": [
+        "Bhadrachalam Vaikuṇṭha Dvāra Adhyayanotsavams — commencement (reported schedule)"
+      ],
+      "category": "Temple utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "A 11 December 2026 news report attributing the schedule to the temple Executive Officer says the festival programme runs 10–30 December 2026, followed by Vilasotsavams 31 December–2 January 2027. The detailed daily programme and official temple notice have not yet been independently obtained.",
+      "source": "Andhravani report quoting Bhadrachalam temple Executive Officer, 11 December 2026 (secondary report) — https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
+      "source_label": "Andhravani report quoting Bhadrachalam temple Executive Officer, 11 December 2026 (secondary report)",
+      "source_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
+      "source_year": "2026",
+      "authority": "Reported temple announcement (official EO attribution; secondary publication)",
+      "source_region": "Bhadrachalam, Telangana",
+      "event_id": "svm-pending-20261210-056",
+      "claim_id": "claim-svm-pending-20261210-056",
+      "date_basis": "secondary_reported_schedule",
+      "region": "Bhadrachalam, Telangana",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary reporting or regional Panchangam only; do not announce until the temple or relevant Sampradaya authority confirms this date."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
       "date": "2026-12-16",
       "title": "Dhanurmasam Commencement",
       "category": "Dhanurmasam",
@@ -115,6 +151,42 @@
         "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Bhadrachalam Teppotsavam (reported schedule)",
+      "canonical_name": "Bhadrachalam Teppotsavam (reported schedule)",
+      "name_variants": [
+        "Bhadrachalam Teppotsavam (reported schedule)"
+      ],
+      "category": "Temple utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "The 11 December 2026 report says the Godavari Teppotsavam is planned for 19 December 2026. Awaiting confirmation from an official Devasthanam notice.",
+      "source": "Andhravani report quoting Bhadrachalam temple Executive Officer, 11 December 2026 (secondary report) — https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
+      "source_label": "Andhravani report quoting Bhadrachalam temple Executive Officer, 11 December 2026 (secondary report)",
+      "source_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
+      "source_year": "2026",
+      "authority": "Reported temple announcement (official EO attribution; secondary publication)",
+      "source_region": "Bhadrachalam, Telangana",
+      "event_id": "svm-pending-20261219-056",
+      "claim_id": "claim-svm-pending-20261219-056",
+      "date_basis": "secondary_reported_schedule",
+      "region": "Bhadrachalam, Telangana",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary reporting or regional Panchangam only; do not announce until the temple or relevant Sampradaya authority confirms this date."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     },
     {
       "date": "2026-12-19",
@@ -549,6 +621,42 @@
       "correction_history": []
     },
     {
+      "date": "2026-12-31",
+      "title": "Bhadrachalam Vilasotsavams — commencement (reported schedule)",
+      "canonical_name": "Bhadrachalam Vilasotsavams — commencement (reported schedule)",
+      "name_variants": [
+        "Bhadrachalam Vilasotsavams — commencement (reported schedule)"
+      ],
+      "category": "Temple utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "The same 11 December 2026 report states Vilasotsavams are scheduled from 31 December 2026 through 2 January 2027. Awaiting the official Devasthanam notice.",
+      "source": "Andhravani report quoting Bhadrachalam temple Executive Officer, 11 December 2026 (secondary report) — https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
+      "source_label": "Andhravani report quoting Bhadrachalam temple Executive Officer, 11 December 2026 (secondary report)",
+      "source_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
+      "source_year": "2026-2027",
+      "authority": "Reported temple announcement (official EO attribution; secondary publication)",
+      "source_region": "Bhadrachalam, Telangana",
+      "event_id": "svm-pending-20261231-056",
+      "claim_id": "claim-svm-pending-20261231-056",
+      "date_basis": "secondary_reported_schedule",
+      "region": "Bhadrachalam, Telangana",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary reporting or regional Panchangam only; do not announce until the temple or relevant Sampradaya authority confirms this date."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
       "date": "2027-01-05",
       "title": "Toṇḍaraḍippoḍi Āḻvār Thirunakṣatram",
       "category": "Āḻvār Thirunakṣatram",
@@ -763,6 +871,42 @@
         "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
       },
       "correction_history": []
+    },
+    {
+      "date": "2027-04-15",
+      "title": "Śrī Rāma Navamī — 2027 (regional Panchangam date; temple schedule pending)",
+      "canonical_name": "Śrī Rāma Navamī — 2027 (regional Panchangam date; temple schedule pending)",
+      "name_variants": [
+        "Śrī Rāma Navamī — 2027 (regional Panchangam date; temple schedule pending)"
+      ],
+      "category": "Viṣṇu Avatāra Jayanti",
+      "event_type": "Avatara Jayanti",
+      "details": "A Hyderabad Panchangam comparison reports Chaitra Śukla Navamī prevailing at midday on 15 April 2027. This is a regional Panchangam cross-check, not confirmation of the Bhadrachalam or other temple's annual programme.",
+      "source": "Telangana.com 2027 Rama Navami Panchangam comparison (secondary) — https://telangana.com/sri-rama-navami.html",
+      "source_label": "Telangana.com 2027 Rama Navami Panchangam comparison (secondary)",
+      "source_url": "https://telangana.com/sri-rama-navami.html",
+      "source_year": "2027",
+      "authority": "Regional Panchangam cross-check (secondary; not temple authority)",
+      "source_region": "Hyderabad, Telangana (regional Panchangam cross-check)",
+      "event_id": "svm-pending-20270415-056",
+      "claim_id": "claim-svm-pending-20270415-056",
+      "date_basis": "secondary_panchangam_civil_date",
+      "region": "Hyderabad, Telangana (regional Panchangam cross-check)",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary reporting or regional Panchangam only; do not announce until the temple or relevant Sampradaya authority confirms this date."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     },
     {
       "date": "2027-04-20",
