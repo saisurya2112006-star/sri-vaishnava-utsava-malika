@@ -1,5 +1,11 @@
 name: Monitor Calendar Sources
 on:
+  push:
+    branches: [main]
+    paths:
+      - "source_monitor.py"
+      - "calendar_sources.json"
+      - ".github/workflows/monitor-calendar-sources.yml"
   schedule:
     - cron: "0 2 * * 1"
   workflow_dispatch:
