@@ -2890,6 +2890,43 @@
         "type": "standalone",
         "parent_event_id": null
       }
+    },
+    {
+      "date": "2027-11-08",
+      "title": "Pēy Āḻvār Thirunakṣatram",
+      "canonical_name": "Pēy Āḻvār Thirunakṣatram",
+      "name_variants": [
+        "Pēy Āḻvār Thirunakṣatram",
+        "Pei Alvar Thirunakshatram"
+      ],
+      "category": "Āḻvār Thirunakṣatram",
+      "event_type": "Alvar Thirunakshatram",
+      "details": "2027 date from secondary Mypanchang listing; retain for review until checked against an applicable Maṭham or temple annual calendar.",
+      "source": "Mypanchang 2027 Āḻvār Thirunakṣatram listing (secondary; primary confirmation pending) — https://www.mypanchang.com/ro/alwarthirunakshatram/thiruvananthapuram?yr=2027",
+      "source_label": "Mypanchang 2027 Alvar listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/ro/alwarthirunakshatram/thiruvananthapuram?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary regional date listing)",
+      "source_region": "Thiruvananthapuram, Kerala",
+      "event_id": "svm-alvar-pey-2027",
+      "claim_id": "claim-svm-alvar-pey-2027",
+      "date_basis": "secondary_panchangam_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary regional listing only; confirm with the relevant Sampradaya calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     }
   ],
   "schema_version": 2
