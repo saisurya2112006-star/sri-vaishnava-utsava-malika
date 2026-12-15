@@ -54,7 +54,7 @@ def validate_event(event: dict) -> list[str]:
 
 def validate_dataset(events: list[dict]) -> list[str]:
     if not isinstance(events,list): return ["events_not_a_list"]
-    errors=[];claims={};ids=defaultdict(list)
+    errors=[];claims={};ids=defaultdict(list);group_owners=defaultdict(set)
     for i,event in enumerate(events):
         for err in validate_event(event):
             label=event.get("title","<untitled>") if isinstance(event,dict) else "<invalid>"
@@ -65,11 +65,14 @@ def validate_dataset(events: list[dict]) -> list[str]:
             if claim in claims: errors.append(f"duplicate_claim_id:{claim}:events[{claims[claim]}],events[{i}]")
             else: claims[claim]=i
         if event.get("event_id"): ids[event["event_id"]].append((i,event))
+        if event.get("announcement_group_id"): group_owners[event["announcement_group_id"]].add(event.get("event_id"))
     for event_id,records in ids.items():
         if len(records)>1 and any(e.get("identity_status")!="verified" for _,e in records):
             errors.append(f"unreviewed_event_id_reused:{event_id}")
         groups={e.get("announcement_group_id") for _,e in records if e.get("announcement_group_id")}
         if len(groups)>1: errors.append(f"conflicting_announcement_groups:{event_id}")
+    for group_id,owners in group_owners.items():
+        if len(owners)>1: errors.append(f"announcement_group_spans_multiple_event_ids:{group_id}")
     known=set(ids)
     for i,event in enumerate(events):
         if not isinstance(event,dict): continue
