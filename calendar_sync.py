@@ -59,7 +59,7 @@ def collapse_exact_source_aliases(events: list[dict]) -> list[dict]:
         eligible = (
             authority == "Parakāla Maṭham"
             and source.startswith("https://" + OFFICIAL_HOST + OFFICIAL_PATH)
-            and event.get("event_type") == "Thirunakṣatram"
+            and re.search(r"(?:thiru|tiru)nak", str(event.get("event_type", "")), re.I)
             and event.get("date")
         )
         if not eligible:
