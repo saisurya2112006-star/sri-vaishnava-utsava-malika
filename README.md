@@ -16,9 +16,10 @@ A Discord calendar bot for Śrī Vaiṣṇava observances.
 - Do not post political, celebrity, land-dispute, or unrelated news.
 
 ## Notifications
-- Previous evening: 6:00 PM IST.
-- Event day: 6:00 AM IST.
-- Add dates to `events.json` only after verification against a relevant sampradāya calendar or official temple / maṭham announcement.
+- The scheduled workflow runs once daily at **12:00 AM IST**.
+- It announces events dated for that same calendar day (not the previous or following day).
+- Ekadashi and Dwadashi entries are excluded because the separate Sri Ekadashi Seva bot handles them.
+- The bot currently uses a curated, static `events.json`; it does not automatically scrape calendars. New dates must be researched, verified, and added.
 
 ## Setup
 1. Create a Discord bot application and invite it to your server with permission to send messages.
@@ -26,7 +27,7 @@ A Discord calendar bot for Śrī Vaiṣṇava observances.
 3. Add repository secrets:
    - `DISCORD_TOKEN` — bot token (never share it in chat).
    - `DISCORD_CHANNEL_ID` — destination channel ID.
-4. GitHub Actions runs the bot twice daily (6 AM and 6 PM IST).
+4. GitHub Actions runs the bot daily at 12:00 AM IST.
 
 ## Event data
 See `events.json`. Each event needs a date in `YYYY-MM-DD`, title, category, and source attribution. If authorities differ, create separate entries with clear source labels.
