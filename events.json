@@ -2278,6 +2278,618 @@
         "type": "standalone",
         "parent_event_id": null
       }
+    },
+    {
+      "date": "2027-05-04",
+      "title": "Abhinava Vāgīśa (36th) Thirunakṣatram",
+      "canonical_name": "Abhinava Vāgīśa (36th) Thirunakṣatram",
+      "name_variants": [
+        "Abhinava Vāgīśa (36th) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-abhinava-vageesha",
+      "claim_id": "claim-svm-parakala-2027-abhinava-vageesha",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-05-04",
+      "title": "Varāha Jayantī — Parakāla Maṭham",
+      "canonical_name": "Varāha Jayantī — Parakāla Maṭham",
+      "name_variants": [
+        "Varāha Jayantī — Parakāla Maṭham"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-varaha-jayanti-parakala",
+      "claim_id": "claim-svm-parakala-2027-varaha-jayanti-parakala",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-05-08",
+      "title": "Rāmānuja Brahmatantra (25th) Thirunakṣatram",
+      "canonical_name": "Rāmānuja Brahmatantra (25th) Thirunakṣatram",
+      "name_variants": [
+        "Rāmānuja Brahmatantra (25th) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-ramanuja-brahmatantra",
+      "claim_id": "claim-svm-parakala-2027-ramanuja-brahmatantra",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-05-10",
+      "title": "Bhagavad Rāmānuja Thirunakṣatram — Parakāla Maṭham",
+      "canonical_name": "Bhagavad Rāmānuja Thirunakṣatram — Parakāla Maṭham",
+      "name_variants": [
+        "Bhagavad Rāmānuja Thirunakṣatram — Parakāla Maṭham"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-bhagavad-ramanuja",
+      "claim_id": "claim-svm-parakala-2027-bhagavad-ramanuja",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-05-10",
+      "title": "Periya Parakāla Svāmī (21st) Thirunakṣatram",
+      "canonical_name": "Periya Parakāla Svāmī (21st) Thirunakṣatram",
+      "name_variants": [
+        "Periya Parakāla Svāmī (21st) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-periya-parakala",
+      "claim_id": "claim-svm-parakala-2027-periya-parakala",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-05-20",
+      "title": "Raṅganātha Brahmatantra (30th) Thirunakṣatram",
+      "canonical_name": "Raṅganātha Brahmatantra (30th) Thirunakṣatram",
+      "name_variants": [
+        "Raṅganātha Brahmatantra (30th) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-rangnatha-brahmatantra",
+      "claim_id": "claim-svm-parakala-2027-rangnatha-brahmatantra",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-06-22",
+      "title": "Kṛṣṇa Brahmatantra (31st) Thirunakṣatram",
+      "canonical_name": "Kṛṣṇa Brahmatantra (31st) Thirunakṣatram",
+      "name_variants": [
+        "Kṛṣṇa Brahmatantra (31st) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-krishna-brahmatantra",
+      "claim_id": "claim-svm-parakala-2027-krishna-brahmatantra",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-07-12",
+      "title": "Vāgīśa Brahmatantra (32nd) Thirunakṣatram",
+      "canonical_name": "Vāgīśa Brahmatantra (32nd) Thirunakṣatram",
+      "name_variants": [
+        "Vāgīśa Brahmatantra (32nd) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-vagisha-brahmatantra",
+      "claim_id": "claim-svm-parakala-2027-vagisha-brahmatantra",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-07-17",
+      "title": "Śrīnivāsa Brahmatantra (28th) Thirunakṣatram",
+      "canonical_name": "Śrīnivāsa Brahmatantra (28th) Thirunakṣatram",
+      "name_variants": [
+        "Śrīnivāsa Brahmatantra (28th) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-srinivasa-brahmatantra-28",
+      "claim_id": "claim-svm-parakala-2027-srinivasa-brahmatantra-28",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-08-01",
+      "title": "Abhinava Raṅganātha (33rd) Thirunakṣatram",
+      "canonical_name": "Abhinava Raṅganātha (33rd) Thirunakṣatram",
+      "name_variants": [
+        "Abhinava Raṅganātha (33rd) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-abhinava-ranganatha",
+      "claim_id": "claim-svm-parakala-2027-abhinava-ranganatha",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-08-05",
+      "title": "Vedānta Brahmatantra (27th) Thirunakṣatram",
+      "canonical_name": "Vedānta Brahmatantra (27th) Thirunakṣatram",
+      "name_variants": [
+        "Vedānta Brahmatantra (27th) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-vedanta-brahmatantra",
+      "claim_id": "claim-svm-parakala-2027-vedanta-brahmatantra",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-09-12",
+      "title": "Abhinava Rāmānuja (35th) Thirunakṣatram",
+      "canonical_name": "Abhinava Rāmānuja (35th) Thirunakṣatram",
+      "name_variants": [
+        "Abhinava Rāmānuja (35th) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-abhinava-ramanuja",
+      "claim_id": "claim-svm-parakala-2027-abhinava-ramanuja",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-10-09",
+      "title": "Nigamānta Mahādeśika Thirunakṣatram — Parakāla Maṭham",
+      "canonical_name": "Nigamānta Mahādeśika Thirunakṣatram — Parakāla Maṭham",
+      "name_variants": [
+        "Nigamānta Mahādeśika Thirunakṣatram — Parakāla Maṭham"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-nigamanta-mahadesika",
+      "claim_id": "claim-svm-parakala-2027-nigamanta-mahadesika",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-10-09",
+      "title": "Periya Brahmatantra (1st) Thirunakṣatram",
+      "canonical_name": "Periya Brahmatantra (1st) Thirunakṣatram",
+      "name_variants": [
+        "Periya Brahmatantra (1st) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-periya-brahmatantra",
+      "claim_id": "claim-svm-parakala-2027-periya-brahmatantra",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-11-13",
+      "title": "Abhinava Śrīnivāsa (34th) Thirunakṣatram",
+      "canonical_name": "Abhinava Śrīnivāsa (34th) Thirunakṣatram",
+      "name_variants": [
+        "Abhinava Śrīnivāsa (34th) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-abhinava-srinivasa",
+      "claim_id": "claim-svm-parakala-2027-abhinava-srinivasa",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-12-10",
+      "title": "Śrīnivāsa Deśikendra (29th) Thirunakṣatram",
+      "canonical_name": "Śrīnivāsa Deśikendra (29th) Thirunakṣatram",
+      "name_variants": [
+        "Śrīnivāsa Deśikendra (29th) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-srinivasa-deshikendra",
+      "claim_id": "claim-svm-parakala-2027-srinivasa-deshikendra",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-12-31",
+      "title": "Ghaṇṭāvatāra (26th) Thirunakṣatram — year-end listing",
+      "canonical_name": "Ghaṇṭāvatāra (26th) Thirunakṣatram — year-end listing",
+      "name_variants": [
+        "Ghaṇṭāvatāra (26th) Thirunakṣatram — year-end listing"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-ghantavatara-dec",
+      "claim_id": "claim-svm-parakala-2027-ghantavatara-dec",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     }
   ],
   "schema_version": 2
