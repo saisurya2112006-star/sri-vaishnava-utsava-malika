@@ -14,6 +14,10 @@ class EventIdentityTests(unittest.TestCase):
     def test_same_id_without_group_keeps_claims_separate(self):
         a=ev("same","First spelling");b=ev("same","Second spelling",claim_id="claim-second")
         self.assertEqual(len(select_announcements([a,b],"2027-05-10")),2)
+    def test_announcement_group_cannot_merge_different_event_ids(self):
+        a=ev("event-a","A",announcement_group_id="bad-group")
+        b=ev("event-b","B",claim_id="claim-b",announcement_group_id="bad-group")
+        self.assertTrue(any("announcement_group_spans_multiple_event_ids" in x for x in validate_dataset([a,b])))
     def test_distinct_events_same_date_both_survive(self):
         self.assertEqual(len(select_announcements([ev("a","Ramanuja"),ev("b","Periya Parakala")],"2027-05-10")),2)
     def test_same_title_different_ids_both_survive(self):
