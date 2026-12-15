@@ -8,10 +8,41 @@
     "warning": "This profile is a computational baseline, not an approved Sri Vaishnava festival rule set. Verify each authority's conventions."
   },
   "locations": [
-    {"id":"tirupati","name":"Tirupati, Andhra Pradesh","latitude":13.6288,"longitude":79.4192,"authority_scope":["TTD"]},
-    {"id":"ahobilam","name":"Ahobilam, Andhra Pradesh","latitude":15.1340,"longitude":78.7200,"authority_scope":["Ahobila Matham"]},
-    {"id":"bhadrachalam","name":"Bhadrachalam, Telangana","latitude":17.6688,"longitude":80.8936,"authority_scope":["Bhadrachalam Devasthanam"]},
-    {"id":"warangal","name":"Warangal, Telangana","latitude":17.9689,"longitude":79.5941,"authority_scope":["regional cross-check"]},
-    {"id":"srirangam","name":"Srirangam, Tamil Nadu","latitude":10.8624,"longitude":78.6960,"authority_scope":["regional cross-check"]}
+    {
+      "id": "tirupati",
+      "name": "Tirupati, Andhra Pradesh",
+      "latitude": 13.6288,
+      "longitude": 79.4192,
+      "authority_scope": [
+        "TTD"
+      ]
+    },
+    {
+      "id": "bhadrachalam",
+      "name": "Bhadrachalam, Telangana",
+      "latitude": 17.6688,
+      "longitude": 80.8936,
+      "authority_scope": [
+        "Bhadrachalam Devasthanam"
+      ]
+    },
+    {
+      "id": "warangal",
+      "name": "Warangal, Telangana",
+      "latitude": 17.9689,
+      "longitude": 79.5941,
+      "authority_scope": [
+        "regional cross-check"
+      ]
+    },
+    {
+      "id": "srirangam",
+      "name": "Srirangam, Tamil Nadu",
+      "latitude": 10.8624,
+      "longitude": 78.696,
+      "authority_scope": [
+        "regional cross-check"
+      ]
+    }
   ]
 }
