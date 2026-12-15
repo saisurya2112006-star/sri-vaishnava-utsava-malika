@@ -27,13 +27,17 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_parakala_import.py' -v
       - name: Fetch and extract source candidates
         run: python parakala_import.py
-      - name: Commit candidate snapshot
+      - name: Sync official Parakala dates into approved calendar
+        run: python calendar_sync.py
+      - name: Validate updated approved calendar
+        run: python -m event_logic --validate events.json
+      - name: Commit candidate snapshot and approved calendar
         run: |
-          git add source_candidates/parakala.json
+          git add source_candidates/parakala.json events.json
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Refresh Parakala Mutt calendar candidates"
+            git commit -m "Sync official Parakala calendar dates"
             git pull --rebase origin main
             git push
           else
