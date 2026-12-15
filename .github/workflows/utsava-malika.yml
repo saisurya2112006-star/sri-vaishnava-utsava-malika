@@ -25,9 +25,9 @@ jobs:
           python -m event_logic --validate events.json
       - name: Send announcements
         env:
-          DISCORD_TOKEN: \${{ secrets.DISCORD_TOKEN }}
-          DISCORD_CHANNEL_ID: \${{ secrets.DISCORD_CHANNEL_ID }}
-          TEST_MODE: \${{ github.event_name == 'workflow_dispatch' }}
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
+          TEST_MODE: ${{ github.event_name == 'workflow_dispatch' }}
         run: python bot.py
       - name: Persist announcement ledger
         if: always()
