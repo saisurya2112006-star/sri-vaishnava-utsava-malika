@@ -4,7 +4,9 @@ on:
     branches: [main]
     paths:
       - "panchanga_engine.py"
-      - "panchanga_config.json"\n      - "festival_rules.json"\n      - "festival_candidates.py"
+      - "panchanga_config.json"
+      - "festival_rules.json"
+      - "festival_candidates.py"
       - "requirements.txt"
       - ".github/workflows/generate-panchanga.yml"
   schedule:
@@ -42,15 +44,17 @@ jobs:
         run: |
           if [ -z "$END_DATE" ]; then END_DATE="$(python -c 'from datetime import date; print(f"{date.today().year+9}-12-31")')"; fi
           python panchanga_engine.py --start "$START_DATE" --end "$END_DATE"
-      - name: Validate generated snapshots
+      - name: Generate review-only festival candidates
+        run: python festival_candidates.py
+      - name: Run regression tests
         run: python -m unittest discover -s tests -v
-      - name: Commit generated Panchanga snapshots
+      - name: Commit generated calendar data
         run: |
           if [ -n "$(git status --porcelain --untracked-files=all -- panchanga/ festival_candidates.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -f panchanga/ festival_candidates.json
-            git commit -m "Generate future location-specific Panchanga snapshots"
+            git commit -m "Generate future Panchanga and review-only festival candidates"
             git pull --rebase origin main
             git push
           fi
