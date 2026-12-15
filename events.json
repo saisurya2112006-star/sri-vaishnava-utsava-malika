@@ -660,7 +660,8 @@
       "title": "Srinivasa Deshikendra Thirunakshatram",
       "canonical_name": "Srinivasa Deshikendra Thirunakshatram",
       "name_variants": [
-        "Srinivasa Deshikendra Thirunakshatram"
+        "Srinivasa Deshikendra Thirunakshatram",
+        "Śrīnivāsa Deśikendra (29th) Thirunakṣatram"
       ],
       "category": "Śrī Vaiṣṇava Thirunakṣatram",
       "event_type": "Thirunakṣatram",
@@ -689,43 +690,13 @@
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "title": "Śrīnivāsa Deśikendra (29th) Thirunakṣatram",
-      "category": "Ācārya Thirunakṣatram",
-      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
-      "source": "Official Parakāla Maṭham India Tirunakshatra & Aradhana Dates — https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
-      "event_id": "svm-event-58856ba3",
-      "canonical_name": "Śrīnivāsa Deśikendra (29th) Thirunakṣatram",
-      "name_variants": [
-        "Śrīnivāsa Deśikendra (29th) Thirunakṣatram"
+      },
+      "source_alias_claim_ids": [
+        "claim-c6376f86"
       ],
-      "date_basis": "source_published_civil_date",
-      "region": "India (Maṭham-published calendar)",
-      "claim_id": "claim-c6376f86",
-      "review_status": "verified",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "verified",
-      "announcement_group_id": null,
-      "event_type": "Acharya Thirunakshatram",
-      "authority": "Parakāla Maṭham",
-      "source_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
-      "source_year": "2026-2027",
-      "source_label": "Official Parakāla Maṭham India Tirunakshatra & Aradhana Dates",
-      "source_region": "India (Maṭham-published calendar)",
-      "verification": {
-        "status": "verified",
-        "method": "Matched name and civil date against Parakāla Maṭham's official India Tirunakshatra & Aradhana Dates table",
-        "verified_by": "SVM source audit",
-        "verified_at": "2026-12-15T00:00:00+05:30",
-        "notes": "Official Maṭham-published India date. Confirm any future regional-specific correction against the Maṭham."
-      },
-      "correction_history": []
+      "source_alias_event_ids": [
+        "svm-event-58856ba3"
+      ]
     },
     {
       "date": "2026-12-21",
@@ -1200,7 +1171,8 @@
       "title": "Ghantavatara Thirunakshatram",
       "canonical_name": "Ghantavatara Thirunakshatram",
       "name_variants": [
-        "Ghantavatara Thirunakshatram"
+        "Ghantavatara Thirunakshatram",
+        "Ghaṇṭāvatāra (26th) Thirunakṣatram"
       ],
       "category": "Śrī Vaiṣṇava Thirunakṣatram",
       "event_type": "Thirunakṣatram",
@@ -1229,50 +1201,21 @@
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
-      }
-    },
-    {
-      "date": "2027-01-11",
-      "title": "Ghaṇṭāvatāra (26th) Thirunakṣatram",
-      "category": "Ācārya Thirunakṣatram",
-      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
-      "source": "Official Parakāla Maṭham India Tirunakshatra & Aradhana Dates — https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
-      "event_id": "svm-event-550d5aae",
-      "canonical_name": "Ghaṇṭāvatāra (26th) Thirunakṣatram",
-      "name_variants": [
-        "Ghaṇṭāvatāra (26th) Thirunakṣatram"
+      },
+      "source_alias_claim_ids": [
+        "claim-95a59b8a"
       ],
-      "date_basis": "source_published_civil_date",
-      "region": "India (Maṭham-published calendar)",
-      "claim_id": "claim-95a59b8a",
-      "review_status": "verified",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "verified",
-      "announcement_group_id": null,
-      "event_type": "Acharya Thirunakshatram",
-      "authority": "Parakāla Maṭham",
-      "source_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
-      "source_year": "2026-2027",
-      "source_label": "Official Parakāla Maṭham India Tirunakshatra & Aradhana Dates",
-      "source_region": "India (Maṭham-published calendar)",
-      "verification": {
-        "status": "verified",
-        "method": "Matched name and civil date against Parakāla Maṭham's official India Tirunakshatra & Aradhana Dates table",
-        "verified_by": "SVM source audit",
-        "verified_at": "2026-12-15T00:00:00+05:30",
-        "notes": "Official Maṭham-published India date. Confirm any future regional-specific correction against the Maṭham."
-      },
-      "correction_history": []
+      "source_alias_event_ids": [
+        "svm-event-550d5aae"
+      ]
     },
     {
       "date": "2027-01-18",
       "title": "Brahmatantra Srinivasa Thirunakshatram",
       "canonical_name": "Brahmatantra Srinivasa Thirunakshatram",
       "name_variants": [
-        "Brahmatantra Srinivasa Thirunakshatram"
+        "Brahmatantra Srinivasa Thirunakshatram",
+        "Brahmatantra Śrīnivāsa (22nd) Thirunakṣatram"
       ],
       "category": "Śrī Vaiṣṇava Thirunakṣatram",
       "event_type": "Thirunakṣatram",
@@ -1301,43 +1244,13 @@
       "relationship": {
         "type": "standalone",
         "parent_event_id": null
-      }
-    },
-    {
-      "date": "2027-01-18",
-      "title": "Brahmatantra Śrīnivāsa (22nd) Thirunakṣatram",
-      "category": "Ācārya Thirunakṣatram",
-      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
-      "source": "Official Parakāla Maṭham India Tirunakshatra & Aradhana Dates — https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
-      "event_id": "svm-event-8860e5af",
-      "canonical_name": "Brahmatantra Śrīnivāsa (22nd) Thirunakṣatram",
-      "name_variants": [
-        "Brahmatantra Śrīnivāsa (22nd) Thirunakṣatram"
+      },
+      "source_alias_claim_ids": [
+        "claim-e838c295"
       ],
-      "date_basis": "source_published_civil_date",
-      "region": "India (Maṭham-published calendar)",
-      "claim_id": "claim-e838c295",
-      "review_status": "verified",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "verified",
-      "announcement_group_id": null,
-      "event_type": "Acharya Thirunakshatram",
-      "authority": "Parakāla Maṭham",
-      "source_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
-      "source_year": "2026-2027",
-      "source_label": "Official Parakāla Maṭham India Tirunakshatra & Aradhana Dates",
-      "source_region": "India (Maṭham-published calendar)",
-      "verification": {
-        "status": "verified",
-        "method": "Matched name and civil date against Parakāla Maṭham's official India Tirunakshatra & Aradhana Dates table",
-        "verified_by": "SVM source audit",
-        "verified_at": "2026-12-15T00:00:00+05:30",
-        "notes": "Official Maṭham-published India date. Confirm any future regional-specific correction against the Maṭham."
-      },
-      "correction_history": []
+      "source_alias_event_ids": [
+        "svm-event-8860e5af"
+      ]
     },
     {
       "date": "2027-01-24",
