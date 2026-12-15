@@ -79,3 +79,18 @@ The current event list is only partially populated. It is not yet a complete ann
 - CI compiles the Python files, runs identity regression tests, validates all event records, and checks claim-ID uniqueness on every push and pull request.
 - Passing software tests proves the code behaves as specified; it does not prove that a calendar date is religiously or regionally correct. Calendar claims require source-level review.
 
+
+
+## Schema v2 and validation controls
+
+- Each event has an explicit source claim: authority, source URL where available, source label, source region, and date basis.
+- Missing source years remain null; they are never guessed from the event date.
+- Event identity and announcement grouping are separate. Records are not merged merely because titles or event IDs match.
+- A reviewer must explicitly set \`identity_status: "verified"\` and \`review_status: "verified"\`, provide a verification method, reviewer, timestamp, and (when appropriate) an \`announcement_group_id\` before an event can be announced.
+- Legacy records remain unverified. Extracted source metadata is not proof that a date is correct.
+- Dataset validation checks claim-ID uniqueness, schema, parent existence, self-parent links, parent cycles, and unsafe reuse of unreviewed identities.
+- Run \`python -m event_logic --validate events.json\` to validate the calendar file.
+- Set \`DRY_RUN=true\` to print eligible messages without connecting to Discord. \`TARGET_DATE=YYYY-MM-DD\` selects a date for controlled testing.
+- GitHub scheduled workflows are best-effort and may be delayed. Public repositories can have scheduled workflows disabled after 60 days without repository activity. Exact 00:00:00 delivery cannot be guaranteed by GitHub Actions; monitor workflow runs and keep the repository active.
+
+The calendar remains incomplete. Ahobila Maṭham's paid calendar, the full TTD Panchangam, the Bhadrachalam annual schedule, complete Ācārya lineage coverage, all relevant Viṣṇu avatāra Jayanthis, and comprehensive Divya Deśam utsavams still require source acquisition and review.
