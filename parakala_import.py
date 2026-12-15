@@ -44,7 +44,7 @@ class TableRows(HTMLParser):
     def handle_endtag(self,tag):
         tag=tag.lower()
         if tag in ("td","th") and self.cell is not None:
-            self.row.append(re.sub(r"\\s+"," ",self.cell).strip()); self.cell=None
+            self.row.append(re.sub(r"\s+"," ",self.cell).strip()); self.cell=None
         elif tag=="tr" and self.row is not None:
             if self.row: self.rows.append(self.row)
             self.row=None
