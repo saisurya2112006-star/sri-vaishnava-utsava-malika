@@ -58,6 +58,7 @@ class CalendarSyncTests(unittest.TestCase):
         first = base["events"][0]
         alias = dict(first)
         alias["title"] = "Śrīnivāsa Deśikendra (29th) Thirunakṣatram"
+        alias["event_type"] = "Acharya Thirunakshatram"
         alias["claim_id"] = "legacy-alias-claim"
         alias["event_id"] = "legacy-alias-event"
         calendar, added = promote({"events": [first, alias]}, {"candidates": []}, "2026-12-16T00:00:00Z")
