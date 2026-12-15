@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "generated_from_rules": 0,
+  "candidate_count": 0,
+  "policy": "Candidates require human/authority review; never auto-verified or announced.",
+  "candidates": []
+}
