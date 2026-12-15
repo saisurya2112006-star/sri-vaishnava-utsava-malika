@@ -6,8 +6,6 @@ on:
       - "ahobila_public_import.py"
       - "tests/test_ahobila_public_import.py"
       - ".github/workflows/import-public-notices.yml"
-  schedule:
-    - cron: "41 2 * * 2"
   workflow_dispatch:
 permissions:
   contents: write
