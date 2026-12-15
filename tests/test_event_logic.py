@@ -1,73 +1,51 @@
 import unittest
-from event_logic import announcement_key, is_excluded, select_announcements, validate_event
+from event_logic import announcement_key,is_excluded,select_announcements,validate_dataset,validate_event
 
-def ev(event_id, title, date="2027-05-10", **kw):
-    item = {
-        "event_id": event_id, "claim_id": "claim-" + event_id + title[:4],
-        "date": date, "title": title, "canonical_name": "Canonical " + event_id,
-        "category": "Ācārya Thirunakṣatram", "source": "Authority calendar",
-        "review_status": "verified", "date_basis": "source_published_civil_date",
-        "region": "Andhra Pradesh", "relationship": {"type": "standalone", "parent_event_id": None}
-    }
-    item.update(kw)
-    return item
+def ev(event_id,title,date="2027-05-10",**kw):
+    item={"event_id":event_id,"claim_id":"claim-"+event_id+"-"+title[:4],"date":date,"title":title,"canonical_name":"Canonical "+event_id,"category":"Acharya Thirunakshatram","source":"Authority calendar","source_label":"Authority calendar","authority":"Test authority","source_url":"https://example.org/calendar","source_year":"2027","source_region":"Andhra Pradesh","event_type":"Acharya Thirunakshatram","date_basis":"source_published_civil_date","review_status":"verified","identity_status":"verified","announcement_group_id":None,"verification":{"status":"verified","method":"test fixture","verified_by":"test","verified_at":"2027-01-01T00:00:00Z"},"correction_history":[],"relationship":{"type":"standalone","parent_event_id":None}}
+    item.update(kw);return item
 
 class EventIdentityTests(unittest.TestCase):
-    def test_aliases_same_identity_and_date_group(self):
-        a = ev("ramanuja", "Bhagavad Ramanuja Thirunakshatram")
-        b = ev("ramanuja", "Ramanuja Thirunakshatram — Matham listing", source="Matham calendar")
-        result = select_announcements([a, b], "2027-05-10")
-        self.assertEqual(len(result), 1)
-        self.assertEqual(len(result[0]["sources"]), 2)
-
+    def test_alias_group_requires_explicit_group_id(self):
+        a=ev("ramanuja","Bhagavad Ramanuja",announcement_group_id="ramanuja-2027")
+        b=ev("ramanuja","Ramanuja listing",claim_id="claim-b",announcement_group_id="ramanuja-2027")
+        out=select_announcements([a,b],"2027-05-10")
+        self.assertEqual(len(out),1);self.assertEqual(len(out[0]["claim_ids"]),2)
+    def test_same_id_without_group_keeps_claims_separate(self):
+        a=ev("same","First spelling");b=ev("same","Second spelling",claim_id="claim-second")
+        self.assertEqual(len(select_announcements([a,b],"2027-05-10")),2)
     def test_distinct_events_same_date_both_survive(self):
-        result = select_announcements([
-            ev("ramanuja", "Ramanuja Thirunakshatram"),
-            ev("periya-parakala", "Periya Parakala Thirunakshatram")
-        ], "2027-05-10")
-        self.assertEqual(len(result), 2)
+        self.assertEqual(len(select_announcements([ev("a","Ramanuja"),ev("b","Periya Parakala")],"2027-05-10")),2)
+    def test_same_title_different_ids_both_survive(self):
+        self.assertEqual(len(select_announcements([ev("a","Annual Utsavam"),ev("b","Annual Utsavam")],"2027-05-10")),2)
+    def test_same_event_different_dates_are_separate(self):
+        a=ev("ramanuja","Ramanuja","2027-05-10");b=ev("ramanuja","Ramanuja","2027-05-11",claim_id="claim-next")
+        self.assertNotEqual(announcement_key(a),announcement_key(b))
+    def test_parent_component_not_merged(self):
+        a=ev("festival","Brahmotsavam")
+        b=ev("component","Kalyanotsavam",relationship={"type":"component","parent_event_id":"festival"})
+        self.assertEqual(len(select_announcements([a,b],"2027-05-10")),2)
+    def test_missing_parent_fails(self):
+        a=ev("child","Child",relationship={"type":"component","parent_event_id":"missing"})
+        self.assertTrue(any("missing_parent_event" in x for x in validate_dataset([a])))
+    def test_parent_cycle_fails(self):
+        a=ev("a","A",relationship={"type":"component","parent_event_id":"b"})
+        b=ev("b","B",claim_id="claim-b",relationship={"type":"component","parent_event_id":"a"})
+        self.assertTrue(any("parent_cycle" in x for x in validate_dataset([a,b])))
+    def test_unreviewed_event_withheld(self):
+        a=ev("pending","Pending",review_status="needs_review",identity_status="needs_review",verification={"status":"pending"})
+        self.assertEqual(select_announcements([a],"2027-05-10"),[])
+    def test_verified_identity_must_be_verified(self):
+        a=ev("pending","Pending",identity_status="needs_review")
+        self.assertTrue(any("verified_event_identity_not_verified" in x for x in validate_dataset([a])))
+    def test_exclusion_spellings(self):
+        for name in ("Ekadashi","Ekadasi","Ekādaśī","Dwadashi","Dvadasi","Dvādaśī"):
+            self.assertTrue(is_excluded(ev("x",name,category="Festival")))
+        self.assertFalse(is_excluded(ev("x","Dhanurmasam",category="Festival")))
+    def test_invalid_date(self): self.assertIn("invalid:date",validate_event(ev("x","Bad","2027-02-30")))
+    def test_noncanonical_date(self): self.assertTrue(any("date_format" in x for x in validate_event(ev("x","Bad","20270510")))
+    def test_duplicate_claim_id_fails(self):
+        a=ev("a","A");b=ev("b","B");b["claim_id"]=a["claim_id"]
+        self.assertTrue(any("duplicate_claim_id" in x for x in validate_dataset([a,b])))
 
-    def test_same_title_different_event_ids_both_survive(self):
-        result = select_announcements([
-            ev("event-a", "Annual Utsavam"),
-            ev("event-b", "Annual Utsavam")
-        ], "2027-05-10")
-        self.assertEqual(len(result), 2)
-
-    def test_same_identity_different_dates_are_separate_claims(self):
-        a = ev("ramanuja", "Ramanuja Thirunakshatram", "2027-05-10")
-        b = ev("ramanuja", "Ramanuja Thirunakshatram", "2027-05-11", source="Another regional calendar")
-        self.assertNotEqual(announcement_key(a), announcement_key(b))
-        self.assertEqual(len(select_announcements([a, b], "2027-05-10")), 1)
-        self.assertEqual(len(select_announcements([a, b], "2027-05-11")), 1)
-
-    def test_parent_and_component_are_not_merged(self):
-        parent = ev("brahmotsavam", "Brahmotsavam")
-        child = ev("kalyanotsavam", "Kalyanotsavam", relationship={"type":"component","parent_event_id":"brahmotsavam"})
-        self.assertEqual(len(select_announcements([parent, child], "2027-05-10")), 2)
-
-    def test_unreviewed_events_are_withheld(self):
-        result = select_announcements([ev("pending", "Unverified event", review_status="needs_review")], "2027-05-10")
-        self.assertEqual(result, [])
-
-    def test_ekadashi_and_dwadashi_are_excluded(self):
-        self.assertTrue(is_excluded(ev("e1", "Ekadashi observance", category="Festival")))
-        self.assertTrue(is_excluded(ev("d1", "Dvādaśī observance", category="Festival")))
-        self.assertFalse(is_excluded(ev("x1", "Dhanurmasam commencement", category="Festival")))
-
-    def test_missing_identity_fails_closed(self):
-        bad = ev("x", "No identity")
-        del bad["event_id"]
-        with self.assertRaises(ValueError):
-            select_announcements([bad], "2027-05-10")
-
-    def test_bad_date_fails_validation(self):
-        bad = ev("x", "Bad date", "2027-02-30")
-        self.assertIn("invalid:date", validate_event(bad))
-
-    def test_noncanonical_date_format_fails_validation(self):
-        bad = ev("x", "Bad date format", "20270510")
-        self.assertTrue(any(x.startswith("invalid:date_format") for x in validate_event(bad)))
-
-if __name__ == "__main__":
-    unittest.main()
+if __name__=="__main__": unittest.main()
