@@ -24,8 +24,9 @@
         "Acharya observances",
         "Sampradaya observances"
       ],
-      "availability": "2026-2027 Prabhava digital calendar is listed as PDF and ICS; paid access. Its contents have not been obtained or transcribed into this repository yet.",
-      "status": "awaiting calendar file"
+      "availability": "Paid 2026-2027 calendar PDF/ICS has not been obtained. Separately, the official public homepage currently lists the 25th Thiru Adhyayana Uthsavam in Los Angeles (18–27 Dec 2026) and 100 Tada Uthsavam at Dasavathara Sannidhi, Srirangam (11 Jan 2027); those two dated claims have been entered as verified venue-specific events.",
+      "status": "two public dated events verified; full annual calendar awaiting authorised calendar file",
+      "public_event_source_url": "https://ahobilamutt.org/"
     },
     {
       "authority": "Parakāla Maṭham",
@@ -135,6 +136,7 @@
     "ttd_annual_calendar": "Selected December 2026 observances verified from official TTD press releases; complete 2026-27 annual Panchangam not yet transcribed.",
     "bhadrachalam_annual_calendar": "Partial source capture only: Adhyayanotsavams programme range, Teppotsavam and Vilasotsavams from a secondary report quoting the temple EO; all remain needs_review pending official notice. 2027 Rama Navami regional date is a Panchangam cross-check, not the temple's 2027 schedule.",
     "daily_tiruppavai": "commencement date entered; the daily 30-pasuram sequence and reminder feature are not implemented",
-    "srirangam_andavan_ashram": "Public 2026-27 monthly calendar identified; not yet comprehensively transcribed."
+    "srirangam_andavan_ashram": "Public 2026-27 monthly calendar identified; not yet comprehensively transcribed.",
+    "ahobila_matham": "Two dated public official website listings captured (25th Thiru Adhyayana Uthsavam, Los Angeles, 18–27 Dec 2026; 100 Tada Uthsavam, Srirangam, 11 Jan 2027). Full annual Ahobila Maṭham calendar remains pending."
   }
 }
