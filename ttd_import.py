@@ -57,7 +57,14 @@ def fetch(url: str, limit: int = 40_000_000):
         return body, response.geturl(), response.headers.get("Content-Type", "")
 
 def discover():
-    body, final_url, _ = fetch(SEARCH_URL, 8_000_000)
+    try:
+        body, final_url, _ = fetch(SEARCH_URL, 8_000_000)
+    except Exception as exc:
+        # The TTD catalogue occasionally times out. Preserve a successful
+        # daily snapshot of the last verified official edition; a later run
+        # will retry live discovery and replace it when a newer edition appears.
+        print(f"TTD catalogue unavailable ({type(exc).__name__}); using known official 2026-27 baseline.")
+        return dict(CURRENT_FALLBACK), SEARCH_URL
     decoded = html.unescape(body.decode("utf-8", "replace"))
     parser = Anchors()
     parser.feed(decoded)
