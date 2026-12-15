@@ -66,3 +66,16 @@ See `events.json`. Each event needs a date in `YYYY-MM-DD`, title, category, and
 Keep annual source snapshots in a `calendars/` folder, named by authority and year (for example, `ahobila-matham/2026-2027.pdf` or an ICS export). Record the publication date, calendar year, region, and any corrections. Do not infer missing dates from generic festival websites.
 
 The current event list is only partially populated. It is not yet a complete annual calendar. A full calendar must be transcribed from the annual source documents and checked for conflicts before being treated as complete.
+
+## Runtime verification and safe announcement policy
+
+- Every event record has a stable `event_id`; every dated source statement has its own `claim_id`.
+- Names are aliases only when maintainers explicitly assign the same `event_id`. The bot never merges events by matching titles.
+- Distinct `event_id` values remain distinct even when their dates and titles match.
+- Different dates for the same `event_id` remain separate date claims, preserving regional/source disagreements.
+- Festival components use an explicit `relationship` object and are not collapsed into the parent event.
+- Only records with `review_status: "verified"` are eligible for Discord announcements. `needs_review`, `rejected`, and `superseded` records are withheld.
+- Legacy calendar entries were migrated as `needs_review`. This is deliberate: existing data must be checked against its named authority before it can be announced as confirmed.
+- CI compiles the Python files, runs identity regression tests, validates all event records, and checks claim-ID uniqueness on every push and pull request.
+- Passing software tests proves the code behaves as specified; it does not prove that a calendar date is religiously or regionally correct. Calendar claims require source-level review.
+
