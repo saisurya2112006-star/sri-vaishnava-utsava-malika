@@ -41,10 +41,11 @@
         "Dhanurmasam",
         "Adhyayanotsavam"
       ],
-      "availability": "Official TTD 2026–27 Telugu Panchangam is publicly listed with a direct PDF download. Full page-by-page transcription and review are pending; selected December 2026 temple observances are independently verified from TTD press releases.",
-      "status": "official 2026-27 Telugu Panchangam located; transcription and review pending",
+      "availability": "A daily importer discovers the newest year-labelled official TTD e-Publications Panchangam, downloads its PDF, records source hashes and extracts text into source_candidates/ttd.json. The current Telugu PDF's text encoding is not reliably machine-readable, so extracted material remains review-only and is never auto-promoted. Future annual editions are discovered by title/year without hard-coded years.",
+      "status": "automatic annual PDF discovery operational; text extraction snapshot review-only; date transcription/verification pending",
       "annual_panchangam_title": "Śrī Parabhavanāma Saṃvatsara Pañcāṅgam 2026–2027",
-      "annual_panchangam_url": "https://ebooks.tirumala.org/downloads/SRI%20PARABHAVANAMA%20SAMVATSARA%20PANCHANGAM%202026-2027.PDF"
+      "annual_panchangam_url": "https://ebooks.tirumala.org/downloads/SRI%20PARABHAVANAMA%20SAMVATSARA%20PANCHANGAM%202026-2027.PDF",
+      "annual_refresh": true
     },
     {
       "authority": "Śrī Sītārāmacandra Swāmy Devasthanam, Bhadrachalam",
@@ -139,14 +140,15 @@
     "vishnu_avatar_jayantis": "Partial. Varaha Jayanti remains pending from a secondary Parakāla listing; Rama Navami (15 Apr), Narasimha Jayanti (18 May) and Vaiṣṇava Janmāṣṭamī (25 Aug) 2027 Hyderabad Panchangam claims are added as needs_review. Other avatāra observances and primary calendar validation remain outstanding.",
     "sampradaya_observances": "partial",
     "divya_desam_annual_utsavams": "not yet comprehensively collected",
-    "ttd_annual_calendar": "Official TTD Parabhavanama Samvatsara Panchangam 2026-2027 is publicly listed in TTD e-Publications (Telugu); full transcription and event-by-event review remain pending.",
+    "ttd_annual_calendar": "Automatic discovery of the newest TTD annual Panchangam and PDF extraction snapshot is operational. Current Telugu text encoding is not reliably machine-readable; event dates still require reliable transcription and official-source verification before announcement.",
     "bhadrachalam_annual_calendar": "Partial source capture only: Adhyayanotsavams programme range, Teppotsavam and Vilasotsavams from a secondary report quoting the temple EO; all remain needs_review pending official notice. 2027 Rama Navami regional date is a Panchangam cross-check, not the temple's 2027 schedule.",
     "daily_tiruppavai": "commencement date entered; the daily 30-pasuram sequence and reminder feature are not implemented",
     "srirangam_andavan_ashram": "Public 2026-27 monthly calendar identified; not yet comprehensively transcribed."
   },
   "source_audit_notes": {
     "parakala_official_panchangam": "Official Maṭham page embeds a city-selectable Panchangam for Thirunakṣatrams, utsavams and daily Panchangam. Use the requested Indian city (Warangal/Hyderabad as relevant) and year when checking; preserve city-specific results. Do not promote Mypanchang secondary search snippets alone.",
-    "srirangam_andavan_ashram": "The public calendar page advertises Parabhava 2026-27 monthly PDFs. However, the currently linked English Thai/Masi/Panguni files resolve to January-March 2026 issues headed Viśvāvasu, not the expected 2027 Parabhava months. Treat this as a link/content mismatch; do not transcribe those PDFs as 2027 evidence until corrected or confirmed by the Ashramam."
+    "srirangam_andavan_ashram": "The public calendar page advertises Parabhava 2026-27 monthly PDFs. However, the currently linked English Thai/Masi/Panguni files resolve to January-March 2026 issues headed Viśvāvasu, not the expected 2027 Parabhava months. Treat this as a link/content mismatch; do not transcribe those PDFs as 2027 evidence until corrected or confirmed by the Ashramam.",
+    "ttd_annual_panchangam": "The importer follows the official e-Publications search listing to the newest year-labelled TTD Panchangam and downloads its PDF daily. It does not trust machine-extracted Telugu glyph text as event dates. Keep candidates pending until date and event context are legible and checked."
   },
   "calendar_years_note": "Calendar scope excludes Ahobila Matham."
 }
