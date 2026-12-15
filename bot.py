@@ -1,17 +1,50 @@
 import asyncio
+import hashlib
 import json
 import os
 from datetime import datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import discord
 
 IST = ZoneInfo("Asia/Kolkata")
+LEDGER_PATH = Path("sent_events.json")
 
 
 def load_events():
     with open("events.json", "r", encoding="utf-8") as f:
         return json.load(f).get("events", [])
+
+
+def load_sent_ids():
+    if not LEDGER_PATH.exists():
+        return set()
+    try:
+        return set(json.loads(LEDGER_PATH.read_text(encoding="utf-8")).get("sent_ids", []))
+    except (json.JSONDecodeError, OSError):
+        raise RuntimeError("sent_events.json is unreadable; refusing to send to avoid duplicates.")
+
+
+def save_sent_ids(sent_ids):
+    data = {"sent_ids": sorted(sent_ids)}
+    LEDGER_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def event_id(event):
+    # Stable identity: same date + title + source is treated as the same event.
+    raw = "|".join([
+        event.get("date", "").strip(),
+        event.get("title", "").strip().casefold(),
+        event.get("source", "").strip().casefold(),
+    ])
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
+
+def is_excluded(event):
+    category = event.get("category", "").strip().casefold()
+    title = event.get("title", "").strip().casefold()
+    return any(word in category or word in title for word in ("ekadashi", "ekādaśī", "dwadashi", "dvādaśī"))
 
 
 def render(event):
@@ -31,16 +64,13 @@ def render(event):
 async def main():
     token = os.environ["DISCORD_TOKEN"]
     channel_id = int(os.environ["DISCORD_CHANNEL_ID"])
-
-    # At 12:00 AM IST, announce observances occurring on this same date.
     target = datetime.now(IST).date()
-
     events = load_events()
-    excluded = {"ekadashi", "dwadashi"}
+    sent_ids = load_sent_ids()
+
     matches = [
         e for e in events
-        if e.get("date") == target.isoformat()
-        and e.get("category", "").strip().lower() not in excluded
+        if e.get("date") == target.isoformat() and not is_excluded(e)
     ]
 
     intents = discord.Intents.default()
@@ -56,11 +86,20 @@ async def main():
                     "✅ Test message: the bot has successfully connected to this channel.\n"
                     "*Śrīmate Rāmānujāya Namaḥ* 🙏"
                 )
-            else:
-                for event in matches:
-                    await channel.send(render(event))
-                if not matches:
-                    print(f"No verified observances for {target.isoformat()}.")
+                return
+
+            for event in matches:
+                key = event_id(event)
+                if key in sent_ids:
+                    print(f"Already announced; skipping: {event['title']}")
+                    continue
+                await channel.send(render(event))
+                sent_ids.add(key)
+                save_sent_ids(sent_ids)
+                print(f"Announced: {event['title']}")
+
+            if not matches:
+                print(f"No verified observances for {target.isoformat()}.")
         finally:
             await client.close()
 
