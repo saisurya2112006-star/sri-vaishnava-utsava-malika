@@ -30,10 +30,13 @@ def parse_public_notices(html, source_url=URL):
     found={}
     for m in date_re.finditer(text):
         left=text[max(0,m.start()-180):m.start()]
-        # Extract only the nearest event-name phrase, not unrelated homepage markup.
-        title_matches=re.findall(r"((?:[A-Za-z0-9 -]+\s+){0,4}(?:Uthsavam|Utsavam|Thirunakshatram|Aradhana|Brahmotsavam|Jayanthi|Jayanti))\s*$",left,re.I)
-        if not title_matches: continue
-        title=title_matches[-1].strip(" :;|•-")
+        # Keep only the event-name words immediately before the date.
+        words=left.split()
+        endings={"utsavam","utsavam","thirunakshatram","aradhana","brahmotsavam","jayanthi","jayanti"}
+        positions=[i for i,w in enumerate(words) if w.strip(".,:;|•-").casefold() in endings]
+        if not positions: continue
+        i=positions[-1]
+        title=" ".join(words[max(0,i-3):i+1]).strip(" :;|•-")
         if not any(k in title.casefold() for k in allowed): continue
         try: start=datetime.strptime(f"{m.group('month')} {m.group('day')} {m.group('year')}","%b %d %Y").date()
         except ValueError: continue
