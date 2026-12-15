@@ -93,7 +93,7 @@ The current event list is only partially populated. It is not yet a complete ann
 - Set \`DRY_RUN=true\` to print eligible messages without connecting to Discord. \`TARGET_DATE=YYYY-MM-DD\` selects a date for controlled testing.
 - GitHub scheduled workflows are best-effort and may be delayed. Public repositories can have scheduled workflows disabled after 60 days without repository activity. Exact 00:00:00 delivery cannot be guaranteed by GitHub Actions; monitor workflow runs and keep the repository active.
 
-The calendar remains incomplete. Ahobila Maṭham's paid calendar, the full TTD Panchangam, Bhadrachalam's official annual schedule, complete Ācārya lineage coverage, the full set of relevant Viṣṇu avatāra Jayanthis, and comprehensive Divya Deśam utsavams still require source acquisition and review. Fourteen selected December 2026 TTD date claims and three Parakāla Maṭham Acharya dates are verified; all other legacy claims remain withheld until their relevant primary calendars are checked.
+The calendar remains incomplete. the full TTD Panchangam, Bhadrachalam's official annual schedule, complete Ācārya lineage coverage, the full set of relevant Viṣṇu avatāra Jayanthis, and comprehensive Divya Deśam utsavams still require source acquisition and review. Fourteen selected December 2026 TTD date claims and three Parakāla Maṭham Acharya dates are verified; all other legacy claims remain withheld until their relevant primary calendars are checked.
 
 
 ## Source monitoring (availability only)
@@ -102,12 +102,12 @@ A weekly GitHub Actions job checks the configured primary and secondary source U
 
 The Bhadrachalam calendar currently has secondary-reported pending claims for the December 2026 Adhyayanotsavam period, Teppotsavam and Vilasotsavams. The 2027 Śrī Rāma Navamī date has been added as a secondary Hyderabad Panchangam claim. None of these are eligible for Discord announcements until primary temple confirmation.
 
-The annual calendar is not complete: the Ahobila Maṭham paid PDF/ICS has not been obtained; the full TTD Panchangam has not been transcribed; the official Bhadrachalam 2027 programme is not yet available; and the 2027 Āḻvār/Ācārya secondary date lists still need primary-calendar reconciliation.
+The annual calendar is not complete: the full TTD Panchangam has not been transcribed; the official Bhadrachalam 2027 programme is not yet available; and the 2027 Āḻvār/Ācārya secondary date lists still need primary-calendar reconciliation.
 
 
 ## Automatic Panchanga engine (new)
 
-SVM now includes a Drik Panchanga calculation pipeline using the `drik-panchanga` Python package (Swiss Ephemeris based). It generates daily location-specific Panchanga snapshots for Tirupati, Ahobilam, Bhadrachalam, Warangal and Srirangam. The initial horizon starts on 1 January 2027 and extends nine years beyond the generation year. The annual GitHub Actions workflow refreshes the rolling horizon; it can also be run manually with a chosen date range.
+SVM now includes a Drik Panchanga calculation pipeline using the `drik-panchanga` Python package (Swiss Ephemeris based). It generates daily location-specific Panchanga snapshots for Tirupati, Bhadrachalam, Warangal and Srirangam. The initial horizon starts on 1 January 2027 and extends nine years beyond the generation year. The annual GitHub Actions workflow refreshes the rolling horizon; it can also be run manually with a chosen date range.
 
 Generated data includes sunrise/sunset, tithi, paksha, nakṣatra, amānta māsa and the calculation profile. These are astronomical calculations, not proof of a Śrī Vaiṣṇava festival date.
 
@@ -117,17 +117,15 @@ Generated data includes sunrise/sunset, tithi, paksha, nakṣatra, amānta māsa
 
 The system's automation policy is fail-closed: generated Panchanga facts and any future rule-derived candidates remain unverified until the relevant Sampradāya/temple rule has been sourced and approved. The generator never upgrades a candidate to verified and never announces a festival solely because a tithi or nakṣatra matched. This prevents confidently publishing the wrong religious date.
 
-The first milestone is automated astronomical data generation. The next milestone is populating the rule registry from the actual Ahobila, Parakāla, TTD and Bhadrachalam annual calendars, then adding source-specific calendar adapters. Public source monitoring is already separate and does not treat a page change as a verified correction.
+The first milestone is automated astronomical data generation. The next milestone is populating the rule registry from the actual Parakāla, TTD and Bhadrachalam annual calendars, then adding source-specific calendar adapters. Public source monitoring is already separate and does not treat a page change as a verified correction.
 
 ## Authority registry and calendar-file import
 
 - `calendar_sources.json` is the source-of-truth inventory for primary Maṭham/temple authorities and secondary cross-checks. It records coverage, access restrictions, acquisition status and the rule that source availability is not event verification.
 - TTD's official notice confirms that its 2027 calendars are available through TTD's official booking channel and sales centres. The notice does not itself contain the complete festival dates; the actual calendar still needs to be acquired and reviewed.
-- Ahobila Maṭham's calendar is listed as a paid PDF/ICS product. SVM does not bypass payment or pretend to have read a calendar that has not been obtained.
 - `calendar_import.py` imports an authorised ICS file into a separate review-only candidate file. It does not modify `events.json`, verify claims, merge event identities, or send Discord messages.
 - Example:
   ```bash
-  python calendar_import.py --ics calendars/ahobila-2026-2027.ics --authority "Ahobila Matham" --source-url "https://ahobilamutt.org/product-category/calendar/" --source-label "Ahobila Matham 2026-2027 calendar" --source-year "2026-2027" --region "India"
   ```
 - Review every imported item, compare its date and identity with the relevant authority, then deliberately add verified claims to `events.json`. Timed ICS entries are flagged for timezone review.
 
