@@ -1,7 +1,7 @@
 name: Generate Future Panchanga
 on:
   schedule:
-    - cron: "0 3 1 * *"
+    - cron: "0 3 1 1 *"
   workflow_dispatch:
     inputs:
       start:
@@ -11,7 +11,7 @@ on:
       end:
         description: "End date (YYYY-MM-DD)"
         required: false
-        default: "2035-12-31"
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -32,7 +32,9 @@ jobs:
         env:
           START_DATE: \${{ github.event.inputs.start || '2027-01-01' }}
           END_DATE: \${{ github.event.inputs.end || '2035-12-31' }}
-        run: python panchanga_engine.py --start "$START_DATE" --end "$END_DATE"
+        run: |
+          if [ -z "$END_DATE" ]; then END_DATE="$(python -c 'from datetime import date; print(f"{date.today().year+9}-12-31")')"; fi
+          python panchanga_engine.py --start "$START_DATE" --end "$END_DATE"
       - name: Validate generated snapshots
         run: python -m unittest discover -s tests -v
       - name: Commit generated Panchanga snapshots
