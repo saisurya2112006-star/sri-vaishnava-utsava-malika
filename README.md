@@ -124,10 +124,9 @@ The first milestone is automated astronomical data generation. The next mileston
 - `calendar_sources.json` is the source-of-truth inventory for primary Maṭham/temple authorities and secondary cross-checks. It records coverage, access restrictions, acquisition status and the rule that source availability is not event verification.
 - TTD's official notice confirms that its 2027 calendars are available through TTD's official booking channel and sales centres. The notice does not itself contain the complete festival dates; the actual calendar still needs to be acquired and reviewed.
 - `calendar_import.py` imports an authorised ICS file into a separate review-only candidate file. It does not modify `events.json`, verify claims, merge event identities, or send Discord messages.
-- Example:
-  ```bash
-  ```
-- Review every imported item, compare its date and identity with the relevant authority, then deliberately add verified claims to `events.json`. Timed ICS entries are flagged for timezone review.
+- The daily Parakāla importer now synchronizes dates from the **official Parakāla Maṭham India Thirunakshatra & Aradhana Dates table** into `events.json`. These records are eligible for automatic verification because the issuing Maṭham itself publishes the dated list. The sync is idempotent, preserves existing records, records provenance, and runs again daily so newly published annual dates are added without manual entry.
+- Secondary city Panchangams, generic festival sites, and dates inferred from astronomical tithi/nakṣatra calculations remain review-only. TTD annual Panchangam and Bhadrachalam temple programmes still need their own reliable source adapters before they can be automatically promoted.
+- Annual PDFs/ICS imports remain candidates unless the source is an authoritative dated publication with an unambiguous date and observance. Timed ICS entries are flagged for timezone review.
 
 ## Operational limits
 
