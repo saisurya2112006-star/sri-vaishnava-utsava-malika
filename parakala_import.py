@@ -82,7 +82,7 @@ def parse_official_dates(html, page_url):
         try: dt=datetime.strptime(cells[0],"%d %b %Y").date()
         except ValueError: continue
         name=cells[1].strip()
-        if not name: continue
+        if not name or not name.isascii(): continue  # English table only; avoid duplicate Kannada/Telugu renderings
         rows.append({
             "date":dt.isoformat(),"title":name+" Thirunakshatram",
             "authority":"Parakāla Maṭham",
