@@ -38,8 +38,8 @@
         "Varaha Jayanthi",
         "Ramanuja observance"
       ],
-      "availability": "Official month/nakshatra rule page captured. The official India Tirunakshatra & Aradhana Dates table independently confirms three current database claims (20 Dec 2026, 11 Jan 2027, 18 Jan 2027). The remaining 2027 dates still require official dated confirmation or a source-specific Panchangam calculation.",
-      "status": "three dated claims verified; full 2027 annual coverage pending",
+      "availability": "The weekly GitHub Actions importer now fetches this official India dates table and extracts its English rows into source_candidates/parakala.json. The current snapshot contains 15 source claims (12 in 2026 and 3 in 2027); all remain review-only. Full 2027 annual coverage is not present in this table.",
+      "status": "weekly official-table ingestion operational; 15 review-only candidates captured; full 2027 coverage pending",
       "dated_calendar_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/"
     },
     {
@@ -136,8 +136,8 @@
         "daily Panchangam",
         "city-specific calendar view"
       ],
-      "availability": "The official Maṭham page explicitly identifies the embedded calendar as its Panchangam and directs users to select their city. It is a primary-authority route for future city/year cross-checks. Individual future dates still require inspection of the selected city and year before records can be promoted.",
-      "status": "official interactive calendar identified; 2027 records not yet independently transcribed from its city/year view"
+      "availability": "Official embedded city/year calendar identified. The GitHub Actions runner currently receives HTTP 403 from Mypanchang, so the weekly importer records the official Mutt India dates table and skips this secondary embedded city view when blocked. City-specific future dates remain pending.",
+      "status": "official embedded calendar identified; automated city-view fetch blocked by HTTP 403; official India table importer operational"
     }
   ],
   "coverage_checklist": {
