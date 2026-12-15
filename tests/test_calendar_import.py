@@ -8,7 +8,7 @@ BEGIN:VEVENT
 UID:abc-123
 DTSTART;VALUE=DATE:20270510
 SUMMARY:Sri Ramanuja Thirunakshatram
-DESCRIPTION:Acharya\, observance
+DESCRIPTION:Acharya\\, observance
 END:VEVENT
 END:VCALENDAR
 """
@@ -25,7 +25,7 @@ END:VCALENDAR
         source="BEGIN:VCALENDAR\r\nBEGIN:VEVENT\r\nUID:x\r\nDTSTART;VALUE=DATE:20270101\r\nSUMMARY:Long\r\n  festival title\r\nEND:VEVENT\r\nEND:VCALENDAR"
         rows=parse_ics(source,authority="A",source_url="https://example.org/a.ics",
             source_label="A",source_year="2027",region="India")
-        self.assertEqual(rows[0]["title"],"Longfestival title")
+        self.assertEqual(rows[0]["title"],"Long festival title")
 
     def test_timed_events_are_flagged_for_timezone_review(self):
         source="BEGIN:VCALENDAR\nBEGIN:VEVENT\nUID:x\nDTSTART;TZID=Asia/Kolkata:20270510T090000\nSUMMARY:Utsavam\nEND:VEVENT\nEND:VCALENDAR"
