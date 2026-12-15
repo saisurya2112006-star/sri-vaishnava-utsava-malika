@@ -27,7 +27,7 @@ jobs:
       - name: Test TTD year discovery
         run: python -m unittest discover -s tests -p 'test_ttd_import.py' -v
       - name: Discover latest official TTD Panchangam
-        run: python ttd_import.py
+        run: python -u ttd_import.py
       - name: Commit TTD source snapshot
         run: |
           git add source_candidates/ttd.json
