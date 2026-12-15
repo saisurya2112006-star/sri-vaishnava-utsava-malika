@@ -63,7 +63,7 @@ The reconciliation engine must prefer **not merging** over an unsupported merge.
 ## Event data and source archive
 See `events.json`. Each event needs a date in `YYYY-MM-DD`, title, category, and source attribution. If authorities differ, create separate entries with clear source labels.
 
-Keep annual source snapshots in a `calendars/` folder, named by authority and year (for example, `ahobila-matham/2026-2027.pdf` or an ICS export). Record the publication date, calendar year, region, and any corrections. Do not infer missing dates from generic festival websites.
+Keep annual source snapshots in a `calendars/` folder, named by authority and year (for example, `parakala-matham/2026-2027.pdf` or an ICS export). Record the publication date, calendar year, region, and any corrections. Do not infer missing dates from generic festival websites.
 
 The current event list is only partially populated. It is not yet a complete annual calendar. A full calendar must be transcribed from the annual source documents and checked for conflicts before being treated as complete.
 
