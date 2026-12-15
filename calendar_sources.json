@@ -111,6 +111,19 @@
       "availability": "TTD notice dated 9 November 2026 says 2027 calendars/diaries are available through the official TTD website and sales centres. This notice proves availability, not the dates of individual festivals. The actual calendar content still needs to be acquired and transcribed.",
       "status": "official 2027 calendar available; calendar content not yet obtained",
       "annual_refresh": true
+    },
+    {
+      "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
+      "type": "primary institution calendar for its own observances; cross-check for wider Śrī Vaiṣṇava dates",
+      "url": "https://www.andavan.org/srivaishnavacalendar/",
+      "coverage": [
+        "Monthly Śrī Vaiṣṇava calendar",
+        "Āḻvār and Ācārya Thirunakṣatrams",
+        "Āśrama-specific observances"
+      ],
+      "availability": "Public calendar page provides monthly highlights and links to Parabhava 2026-27 monthly PDF calendars. Each monthly PDF must be opened and reviewed; page presence alone is not event verification.",
+      "status": "public monthly calendar identified; monthly PDF extraction and event-by-event review pending",
+      "annual_refresh": true
     }
   ],
   "coverage_checklist": {
@@ -121,6 +134,7 @@
     "divya_desam_annual_utsavams": "not yet comprehensively collected",
     "ttd_annual_calendar": "Selected December 2026 observances verified from official TTD press releases; complete 2026-27 annual Panchangam not yet transcribed.",
     "bhadrachalam_annual_calendar": "Partial source capture only: Adhyayanotsavams programme range, Teppotsavam and Vilasotsavams from a secondary report quoting the temple EO; all remain needs_review pending official notice. 2027 Rama Navami regional date is a Panchangam cross-check, not the temple's 2027 schedule.",
-    "daily_tiruppavai": "commencement date entered; the daily 30-pasuram sequence and reminder feature are not implemented"
+    "daily_tiruppavai": "commencement date entered; the daily 30-pasuram sequence and reminder feature are not implemented",
+    "srirangam_andavan_ashram": "Public 2026-27 monthly calendar identified; not yet comprehensively transcribed."
   }
 }
