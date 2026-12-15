@@ -22,7 +22,7 @@ def normalise_name(value: str) -> str:
     value = "".join(c for c in value if not unicodedata.combining(c))
     value = re.sub(r"\([^)]*\)", " ", value)
     value = re.sub(r"[^a-z0-9]+", " ", value)
-    value = re.sub(r"\b(thirunakshatram|tirunakshatram)\b", " ", value)
+    value = re.sub(r"\b(thirunakshatram|tirunakshatram|thirunaksatram|tirunaksatram)\b", " ", value)
     # Normalise common English transliteration of Sanskrit ś as "sh" vs "s".
     value = value.replace("sh", "s")
     return " ".join(value.split())
