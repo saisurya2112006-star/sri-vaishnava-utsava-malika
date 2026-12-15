@@ -18,7 +18,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Compile Python files
-        run: python -m compileall -q bot.py event_logic.py tests
+        run: python -m compileall -q bot.py event_logic.py source_monitor.py tests
       - name: Run regression tests
         run: python -m unittest discover -s tests -v
       - name: Validate calendar dataset
