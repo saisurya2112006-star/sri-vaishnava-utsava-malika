@@ -43,7 +43,7 @@ class EventIdentityTests(unittest.TestCase):
             self.assertTrue(is_excluded(ev("x",name,category="Festival")))
         self.assertFalse(is_excluded(ev("x","Dhanurmasam",category="Festival")))
     def test_invalid_date(self): self.assertIn("invalid:date",validate_event(ev("x","Bad","2027-02-30")))
-    def test_noncanonical_date(self): self.assertTrue(any("date_format" in x for x in validate_event(ev("x","Bad","20270510")))
+    def test_noncanonical_date(self): self.assertTrue(any("date_format" in x for x in validate_event(ev("x","Bad","20270510"))))
     def test_duplicate_claim_id_fails(self):
         a=ev("a","A");b=ev("b","B");b["claim_id"]=a["claim_id"]
         self.assertTrue(any("duplicate_claim_id" in x for x in validate_dataset([a,b])))
