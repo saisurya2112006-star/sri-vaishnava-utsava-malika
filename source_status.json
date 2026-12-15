@@ -1,5 +1,156 @@
 {
-  "checked_at_utc": null,
-  "note": "Baseline only. First scheduled/manual source-monitor run will populate availability and content fingerprints.",
-  "results": []
+  "checked_at_utc": "2026-12-15T07:36:59+00:00",
+  "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
+  "results": [
+    {
+      "url": "https://ahobilamutt.org/product-category/calendar/",
+      "labels": [
+        "Ahobila Maṭham [url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://ahobilamutt.org/product-category/calendar/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 145484,
+      "sha256_sample": "c6e00e892ebc97909612b6366de4ebd174d19dc0505111e1409bd4b098d5b79f",
+      "title": "Calendar - Ahobilamutt",
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://bhadradritemple.telangana.gov.in/",
+      "labels": [
+        "Śrī Sītārāmacandra Swāmy Devasthanam, Bhadrachalam [url]"
+      ],
+      "status": "unreachable",
+      "http_status": null,
+      "final_url": null,
+      "content_type": null,
+      "bytes_sampled": 0,
+      "sha256_sample": null,
+      "title": null,
+      "error": "URLError: <urlopen error timed out>",
+      "content_changed": false
+    },
+    {
+      "url": "https://ebooks.tirumala.org/search?key=search&value=PANCHANGAM",
+      "labels": [
+        "TTD [calendar_url]"
+      ],
+      "status": "unreachable",
+      "http_status": null,
+      "final_url": null,
+      "content_type": null,
+      "bytes_sampled": 0,
+      "sha256_sample": null,
+      "title": null,
+      "error": "TimeoutError: The read operation timed out",
+      "content_changed": false
+    },
+    {
+      "url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "labels": [
+        "Global Panchang Hyderabad 2027 yearbook [url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "content_type": "application/pdf",
+      "bytes_sampled": 258653,
+      "sha256_sample": "1e3e98418baaac93669f6d50ae470bb5bbb5b41b3979b0fde884c4fa43b7c672",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://tirumala.org/",
+      "labels": [
+        "TTD [url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://tirumala.org/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes_sampled": 229116,
+      "sha256_sample": "946a9a48269372764a7bdc0c9d8ba69c8fcf13b6d1436be1c662131e4a33968d",
+      "title": "Tirumala Tirupati Devasthanams (Official Website)",
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://usapanchang.com/panchang/2027/Hyderabad/Telangana/India/",
+      "labels": [
+        "USA Panchang Hyderabad 2027 [url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://usapanchang.com/panchang/2027/Hyderabad/Telangana/India/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes_sampled": 71611,
+      "sha256_sample": "f3cf838ea7ad1a5898b6624733c83c5d8f0fb398a293a89d1e472c92783aa48a",
+      "title": "2027 Panchang (Panchangam) for Hyderabad, Telangana — Daily Tithi, Nakshatra &amp; Muhurta",
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
+      "labels": [
+        "Śrī Sītārāmacandra Swāmy Devasthanam, Bhadrachalam [secondary_schedule_url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
+      "content_type": "text/html; charset=utf-8",
+      "bytes_sampled": 117907,
+      "sha256_sample": "fa69d524ebe29c1a4af3afbe3866f31855b30b0aeb766c8208d5af9711131963",
+      "title": "Bhadrachalam Vaikunta Ekadasi Adhyayanotsavams underway: Kurmavatara darshan today ahead of Dec 20 Uttara Dwara | ఆంధ్రావని",
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.mypanchang.com/parakala?locid=1252948",
+      "labels": [
+        "Mypanchang Parakala listing [url]"
+      ],
+      "status": "http_error",
+      "http_status": 403,
+      "final_url": "https://www.mypanchang.com/parakala?locid=1252948",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 0,
+      "sha256_sample": null,
+      "title": null,
+      "error": "HTTP Error 403: Forbidden",
+      "content_changed": false
+    },
+    {
+      "url": "https://www.parakalamatham.org/events/tirunakshataram-calendar-for-sri-parakala-mutt/",
+      "labels": [
+        "Parakāla Maṭham [url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.parakalamatham.org/events/tirunakshataram-calendar-for-sri-parakala-mutt/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 102070,
+      "sha256_sample": "f104b0492f9a4ba3917643b326b4a021336e8450fe3d175ad5cc6e2928ea51ec",
+      "title": "Parakala Mutt Acharya Tirunakshatram Calendar - Parakalamatham",
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
+      "labels": [
+        "Parakāla Maṭham [dated_calendar_url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 109703,
+      "sha256_sample": "2b61ccd5ed0f6ebc5b099a95e1e8f6a032d017c6c3a0eb96f544bd5c625389c1",
+      "title": "Tirunakshatra &amp; Aradhana Dates (India) - Parakalamatham",
+      "error": null,
+      "content_changed": false
+    }
+  ]
 }
