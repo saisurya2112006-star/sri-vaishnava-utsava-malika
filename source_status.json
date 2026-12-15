@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T14:10:34+00:00",
+  "checked_at_utc": "2026-12-15T14:20:30+00:00",
   "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
   "results": [
     {
@@ -37,14 +37,14 @@
       "labels": [
         "TTD [calendar_url]"
       ],
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://ebooks.tirumala.org/search?key=search&value=PANCHANGAM",
-      "content_type": "text/html; charset=UTF-8",
-      "bytes_sampled": 43693,
-      "sha256_sample": "b8b0dc81fb3e0ceb36209ae8e57ae568432d3bc9811f49c687010089fbfcc579",
-      "title": "Welcome to Tirumala Tirupati Devasthanams | e-Publications",
-      "error": null,
+      "status": "unreachable",
+      "http_status": null,
+      "final_url": null,
+      "content_type": null,
+      "bytes_sampled": 0,
+      "sha256_sample": null,
+      "title": null,
+      "error": "TimeoutError: The read operation timed out",
       "content_changed": false
     },
     {
@@ -87,7 +87,7 @@
       "final_url": "https://tirumala.org/",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 229115,
-      "sha256_sample": "9d504ad0ef11362062c6e78ef43a824d26fc084b39b15f30b8b0968795c535e5",
+      "sha256_sample": "0f4c04edee1836213df5b2694178fa50c95dd66d660a1dba4756836b1f76e4d9",
       "title": "Tirumala Tirupati Devasthanams (Official Website)",
       "error": null,
       "content_changed": true
@@ -112,14 +112,14 @@
       "labels": [
         "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [url]"
       ],
-      "status": "unreachable",
-      "http_status": null,
-      "final_url": null,
-      "content_type": null,
-      "bytes_sampled": 0,
-      "sha256_sample": null,
-      "title": null,
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 158210,
+      "sha256_sample": "7e7b9da3e02d807ca617a3581c241fead6a955d5a6dfa60737bc08e37029766f",
+      "title": "Srivaishnava Calendar - Srirangam Srimad Andavan Ashramam",
+      "error": null,
       "content_changed": false
     },
     {
@@ -132,7 +132,7 @@
       "final_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 117907,
-      "sha256_sample": "355cbff234d4f906add038be410dc6a7a6f81433d5872a0a9103eb120dc818c4",
+      "sha256_sample": "3788667304a2f2dbac0b6edbd18906333844dc550593f260f3dcffe7a5c1c9ed",
       "title": "Bhadrachalam Vaikunta Ekadasi Adhyayanotsavams underway: Kurmavatara darshan today ahead of Dec 20 Uttara Dwara | ఆంధ్రావని",
       "error": null,
       "content_changed": true
