@@ -2206,6 +2206,78 @@
         "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
       },
       "correction_history": []
+    },
+    {
+      "date": "2027-08-04",
+      "title": "Āṇḍāḷ Thirunakṣatram",
+      "canonical_name": "Āṇḍāḷ Thirunakṣatram",
+      "name_variants": [
+        "Āṇḍāḷ Thirunakṣatram"
+      ],
+      "category": "Āḻvār Thirunakṣatram",
+      "event_type": "Alvar Thirunakshatram",
+      "details": "Listed as Āṭi Pūrva Phālgunī; confirm with the relevant temple/maṭham.",
+      "source": "Mypanchang 2027 Āḻvār Tirunakṣatram listing; secondary regional calculation.",
+      "source_label": "Mypanchang 2027 Āḻvār Tirunakṣatram listing; secondary regional calculation.",
+      "source_url": "https://www.mypanchang.com/ro/alwarthirunakshatram/thiruvananthapuram?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (regional date calculation)",
+      "source_region": "Hyderabad, Telangana",
+      "event_id": "svm-event-andal-2027",
+      "claim_id": "claim-svmeventandal2027",
+      "date_basis": "source_published_civil_date",
+      "region": "Hyderabad, Telangana",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary calendar claim only; awaiting relevant Matham/temple primary confirmation."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Periya Nambi Thirunakṣatram",
+      "canonical_name": "Periya Nambi Thirunakṣatram",
+      "name_variants": [
+        "Periya Nambi Thirunakṣatram"
+      ],
+      "category": "Ācārya Thirunakṣatram",
+      "event_type": "Acharya Thirunakshatram",
+      "details": "Secondary listing; confirm with the relevant sampradāya authority.",
+      "source": "Vyloka Sri Vaishnava calendar, January 2027.",
+      "source_label": "Vyloka Sri Vaishnava calendar, January 2027.",
+      "source_url": "https://vyloka.in/calendar?m=2027-01",
+      "source_year": "2027",
+      "authority": "Vyloka (Sri Vaishnava calendar; secondary)",
+      "source_region": "Hyderabad, Telangana",
+      "event_id": "svm-event-periyanambi-2027",
+      "claim_id": "claim-svmeventperiyanambi2027",
+      "date_basis": "source_published_civil_date",
+      "region": "Hyderabad, Telangana",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary calendar claim only; awaiting relevant Matham/temple primary confirmation."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     }
   ],
   "schema_version": 2
