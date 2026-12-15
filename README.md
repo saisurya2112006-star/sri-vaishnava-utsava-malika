@@ -9,7 +9,7 @@ A Discord calendar bot for Śrī Vaiṣṇava observances.
 - Include all recognised Viṣṇu avatāra Jayanthis / appearance days; Āḻvār Thirunakṣatrams; Śrī Vaiṣṇava Ācārya Thirunakṣatrams; important sampradāya observances; and verified utsavams, Brahmotsavams, and special sevas at Divya Deśams and other significant Vaiṣṇava temples.
 - Include Dhanurmasam and daily Tiruppāvai observances when applicable.
 - Cover events across the Śrī Vaiṣṇava tradition, not only a short fixed list. Use the relevant regional and sampradāya calendar traditions, and clearly identify the calendar/source for each date.
-- Calendar authorities: Ahobila Maṭham and Parakāla Maṭham, alongside official temple announcements where needed for temple-specific utsavams.
+- Calendar authorities: Ahobila Maṭham and Parakāla Maṭham. Also follow the official TTD (Tirumala Tirupati Devasthanams) calendar and the official Śrī Sītārāmacandra Swāmy temple, Bhadrachalam calendar for their respective observances and temple utsavams. Use official temple announcements for other temple-specific events.
 - If dates differ, retain both dates and clearly identify the source; never silently merge them.
 - Add dates to `events.json` only after verification against a relevant sampradāya calendar or official temple / maṭham announcement. Never invent or assume dates.
 - Exclude Ekadashi and Dwadashi; those are handled by the separate Sri Ekadashi Seva bot.
