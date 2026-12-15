@@ -98,7 +98,7 @@ def select_announcements(events: list[dict], target_date: str) -> list[dict]:
         if event["review_status"]!="verified" or event["identity_status"]!="verified" or event.get("verification",{}).get("status")!="verified": continue
         key=announcement_key(event)
         if key not in grouped:
-            grouped[key]={"event_id":event["event_id"],"date":event["date"],"date_basis":event["date_basis"],"region":event["source_region"],"canonical_name":event.get("canonical_name") or event["title"],"titles":[],"categories":[],"details":[],"sources":[],"claim_ids":[],"relationship":event["relationship"]}
+            grouped[key]={"event_id":event["event_id"],"date":event["date"],"date_basis":event["date_basis"],"region":event["source_region"],"canonical_name":event.get("canonical_name") or event["title"],"titles":[],"categories":[],"details":[],"sources":[],"claim_ids":[],"announcement_group_id":event.get("announcement_group_id"),"relationship":event["relationship"]}
         item=grouped[key]
         for field,target in (("title","titles"),("category","categories"),("details","details"),("source_label","sources"),("claim_id","claim_ids")):
             value=event.get(field)
