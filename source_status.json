@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T14:00:53+00:00",
+  "checked_at_utc": "2026-12-15T14:10:34+00:00",
   "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
   "results": [
     {
@@ -45,7 +45,7 @@
       "sha256_sample": "b8b0dc81fb3e0ceb36209ae8e57ae568432d3bc9811f49c687010089fbfcc579",
       "title": "Welcome to Tirumala Tirupati Devasthanams | e-Publications",
       "error": null,
-      "content_changed": true
+      "content_changed": false
     },
     {
       "url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
@@ -75,7 +75,7 @@
       "sha256_sample": "0a757bd4457a8b8f770decdba15a20e8273b5ba89ebcf3e4ade3a90c438df33d",
       "title": "TTD 2027 CALENDARS AND DIARIES AVAILABLE FOR ONLINE BOOKING _ భక్తులకు ఆన్‌లైన్‌లో టీటీడీ 2027 క్యాలెండర్లు, డైరీల బుకింగ్ సదుపాయం &#8211; TTD News",
       "error": null,
-      "content_changed": true
+      "content_changed": false
     },
     {
       "url": "https://tirumala.org/",
@@ -87,7 +87,7 @@
       "final_url": "https://tirumala.org/",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 229115,
-      "sha256_sample": "23c1106cf1726923d6f0925174c95c97b4e7e8008e85f79bb5d042cd822c2978",
+      "sha256_sample": "9d504ad0ef11362062c6e78ef43a824d26fc084b39b15f30b8b0968795c535e5",
       "title": "Tirumala Tirupati Devasthanams (Official Website)",
       "error": null,
       "content_changed": true
@@ -112,15 +112,15 @@
       "labels": [
         "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [url]"
       ],
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://www.andavan.org/srivaishnavacalendar/",
-      "content_type": "text/html; charset=UTF-8",
-      "bytes_sampled": 158210,
-      "sha256_sample": "4b4b948f919b0e9976467d8748cfcab6ab36127238aeab7c2af021e852b78784",
-      "title": "Srivaishnava Calendar - Srirangam Srimad Andavan Ashramam",
-      "error": null,
-      "content_changed": true
+      "status": "unreachable",
+      "http_status": null,
+      "final_url": null,
+      "content_type": null,
+      "bytes_sampled": 0,
+      "sha256_sample": null,
+      "title": null,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "content_changed": false
     },
     {
       "url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
@@ -132,7 +132,7 @@
       "final_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
       "content_type": "text/html; charset=utf-8",
       "bytes_sampled": 117907,
-      "sha256_sample": "189e29a214cb64af6cce59ee84d2899c70bf9f028acf0c6d69a7eae918c63092",
+      "sha256_sample": "355cbff234d4f906add038be410dc6a7a6f81433d5872a0a9103eb120dc818c4",
       "title": "Bhadrachalam Vaikunta Ekadasi Adhyayanotsavams underway: Kurmavatara darshan today ahead of Dec 20 Uttara Dwara | ఆంధ్రావని",
       "error": null,
       "content_changed": true
@@ -165,7 +165,7 @@
       "sha256_sample": "078274a473687f01d0b0ce2b366bc2c79aafa904c441c97644ce100f129e7855",
       "title": "Parakala Mutt Acharya Tirunakshatram Calendar - Parakalamatham",
       "error": null,
-      "content_changed": true
+      "content_changed": false
     },
     {
       "url": "https://www.parakalamatham.org/sri-parakala-swamy-mutt-panchangam/",
@@ -180,7 +180,7 @@
       "sha256_sample": "eed363e73512200264a2fecc9cbc6a68a76962041b24618b80548317b040d895",
       "title": "Sri Parakala Swamy Mutt Panchangam - Parakalamatham",
       "error": null,
-      "content_changed": true
+      "content_changed": false
     },
     {
       "url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
@@ -195,7 +195,7 @@
       "sha256_sample": "b1c8d9f0f06c3cc4eaa76c13009bbbee9797f68b598fb7cc38aadc4d2e6eea6c",
       "title": "Tirunakshatra &amp; Aradhana Dates (India) - Parakalamatham",
       "error": null,
-      "content_changed": true
+      "content_changed": false
     }
   ]
 }
