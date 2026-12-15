@@ -74,12 +74,16 @@
     {
       "authority": "Mypanchang Parakala listing",
       "type": "secondary date calculation aid",
-      "url": "https://www.mypanchang.com/parakala?locid=1252948",
+      "url": "https://www.mypanchang.com/parakala?yr=2027",
       "coverage": [
-        "Parakala observance dates by city/year"
+        "Parakala observance dates by city/year",
+        "2027 Acharya Thirunakshatrams",
+        "Varaha Jayanti",
+        "Bhagavad Ramanuja Thirunakshatram",
+        "Nammalvar Thirunakshatram"
       ],
-      "availability": "Used for some date calculations; not a substitute for primary Parakala Matham calendar.",
-      "status": "secondary cross-check only"
+      "availability": "2027 listing exposes 20 India-wide observances. Seventeen additional claims have been captured as needs_review candidates; the three early-year items already independently checked against the official India table remain governed by that primary source. Secondary listing is not approval for announcement.",
+      "status": "2027 secondary candidate coverage captured; primary verification pending"
     },
     {
       "authority": "USA Panchang Hyderabad 2027",
