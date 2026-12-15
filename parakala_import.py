@@ -14,6 +14,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent
 LANDING_URL = "https://www.parakalamatham.org/sri-parakala-swamy-mutt-panchangam/"
+OFFICIAL_DATES_URL = "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/"
 CITY_PAGES = {
     "warangal": {
         "label": "Warangal, Telangana, India",
@@ -30,6 +31,23 @@ ALLOWED = ("thirunakshatram", "tirunakshatram", "varaha jayanti",
            "brahmatantra", "parakala", "parakāla", "desikendra",
            "ghantavatara", "vagisha", "vageesha", "srinivasa",
            "ranganatha", "vedanta", "nigamanta")
+
+class TableRows(HTMLParser):
+    def __init__(self):
+        super().__init__(); self.rows=[]; self.row=None; self.cell=None
+    def handle_starttag(self,tag,attrs):
+        tag=tag.lower()
+        if tag=="tr": self.row=[]
+        elif tag in ("td","th") and self.row is not None: self.cell=""
+    def handle_data(self,data):
+        if self.cell is not None: self.cell+=data
+    def handle_endtag(self,tag):
+        tag=tag.lower()
+        if tag in ("td","th") and self.cell is not None:
+            self.row.append(re.sub(r"\\s+"," ",self.cell).strip()); self.cell=None
+        elif tag=="tr" and self.row is not None:
+            if self.row: self.rows.append(self.row)
+            self.row=None
 
 class Anchors(HTMLParser):
     def __init__(self):
@@ -55,6 +73,27 @@ def fetch(url):
     with urlopen(req, timeout=30) as r:
         body=r.read(5_000_000)
         return body.decode("utf-8","replace"), r.geturl(), r.headers.get("Content-Type","")
+
+def parse_official_dates(html, page_url):
+    parser=TableRows(); parser.feed(html)
+    rows=[]
+    for cells in parser.rows:
+        if len(cells)<2: continue
+        try: dt=datetime.strptime(cells[0],"%d %b %Y").date()
+        except ValueError: continue
+        name=cells[1].strip()
+        if not name: continue
+        rows.append({
+            "date":dt.isoformat(),"title":name+" Thirunakshatram",
+            "authority":"Parakāla Maṭham",
+            "source_label":"Official Parakāla Maṭham Tirunakshatra & Aradhana Dates (India)",
+            "source_url":page_url,"source_region":"India (official Mutt table)",
+            "source_year":str(dt.year),"date_basis":"official_mutt_published_civil_date",
+            "review_status":"needs_review","identity_status":"needs_review",
+            "announcement_eligible":False,
+            "review_note":"Extracted from the official Mutt India dates table. Review before announcement; do not generalize beyond the published source."
+        })
+    return rows
 
 def parse_page(html, *, city_key, city_label, page_url):
     parser=Anchors(); parser.feed(html)
@@ -92,7 +131,13 @@ def main():
     landing, landing_final, _=fetch(LANDING_URL)
     if "mypanchang.com" not in landing.lower():
         raise RuntimeError("Official landing page no longer visibly references Mypanchang; refusing to ingest.")
-    pages=[]; all_candidates=[]
+    official_html,official_final,_=fetch(OFFICIAL_DATES_URL)
+    official_candidates=parse_official_dates(official_html,official_final)
+    pages=[{"city":"india_official_table","label":"India (official Mutt table)",
+            "requested_url":OFFICIAL_DATES_URL,"final_url":official_final,
+            "sha256":hashlib.sha256(official_html.encode()).hexdigest(),
+            "candidate_count":len(official_candidates)}]
+    all_candidates=list(official_candidates)
     for key,meta in CITY_PAGES.items():
         errors=[]
         urls=[meta["url"],*meta.get("fallback_urls",[])]
@@ -105,7 +150,8 @@ def main():
             except Exception as exc:
                 errors.append(f"{candidate_url}: {type(exc).__name__}: {exc}")
         else:
-            raise RuntimeError("All configured city-page URLs failed: "+" | ".join(errors))
+            print("NOTICE: Mypanchang city page is inaccessible from this runner; official Mutt table will still be ingested. "+" | ".join(errors))
+            continue
         candidates=parse_page(html,city_key=key,city_label=meta["label"],page_url=final_url)
         pages.append({"city":key,"label":meta["label"],"requested_url":meta["url"],
                       "final_url":final_url,"sha256":hashlib.sha256(html.encode()).hexdigest(),
@@ -113,7 +159,7 @@ def main():
         all_candidates.extend(candidates)
     unique={}
     for item in all_candidates:
-        unique[(item["date"],item["title"].casefold(),item["source_city_key"])]=item
+        unique[(item["date"],item["title"].casefold(),item.get("source_city_key","official"))]=item
     candidates=sorted(unique.values(),key=lambda x:(x["date"],x["title"].casefold()))
     payload={"schema_version":1,"generated_at_utc":datetime.now(timezone.utc).isoformat(),
              "source_landing_url":landing_final,"source_landing_sha256":hashlib.sha256(landing.encode()).hexdigest(),
