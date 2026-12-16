@@ -36,9 +36,16 @@ class EventIdentityTests(unittest.TestCase):
         a=ev("a","A",relationship={"type":"component","parent_event_id":"b"})
         b=ev("b","B",claim_id="claim-b",relationship={"type":"component","parent_event_id":"a"})
         self.assertTrue(any("parent_cycle" in x for x in validate_dataset([a,b])))
-    def test_unreviewed_event_withheld(self):
+    def test_needs_review_event_is_published_with_source(self):
         a=ev("pending","Pending",review_status="needs_review",identity_status="needs_review",verification={"status":"pending"})
+        self.assertEqual(len(select_announcements([a],"2027-05-10")),1)
+    def test_needs_review_event_without_source_is_withheld(self):
+        a=ev("pending","Pending",review_status="needs_review",identity_status="needs_review",verification={"status":"pending"},source_url=None)
         self.assertEqual(select_announcements([a],"2027-05-10"),[])
+    def test_rejected_and_superseded_events_are_withheld(self):
+        for status in ("rejected","superseded"):
+            a=ev("pending","Pending",review_status=status,identity_status="needs_review",verification={"status":"pending"})
+            self.assertEqual(select_announcements([a],"2027-05-10"),[])
     def test_verified_identity_must_be_verified(self):
         a=ev("pending","Pending",identity_status="needs_review")
         self.assertTrue(any("verified_event_identity_not_verified" in x for x in validate_dataset([a])))
