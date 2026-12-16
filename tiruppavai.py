@@ -21,6 +21,7 @@ PASURAMS = [
     "Karavaigal Pin Sendru", "Chitram Chirukaale", "Vangak Kadal Kadaintha",
 ]
 
+
 def daily_pasuram(day):
     """Return the date's one-based pasuram record, or None outside the window."""
     day = date.fromisoformat(day) if isinstance(day, str) else day
@@ -36,10 +37,13 @@ def daily_pasuram(day):
         "url": f"{SOURCE_BASE}{number:02d}/",
     }
 
+
 def render_pasuram(item):
+    """Render clean Discord Markdown with real line breaks and a named link."""
+    link = f"[Open the original Tamil pāsuram and explanation]({item['url']})"
     return (
-        "🌸 **Śrī Āṇḍāḷ Tiruppāvai — Dhanurmasam**\\n"
-        f"📜 **Pāsuram {item['number']:02d}/30: {item['title']}**\\n"
-        "Today’s original Tamil pāsuram and its explanation: " + item["url"] + "\\n"
+        "🌸 **Śrī Āṇḍāḷ Tiruppāvai — Dhanurmasam**\n"
+        f"📜 **Pāsuram {item['number']:02d}/30: {item['title']}**\n"
+        f"{link}\n"
         "*Śrīmate Rāmānujāya Namaḥ* 🙏"
     )
