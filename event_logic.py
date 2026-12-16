@@ -1,4 +1,4 @@
-"""Conservative event identity, claim validation and announcement selection."""
+"""Event identity, claim validation and announcement selection."""
 from __future__ import annotations
 import hashlib,re,unicodedata
 from collections import defaultdict
@@ -100,7 +100,12 @@ def select_announcements(events: list[dict], target_date: str) -> list[dict]:
     grouped={}
     for event in events:
         if event["date"]!=target_date or is_excluded(event): continue
-        if event["review_status"]!="verified" or event["identity_status"]!="verified" or event.get("verification",{}).get("status")!="verified": continue
+        # Publish sourced entries without waiting for manual verification.
+        # Rejected and superseded records are deliberately never announced.
+        if event["review_status"] not in {"verified","needs_review"}: continue
+        if event["identity_status"] not in {"verified","needs_review"}: continue
+        source_url=event.get("source_url")
+        if not isinstance(source_url,str) or urlparse(source_url).scheme not in {"http","https"} or not urlparse(source_url).netloc: continue
         key=announcement_key(event)
         if key not in grouped:
             grouped[key]={"event_id":event["event_id"],"date":event["date"],"date_basis":event["date_basis"],"region":event["source_region"],"canonical_name":event.get("canonical_name") or event["title"],"titles":[],"categories":[],"details":[],"sources":[],"claim_ids":[],"announcement_group_id":event.get("announcement_group_id"),"relationship":event["relationship"]}
@@ -109,7 +114,7 @@ def select_announcements(events: list[dict], target_date: str) -> list[dict]:
             value=event.get(field)
             if value and value not in item[target]: item[target].append(value)
         source_entry=event.get("source_label","")
-        if event.get("source_url"): source_entry += " — " + event["source_url"]
+        if source_url: source_entry += " — " + source_url
         if source_entry and source_entry not in item["sources"]: item["sources"].append(source_entry)
     return sorted(grouped.values(),key=lambda x:(x["canonical_name"].casefold(),x["event_id"]))
 
