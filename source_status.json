@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-25T03:03:23+00:00",
+  "checked_at_utc": "2026-12-25T10:12:23+00:00",
   "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
   "results": [
     {
@@ -75,7 +75,22 @@
       "sha256_sample": "58ee9d8faf16bb612ccbef855fdac4e8450c670e0dd6baa82f5bd1e1e9a4e588",
       "title": "TTD 2027 CALENDARS AND DIARIES AVAILABLE FOR ONLINE BOOKING _ భక్తులకు ఆన్‌లైన్‌లో టీటీడీ 2027 క్యాలెండర్లు, డైరీల బుకింగ్ సదుపాయం &#8211; TTD News",
       "error": null,
-      "content_changed": true
+      "content_changed": false
+    },
+    {
+      "url": "https://srirangamiq.com/calendar",
+      "labels": [
+        "SrirangamIQ — Srirangam Festival Calendar [url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://srirangamiq.com/calendar",
+      "content_type": "text/html; charset=utf-8",
+      "bytes_sampled": 85245,
+      "sha256_sample": "4a9a05f2fbd7249805641ed797f7656a0a093fc4a6e608b60de52d4b40335ccd",
+      "title": "Srirangam Temple Festival Calendar 2026-27 | Complete Utsavam Schedule | Tamil Calendar | SrirangamIQ",
+      "error": null,
+      "content_changed": false
     },
     {
       "url": "https://tirumala.org/",
@@ -86,11 +101,26 @@
       "http_status": 200,
       "final_url": "https://tirumala.org/",
       "content_type": "text/html; charset=utf-8",
-      "bytes_sampled": 219960,
-      "sha256_sample": "33a157575b4d5a7bb0d8e79ddc1a0a65959b9cc1d6b7aad0e79467d6c33f7fe3",
+      "bytes_sampled": 219961,
+      "sha256_sample": "887371db0a511a2044633c0940f2826a56a5e3e5f2ae16d08da0830e44735893",
       "title": "Tirumala Tirupati Devasthanams (Official Website)",
       "error": null,
       "content_changed": true
+    },
+    {
+      "url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "labels": [
+        "Arulmigu Aranganatha Swamy Temple, Srirangam — Tamil Nadu HR&CE [url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes_sampled": 541379,
+      "sha256_sample": "fafb876f7a5449b66e7fb25f6543f99607161bfca1cdd119da325ebdef4e4fc8",
+      "title": "Arulmigu Aranganatha Swamy Temple, Srirangam, Srirangam - 620006, Thiruchirappalli District [TM025700].,srirnagam,Ranganathar,Thayaar",
+      "error": null,
+      "content_changed": false
     },
     {
       "url": "https://usapanchang.com/panchang/2027/Hyderabad/Telangana/India/",
@@ -117,7 +147,7 @@
       "final_url": "https://www.andavan.org/srivaishnavacalendar/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 158364,
-      "sha256_sample": "7ab20bc836b40022e067c43d7d1e361f79e1f90efd91a62622d895dfe52581d5",
+      "sha256_sample": "b71f8fec0edb8cbce61aeb7c9c2e78984f5a1180f7eaadbf35368a61b96188c7",
       "title": "Srivaishnava Calendar - Srirangam Srimad Andavan Ashramam",
       "error": null,
       "content_changed": true
@@ -131,8 +161,8 @@
       "http_status": 200,
       "final_url": "https://andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
       "content_type": "text/html; charset=utf-8",
-      "bytes_sampled": 112167,
-      "sha256_sample": "a5243db8154929a04b257b84877158e14a8a30968b5f42c4fde7991163d7da70",
+      "bytes_sampled": 112161,
+      "sha256_sample": "93975f4144aee55ae4e8234a20b38e928ce3d0e5bdf18cc191b45017e438f388",
       "title": "Bhadrachalam Vaikunta Ekadasi Adhyayanotsavams underway: Kurmavatara darshan today ahead of Dec 20 Uttara Dwara | ఆంధ్రావని",
       "error": null,
       "content_changed": true
@@ -162,7 +192,7 @@
       "final_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 116422,
-      "sha256_sample": "9c8d0bc88f722b08b53e4f6bff65759ca039ba9c98995e6b8be46365fa263d3b",
+      "sha256_sample": "0a7ad47a535e691d7618808c62040c4ae3d8c8a215ef8bec3fce8d8d1ed81f85",
       "title": "Tirunakshatra &amp; Aradhana Dates (India) - Parakalamatham",
       "error": null,
       "content_changed": true
@@ -177,7 +207,7 @@
       "final_url": "https://www.parakalamatham.org/sri-parakala-swamy-mutt-panchangam/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 108995,
-      "sha256_sample": "2ec58ad6ba84edf4de34fe171c82224e5f98287ca7337294b8f1684151a5d486",
+      "sha256_sample": "f1fb977361559386b5ca27cebe608985e3205ae6edcdb07d96c4302152292823",
       "title": "Sri Parakala Swamy Mutt Panchangam - Parakalamatham",
       "error": null,
       "content_changed": true
@@ -192,10 +222,25 @@
       "final_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 116422,
-      "sha256_sample": "9c8d0bc88f722b08b53e4f6bff65759ca039ba9c98995e6b8be46365fa263d3b",
+      "sha256_sample": "0a7ad47a535e691d7618808c62040c4ae3d8c8a215ef8bec3fce8d8d1ed81f85",
       "title": "Tirunakshatra &amp; Aradhana Dates (India) - Parakalamatham",
       "error": null,
       "content_changed": true
+    },
+    {
+      "url": "https://www.srirangam.net/srirangam/en/timings",
+      "labels": [
+        "Srirangam.net — Temple Timings and Calendar Information [url]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.srirangam.net/srirangam/en/timings",
+      "content_type": "text/html",
+      "bytes_sampled": 38430,
+      "sha256_sample": "32535ac4194d3bb988277f4c6acd4b98a9a3b321fafcaa8d1dc7cf0e2fd32c1a",
+      "title": "Temple Timings | Sri Ranganathaswamy Temple",
+      "error": null,
+      "content_changed": false
     }
   ]
 }
