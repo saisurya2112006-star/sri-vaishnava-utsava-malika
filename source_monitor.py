@@ -32,6 +32,8 @@ def collect_urls(payload):
     for source in payload.get("sources",[]):
         if not isinstance(source,dict): continue
         authority=source.get("authority","Unlabelled authority")
+        if source.get("monitor", True) is False:
+            continue
         for key,value in source.items():
             if key.endswith("_url") or key=="url":
                 add(f"{authority} [{key}]",value)
