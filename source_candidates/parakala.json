@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-27T03:22:00.106171+00:00",
+  "generated_at_utc": "2026-12-28T03:23:54.146390+00:00",
   "source_landing_url": "https://www.parakalamatham.org/sri-parakala-swamy-mutt-panchangam/",
-  "source_landing_sha256": "1397d12697620d2f7e0a97650d69b8bbae90069fe3fa9e7fa369cc68e092be3e",
+  "source_landing_sha256": "db6b7076d12751fba24d36e4b63f2d86931d5e8be1b29fb54d335521d8c8a7d1",
   "pages": [
     {
       "city": "india_official_table",
       "label": "India (official Mutt table)",
       "requested_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
       "final_url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
-      "sha256": "adfba1f29dbb7412ebafdf710ecea5d7ce507609c186d9e964b573998c54bc4e",
+      "sha256": "2483474bf04362e858b4d13ebf9f41f4250e5bcf490800fa1add0163cae37351",
       "candidate_count": 15
     }
   ],
