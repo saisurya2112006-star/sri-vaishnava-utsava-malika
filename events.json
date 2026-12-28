@@ -951,6 +951,43 @@
       "correction_history": []
     },
     {
+      "date": "2026-12-27",
+      "title": "Vedupari Utsavam",
+      "canonical_name": "Srirangam Vedupari Utsavam",
+      "name_variants": [
+        "Vedupari Utsavam",
+        "Srirangam Vedupari Utsavam"
+      ],
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "Special procession and Vedupari observance listed in the temple's Margazhi schedule. Source page: 39. English name translated from the Tamil temple schedule; verify any transliteration nuance against the original booklet.",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "event_id": "svm-srirangam-20261227-vedupari-utsavam",
+      "claim_id": "claim-svm-srirangam-20261227-vedupari-utsavam",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated from the user-provided Srirangam temple Parabhava 2026–27 Tamil annual schedule; date and event entry checked visually on the cited calendar page.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Source is an official temple-issued schedule. Translation/transliteration remains reviewable. Not an Ekadashi or Dwadashi entry."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
       "date": "2026-12-28",
       "title": "Vaikuṇṭha Dvāra Darśanam — continuing",
       "category": "Temple utsavam",
@@ -1057,6 +1094,80 @@
         "notes": "This verifies the cited TTD civil-date claim; it does not establish a universal date for other regional calendars."
       },
       "correction_history": []
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Thirthavari",
+      "canonical_name": "Srirangam Thirthavari",
+      "name_variants": [
+        "Thirthavari",
+        "Srirangam Thirthavari"
+      ],
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "Thirthavari observance in the Tiruppalliezhuchi / Vaikunta season schedule. Source page: 39. English name translated from the Tamil temple schedule; verify any transliteration nuance against the original booklet.",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "event_id": "svm-srirangam-20261229-thirthavari",
+      "claim_id": "claim-svm-srirangam-20261229-thirthavari",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated from the user-provided Srirangam temple Parabhava 2026–27 Tamil annual schedule; date and event entry checked visually on the cited calendar page.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Source is an official temple-issued schedule. Translation/transliteration remains reviewable. Not an Ekadashi or Dwadashi entry."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Nammāḻvār Mokṣam and Iyarpaa Sattrumurai",
+      "canonical_name": "Nammāḻvār Mokṣam and Iyarpaa Sattrumurai",
+      "name_variants": [
+        "Nammāḻvār Mokṣam and Iyarpaa Sattrumurai",
+        "Nammāḻvār Mokṣam and Iyarpaa Sattrumurai"
+      ],
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "Nammāḻvār Mokṣam and the Iyarpaa Sattrumurai are listed in the temple schedule. Source page: 39. English name translated from the Tamil temple schedule; verify any transliteration nuance against the original booklet.",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "event_id": "svm-srirangam-20261230-namm-v-r-mok-am-and-iy",
+      "claim_id": "claim-svm-srirangam-20261230-namm-v-r-mok-am-and-iy",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated from the user-provided Srirangam temple Parabhava 2026–27 Tamil annual schedule; date and event entry checked visually on the cited calendar page.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Source is an official temple-issued schedule. Translation/transliteration remains reviewable. Not an Ekadashi or Dwadashi entry."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     },
     {
       "date": "2026-12-31",
@@ -1210,6 +1321,80 @@
       ]
     },
     {
+      "date": "2027-01-15",
+      "title": "Makara Sankranti — Srirangam temple observance",
+      "canonical_name": "Makara Sankranti",
+      "name_variants": [
+        "Makara Sankranti — Srirangam temple observance",
+        "Makara Sankranti"
+      ],
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "Sankranti observance with Nammperumal procession and associated temple services, as listed by the temple. Source page: 41. English name translated from the Tamil temple schedule; verify any transliteration nuance against the original booklet.",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "event_id": "svm-srirangam-20270115-makara-sankranti-srira",
+      "claim_id": "claim-svm-srirangam-20270115-makara-sankranti-srira",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated from the user-provided Srirangam temple Parabhava 2026–27 Tamil annual schedule; date and event entry checked visually on the cited calendar page.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Source is an official temple-issued schedule. Translation/transliteration remains reviewable. Not an Ekadashi or Dwadashi entry."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Kanu Parivettai",
+      "canonical_name": "Kanu Parivettai",
+      "name_variants": [
+        "Kanu Parivettai",
+        "Kanu Parivettai"
+      ],
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "Kanu Parivettai observance and Nammperumal procession listed in the temple schedule. Source page: 41. English name translated from the Tamil temple schedule; verify any transliteration nuance against the original booklet.",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "event_id": "svm-srirangam-20270116-kanu-parivettai",
+      "claim_id": "claim-svm-srirangam-20270116-kanu-parivettai",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated from the user-provided Srirangam temple Parabhava 2026–27 Tamil annual schedule; date and event entry checked visually on the cited calendar page.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Source is an official temple-issued schedule. Translation/transliteration remains reviewable. Not an Ekadashi or Dwadashi entry."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
       "date": "2027-01-18",
       "title": "Brahmatantra Srinivasa Thirunakshatram",
       "canonical_name": "Brahmatantra Srinivasa Thirunakshatram",
@@ -1251,6 +1436,43 @@
       "source_alias_event_ids": [
         "svm-event-8860e5af"
       ]
+    },
+    {
+      "date": "2027-01-21",
+      "title": "Emperumān Thirunakṣatram",
+      "canonical_name": "Emperumān Thirunakṣatram",
+      "name_variants": [
+        "Emperumān Thirunakṣatram",
+        "Emperumān Thirunakṣatram"
+      ],
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "The temple schedule explicitly lists Emperuman Thirunakshatram. Source page: 41. English name translated from the Tamil temple schedule; verify any transliteration nuance against the original booklet.",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "event_id": "svm-srirangam-20270121-emperum-n-thirunak-atr",
+      "claim_id": "claim-svm-srirangam-20270121-emperum-n-thirunak-atr",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated from the user-provided Srirangam temple Parabhava 2026–27 Tamil annual schedule; date and event entry checked visually on the cited calendar page.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Source is an official temple-issued schedule. Translation/transliteration remains reviewable. Not an Ekadashi or Dwadashi entry."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     },
     {
       "date": "2027-01-24",
@@ -1325,6 +1547,43 @@
       "correction_history": []
     },
     {
+      "date": "2027-02-09",
+      "title": "Śrīraṅgam Teppotsavam begins",
+      "canonical_name": "Srirangam Teppotsavam — commencement",
+      "name_variants": [
+        "Śrīraṅgam Teppotsavam begins",
+        "Srirangam Teppotsavam — commencement"
+      ],
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "The temple schedule marks the commencement of the Srirangam Perumal Teppotsavam. Source page: 43. English name translated from the Tamil temple schedule; verify any transliteration nuance against the original booklet.",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "event_id": "svm-srirangam-20270209-undefinedr-ra-gam-tepp",
+      "claim_id": "claim-svm-srirangam-20270209-undefinedr-ra-gam-tepp",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated from the user-provided Srirangam temple Parabhava 2026–27 Tamil annual schedule; date and event entry checked visually on the cited calendar page.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Source is an official temple-issued schedule. Translation/transliteration remains reviewable. Not an Ekadashi or Dwadashi entry."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
       "date": "2027-02-18",
       "title": "Kulaśekhara Āḻvār Thirunakṣatram",
       "category": "Āḻvār Thirunakṣatram",
@@ -1359,6 +1618,117 @@
         "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
       },
       "correction_history": []
+    },
+    {
+      "date": "2027-02-21",
+      "title": "Māsi Magham — Srirangam observance",
+      "canonical_name": "Masi Magham",
+      "name_variants": [
+        "Māsi Magham — Srirangam observance",
+        "Masi Magham"
+      ],
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "Masi Magham observance and the listed Nammperumal / Vadivazhagiya Nambi procession. Source page: 44. English name translated from the Tamil temple schedule; verify any transliteration nuance against the original booklet.",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "event_id": "svm-srirangam-20270221-m-si-magham-srirangam-",
+      "claim_id": "claim-svm-srirangam-20270221-m-si-magham-srirangam-",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated from the user-provided Srirangam temple Parabhava 2026–27 Tamil annual schedule; date and event entry checked visually on the cited calendar page.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Source is an official temple-issued schedule. Translation/transliteration remains reviewable. Not an Ekadashi or Dwadashi entry."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-03-14",
+      "title": "Ādhirāmperumāḷ Utsavam begins",
+      "canonical_name": "Srirangam Adhipirammotsavam — commencement",
+      "name_variants": [
+        "Ādhirāmperumāḷ Utsavam begins",
+        "Srirangam Adhipirammotsavam — commencement"
+      ],
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "The temple schedule marks the first day of the Adhipirammotsavam cycle. Source page: 45. English name translated from the Tamil temple schedule; verify any transliteration nuance against the original booklet.",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "event_id": "svm-srirangam-20270314-undefineddhir-mperum-u",
+      "claim_id": "claim-svm-srirangam-20270314-undefineddhir-mperum-u",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated from the user-provided Srirangam temple Parabhava 2026–27 Tamil annual schedule; date and event entry checked visually on the cited calendar page.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Source is an official temple-issued schedule. Translation/transliteration remains reviewable. Not an Ekadashi or Dwadashi entry."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-03-22",
+      "title": "Panguni Uttiram",
+      "canonical_name": "Panguni Uttiram",
+      "name_variants": [
+        "Panguni Uttiram",
+        "Panguni Uttiram"
+      ],
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Utsavam",
+      "details": "Panguni Uttiram is explicitly highlighted in the Srirangam temple schedule, with the Periya Pirattiyar-related procession/observance. Source page: 45. English name translated from the Tamil temple schedule; verify any transliteration nuance against the original booklet.",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar pp. 39–47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "event_id": "svm-srirangam-20270322-panguni-uttiram",
+      "claim_id": "claim-svm-srirangam-20270322-panguni-uttiram",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated from the user-provided Srirangam temple Parabhava 2026–27 Tamil annual schedule; date and event entry checked visually on the cited calendar page.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Source is an official temple-issued schedule. Translation/transliteration remains reviewable. Not an Ekadashi or Dwadashi entry."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     },
     {
       "date": "2027-04-15",
@@ -1506,42 +1876,6 @@
     },
     {
       "date": "2027-05-04",
-      "title": "Varāha Jayanti — Parakāla Maṭham observance",
-      "category": "Viṣṇu Avatāra Jayanti",
-      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
-      "source": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102 Cross-checked against the city-specific Warangal view of the Panchangam embedded on the official Parakāla Maṭham website: https://www.mypanchang.com/parakala?locid=1252948",
-      "event_id": "svm-event-32821a7f",
-      "canonical_name": "Varāha Jayanti",
-      "name_variants": [
-        "Varāha Jayanti — Parakāla Maṭham observance"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Warangal, Telangana",
-      "claim_id": "claim-f4748b8b",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Viṣṇu Avatāra Jayanti",
-      "authority": "Parakāla Maṭham (date claim from secondary Mypanchang listing)",
-      "source_url": "https://www.mypanchang.com/parakala?locid=1252948",
-      "source_year": null,
-      "source_label": "Mypanchang Parakāla listing — secondary date claim; official confirmation not yet inspected",
-      "source_region": "Warangal, Telangana (secondary listing)",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "The official Maṭham page identifies an embedded Panchangam, but the corresponding 2027 city-view event rows have not yet been independently retrieved and inspected. Keep pending until the automated source importer captures the actual event text and date."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-05-04",
       "title": "Varāha Jayantī — Parakāla Maṭham",
       "canonical_name": "Varāha Jayantī — Parakāla Maṭham",
       "name_variants": [
@@ -1575,6 +1909,42 @@
         "type": "standalone",
         "parent_event_id": null
       }
+    },
+    {
+      "date": "2027-05-04",
+      "title": "Varāha Jayanti — Parakāla Maṭham observance",
+      "category": "Viṣṇu Avatāra Jayanti",
+      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
+      "source": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102 Cross-checked against the city-specific Warangal view of the Panchangam embedded on the official Parakāla Maṭham website: https://www.mypanchang.com/parakala?locid=1252948",
+      "event_id": "svm-event-32821a7f",
+      "canonical_name": "Varāha Jayanti",
+      "name_variants": [
+        "Varāha Jayanti — Parakāla Maṭham observance"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Warangal, Telangana",
+      "claim_id": "claim-f4748b8b",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Viṣṇu Avatāra Jayanti",
+      "authority": "Parakāla Maṭham (date claim from secondary Mypanchang listing)",
+      "source_url": "https://www.mypanchang.com/parakala?locid=1252948",
+      "source_year": null,
+      "source_label": "Mypanchang Parakāla listing — secondary date claim; official confirmation not yet inspected",
+      "source_region": "Warangal, Telangana (secondary listing)",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "The official Maṭham page identifies an embedded Panchangam, but the corresponding 2027 city-view event rows have not yet been independently retrieved and inspected. Keep pending until the automated source importer captures the actual event text and date."
+      },
+      "correction_history": []
     },
     {
       "date": "2027-05-08",
@@ -3203,42 +3573,6 @@
     },
     {
       "date": "2027-12-12",
-      "title": "Tirumaṅgai Āḻvār Thirunakṣatram",
-      "category": "Āḻvār Thirunakṣatram",
-      "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
-      "source": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "event_id": "svm-event-faced002",
-      "canonical_name": "Tirumaṅgai Āḻvār Thirunakṣatram",
-      "name_variants": [
-        "Tirumaṅgai Āḻvār Thirunakṣatram"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Hyderabad, Telangana",
-      "claim_id": "claim-198f18e0",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Alvar Thirunakshatram",
-      "authority": "Global Panchang (regional secondary Panchangam)",
-      "source_url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "source_year": null,
-      "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "source_region": "Hyderabad, Telangana",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-12-12",
       "title": "Śrī Nampillai Thirunakṣatram",
       "category": "Ācārya Thirunakṣatram",
       "details": "Srirangam sampradāya calendar date. This is a secondary cross-check and must be reconciled with the Andhra Pradesh Maṭham/temple calendar before final confirmation.",
@@ -3264,6 +3598,42 @@
       "source_year": null,
       "source_label": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
       "source_region": "Srirangam, Tamil Nadu",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+      },
+      "correction_history": []
+    },
+    {
+      "date": "2027-12-12",
+      "title": "Tirumaṅgai Āḻvār Thirunakṣatram",
+      "category": "Āḻvār Thirunakṣatram",
+      "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
+      "source": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "event_id": "svm-event-faced002",
+      "canonical_name": "Tirumaṅgai Āḻvār Thirunakṣatram",
+      "name_variants": [
+        "Tirumaṅgai Āḻvār Thirunakṣatram"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Hyderabad, Telangana",
+      "claim_id": "claim-198f18e0",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Alvar Thirunakshatram",
+      "authority": "Global Panchang (regional secondary Panchangam)",
+      "source_url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "source_year": null,
+      "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "source_region": "Hyderabad, Telangana",
       "verification": {
         "status": "pending",
         "method": null,
