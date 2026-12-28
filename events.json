@@ -1731,6 +1731,80 @@
       }
     },
     {
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Festival",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar p. 47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar p. 47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated visually from the temple's 2026–27 Tamil annual schedule, page 47; date and event entry checked against the printed table.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Official temple schedule; English translation/transliteration remains reviewable."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "date": "2027-04-07",
+      "title": "Telugu New Year — Srirangam temple observance",
+      "canonical_name": "Telugu New Year",
+      "details": "The temple schedule lists Telugu Varuda Pirappu and a Nammperumal procession.",
+      "name_variants": [
+        "Telugu New Year — Srirangam temple observance",
+        "Telugu New Year"
+      ],
+      "event_id": "svm-srirangam-20270407-telugu-new-year",
+      "claim_id": "claim-svm-srirangam-20270407-telugu-new-year"
+    },
+    {
+      "category": "Srirangam Temple Utsavam",
+      "event_type": "Temple Festival",
+      "source": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar p. 47) — https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_label": "Arulmigu Aranganatha Swamy Temple, Srirangam — Parabhava 2026–27 annual schedule (Tamil PDF supplied by user; calendar p. 47)",
+      "source_url": "https://uat.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25700",
+      "source_year": "2026-2027",
+      "authority": "Arulmigu Aranganatha Swamy Temple, Srirangam (Tamil Nadu HR&CE)",
+      "source_region": "Srirangam, Tamil Nadu, India",
+      "date_basis": "official_temple_published_civil_date",
+      "region": "Srirangam, Tamil Nadu, India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": "Translated visually from the temple's 2026–27 Tamil annual schedule, page 47; date and event entry checked against the printed table.",
+        "verified_by": "",
+        "verified_at": "",
+        "notes": "Official temple schedule; English translation/transliteration remains reviewable."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "date": "2027-04-14",
+      "title": "Vishu Punyakalam — Srirangam temple observance",
+      "canonical_name": "Vishu Punyakalam",
+      "details": "Vishu Punyakalam and Nammperumal procession are listed in the temple schedule.",
+      "name_variants": [
+        "Vishu Punyakalam — Srirangam temple observance",
+        "Vishu Punyakalam"
+      ],
+      "event_id": "svm-srirangam-20270414-vishu-punyakalam",
+      "claim_id": "claim-svm-srirangam-20270414-vishu-punyakalam"
+    },
+    {
       "date": "2027-04-15",
       "title": "Śrī Rāma Navamī — 2027 (regional Panchangam date; temple schedule pending)",
       "canonical_name": "Śrī Rāma Navamī — 2027 (regional Panchangam date; temple schedule pending)",
@@ -1876,42 +1950,6 @@
     },
     {
       "date": "2027-05-04",
-      "title": "Varāha Jayanti — Parakāla Maṭham observance",
-      "category": "Viṣṇu Avatāra Jayanti",
-      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
-      "source": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102 Cross-checked against the city-specific Warangal view of the Panchangam embedded on the official Parakāla Maṭham website: https://www.mypanchang.com/parakala?locid=1252948",
-      "event_id": "svm-event-32821a7f",
-      "canonical_name": "Varāha Jayanti",
-      "name_variants": [
-        "Varāha Jayanti — Parakāla Maṭham observance"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Warangal, Telangana",
-      "claim_id": "claim-f4748b8b",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Viṣṇu Avatāra Jayanti",
-      "authority": "Parakāla Maṭham (date claim from secondary Mypanchang listing)",
-      "source_url": "https://www.mypanchang.com/parakala?locid=1252948",
-      "source_year": null,
-      "source_label": "Mypanchang Parakāla listing — secondary date claim; official confirmation not yet inspected",
-      "source_region": "Warangal, Telangana (secondary listing)",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "The official Maṭham page identifies an embedded Panchangam, but the corresponding 2027 city-view event rows have not yet been independently retrieved and inspected. Keep pending until the automated source importer captures the actual event text and date."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-05-04",
       "title": "Varāha Jayantī — Parakāla Maṭham",
       "canonical_name": "Varāha Jayantī — Parakāla Maṭham",
       "name_variants": [
@@ -1945,6 +1983,42 @@
         "type": "standalone",
         "parent_event_id": null
       }
+    },
+    {
+      "date": "2027-05-04",
+      "title": "Varāha Jayanti — Parakāla Maṭham observance",
+      "category": "Viṣṇu Avatāra Jayanti",
+      "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
+      "source": "Parakāla Maṭham observance listing, 2026–2027 (Mypanchang; date to be cross-checked with the Maṭham's own notice): https://www.mypanchang.com/parakala?locid=1253102 Cross-checked against the city-specific Warangal view of the Panchangam embedded on the official Parakāla Maṭham website: https://www.mypanchang.com/parakala?locid=1252948",
+      "event_id": "svm-event-32821a7f",
+      "canonical_name": "Varāha Jayanti",
+      "name_variants": [
+        "Varāha Jayanti — Parakāla Maṭham observance"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Warangal, Telangana",
+      "claim_id": "claim-f4748b8b",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Viṣṇu Avatāra Jayanti",
+      "authority": "Parakāla Maṭham (date claim from secondary Mypanchang listing)",
+      "source_url": "https://www.mypanchang.com/parakala?locid=1252948",
+      "source_year": null,
+      "source_label": "Mypanchang Parakāla listing — secondary date claim; official confirmation not yet inspected",
+      "source_region": "Warangal, Telangana (secondary listing)",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "The official Maṭham page identifies an embedded Panchangam, but the corresponding 2027 city-view event rows have not yet been independently retrieved and inspected. Keep pending until the automated source importer captures the actual event text and date."
+      },
+      "correction_history": []
     },
     {
       "date": "2027-05-08",
@@ -3573,42 +3647,6 @@
     },
     {
       "date": "2027-12-12",
-      "title": "Tirumaṅgai Āḻvār Thirunakṣatram",
-      "category": "Āḻvār Thirunakṣatram",
-      "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
-      "source": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "event_id": "svm-event-faced002",
-      "canonical_name": "Tirumaṅgai Āḻvār Thirunakṣatram",
-      "name_variants": [
-        "Tirumaṅgai Āḻvār Thirunakṣatram"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Hyderabad, Telangana",
-      "claim_id": "claim-198f18e0",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Alvar Thirunakshatram",
-      "authority": "Global Panchang (regional secondary Panchangam)",
-      "source_url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "source_year": null,
-      "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
-      "source_region": "Hyderabad, Telangana",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-12-12",
       "title": "Śrī Nampillai Thirunakṣatram",
       "category": "Ācārya Thirunakṣatram",
       "details": "Srirangam sampradāya calendar date. This is a secondary cross-check and must be reconciled with the Andhra Pradesh Maṭham/temple calendar before final confirmation.",
@@ -3634,6 +3672,42 @@
       "source_year": null,
       "source_label": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
       "source_region": "Srirangam, Tamil Nadu",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+      },
+      "correction_history": []
+    },
+    {
+      "date": "2027-12-12",
+      "title": "Tirumaṅgai Āḻvār Thirunakṣatram",
+      "category": "Āḻvār Thirunakṣatram",
+      "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
+      "source": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "event_id": "svm-event-faced002",
+      "canonical_name": "Tirumaṅgai Āḻvār Thirunakṣatram",
+      "name_variants": [
+        "Tirumaṅgai Āḻvār Thirunakṣatram"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Hyderabad, Telangana",
+      "claim_id": "claim-198f18e0",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Alvar Thirunakshatram",
+      "authority": "Global Panchang (regional secondary Panchangam)",
+      "source_url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "source_year": null,
+      "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
+      "source_region": "Hyderabad, Telangana",
       "verification": {
         "status": "pending",
         "method": null,
