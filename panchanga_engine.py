@@ -72,7 +72,7 @@ def compute_day(day: date, location: dict) -> dict:
         "latitude":float(location["latitude"]),
         "longitude":float(location["longitude"]),
         "timezone":"Asia/Kolkata",
-        "ayanamsa":"Citra/Chitrapaksha (library profile)",
+        "ayanamsa":"Lahiri sidereal (drik-panchanga raasi/nakshatra functions)",
         "month_system":"amanta",
         "tithi_number":tithi_number,
         "tithi_name":TITHI_NAMES[(tithi_number-1)%30],
