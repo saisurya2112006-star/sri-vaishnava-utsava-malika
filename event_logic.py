@@ -30,6 +30,10 @@ def normalise_event_title(value: str) -> str:
         "tirunakshathram":"thirunakshatram",
         "tondaradippodi":"tondaradipodi",
         "deshikendra":"desikendra",
+        "brahmotsavam":"brahmotsav", "brahmotsav":"brahmotsav",
+        "kalyanotsavam":"kalyanotsav", "kalyanotsav":"kalyanotsav",
+        "theppotsavam":"theppotsav", "theppotsav":"theppotsav",
+        "rathotsavam":"rathotsav", "rathotsav":"rathotsav",
     }
     tokens=[]
     for token in value.split():
