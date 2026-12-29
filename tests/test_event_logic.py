@@ -51,6 +51,7 @@ class EventIdentityTests(unittest.TestCase):
     def test_same_venue_temple_specific_utsavam_can_merge(self):
         existing=ev("a","Brahmotsavam",date="2027-05-10",authority="Srirangam Temple",
                     source_url="https://srirangam.example/calendar",temple_name="Sri Ranganathaswamy Temple")
+        existing["canonical_name"]=existing["title"]
         incoming={"date":"2027-05-10","title":"Brahmotsavam","authority":"Srirangam Ashram",
                   "source_url":"https://andavan.example/calendar","source_label":"Ashram calendar",
                   "temple_name":"Sri Ranganathaswamy Temple"}

@@ -57,6 +57,10 @@ def _event_context(event: dict) -> str:
 
 def _temple_specific_title(title: str) -> bool:
     words=set(normalise_event_title(title).split())
+    # Common Jayanti/Jayanthi festivals are shared observances, not venue-specific
+    # merely because a calendar appends the word "Utsavam".
+    if "jayanti" in words:
+        return False
     return bool(words & {"brahmotsav","utsav","purappadu","vahanam","thirumanjanam",
                          "sattumurai","kalyanotsav","theppotsav","float","rathotsav"})
 
