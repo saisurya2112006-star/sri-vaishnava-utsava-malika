@@ -43,16 +43,48 @@ def _normalise(value: str) -> str:
     return normalise_event_title(value)
 
 
+def _event_context(event: dict) -> str:
+    for field in ("temple_name","temple","venue","location","site","divya_desam"):
+        value=event.get(field)
+        if isinstance(value,str) and value.strip():
+            return normalise_event_title(value)
+    return ""
+
+
+def _temple_specific_title(title: str) -> bool:
+    words=set(normalise_event_title(title).split())
+    return bool(words & {"brahmotsav","utsav","purappadu","vahanam","thirumanjanam",
+                         "sattumurai","kalyanotsav","theppotsav","float","rathotsav"})
+
+
 def merge_matching_event(events: list[dict], incoming: dict) -> dict | None:
-    """Find same-date normalized title and merge its official source claim."""
+    """Merge a same-date title match only when venue identity is compatible.
+
+    Shared sampradaya observances (e.g. an Azhwar/Acharya Thirunakshatram)
+    may be attested by multiple institutions. Temple-specific utsavams require
+    matching venue context; an identical generic title from two temples stays
+    separate when the source records do not establish a common venue.
+    """
     title=incoming.get("canonical_name") or incoming.get("title","")
     if not title or not incoming.get("date"):
         return None
     key=normalise_event_title(title)
+    incoming_context=_event_context(incoming)
     for existing in events:
-        if (isinstance(existing,dict) and existing.get("date")==incoming.get("date")
-                and normalise_event_title(existing.get("canonical_name") or existing.get("title",""))==key):
-            return existing if merge_source_claim(existing,incoming) else None
+        if not isinstance(existing,dict) or existing.get("date")!=incoming.get("date"):
+            continue
+        existing_title=existing.get("canonical_name") or existing.get("title","")
+        if normalise_event_title(existing_title)!=key:
+            continue
+        existing_context=_event_context(existing)
+        if incoming_context and existing_context and incoming_context!=existing_context:
+            continue
+        if _temple_specific_title(title) and not (incoming_context and existing_context and incoming_context==existing_context):
+            old_authority=existing.get("authority")
+            new_authority=incoming.get("authority")
+            if old_authority and new_authority and old_authority!=new_authority:
+                continue
+        return existing if merge_source_claim(existing,incoming) else None
     return None
 
 
