@@ -40,6 +40,10 @@ MASA_NAMES = ["Caitra","Vaiśākha","Jyeṣṭha","Āṣāḍha","Śrāvaṇa","
 TAMIL_SOLAR_MONTHS = ["Chithirai","Vaikasi","Aani","Aadi","Aavani","Purattasi",
                       "Aippasi","Karthigai","Margazhi","Thai","Maasi","Panguni"]
 
+def masa_name_for_number(masa_number: int) -> str:
+    """Return the lunar-month label for the one-based masa number from drik-panchanga."""
+    return MASA_NAMES[(int(masa_number) - 1) % 12]
+
 def load_config():
     config=json.loads(CONFIG.read_text(encoding="utf-8"))
     if config.get("timezone") != "Asia/Kolkata":
@@ -80,7 +84,7 @@ def compute_day(day: date, location: dict) -> dict:
         "nakshatra_number":nak_number,
         "nakshatra_name":NAKSHATRA_NAMES[(nak_number-1)%27],
         "masa_number":masa_number,
-        "masa_name":MASA_NAMES[masa_number],
+        "masa_name":masa_name_for_number(masa_number),
         "tamil_month":tamil_month,
         "tamil_month_number":tamil_month_index+1,
         "tamil_solar_rasi":solar_rasi,
