@@ -29,8 +29,8 @@ class EventIdentityTests(unittest.TestCase):
                   "source_label":"TTD Festival Calendar"}
         match=merge_matching_event([existing],incoming)
         self.assertIs(match,existing)
-        self.assertEqual(len(existing["sources"]),1)
-        self.assertEqual(existing["sources"][0]["authority"],"TTD")
+        self.assertEqual(len(existing["sources"]),2)
+        self.assertEqual({source["authority"] for source in existing["sources"]},{"Test authority","TTD"})
         self.assertIn(incoming["title"],existing["name_variants"])
 
     def test_same_date_distinct_temple_observances_are_not_merged(self):
