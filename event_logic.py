@@ -28,6 +28,7 @@ def normalise_event_title(value: str) -> str:
         "tirunaksatram":"thirunakshatram",
         "thirunakshathram":"thirunakshatram",
         "tirunakshathram":"thirunakshatram",
+        "tondaradippodi":"tondaradipodi",
     }
     tokens=[]
     for token in value.split():
@@ -64,6 +65,14 @@ def merge_source_claim(existing: dict, incoming: dict) -> bool:
     if not isinstance(sources,list):
         sources=[]
         existing["sources"]=sources
+    # Backfill the original legacy singular source before appending a new one.
+    legacy_url=existing.get("source_url")
+    legacy_authority=existing.get("authority")
+    if legacy_url and legacy_authority:
+        legacy={"authority":legacy_authority,"source_url":legacy_url,
+                "source_label":existing.get("source_label","")}
+        if legacy not in sources:
+            sources.append(legacy)
     record={"authority":authority,"source_url":url,"source_label":incoming.get("source_label","")}
     if record not in sources:
         sources.append(record)
