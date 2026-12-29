@@ -43,6 +43,15 @@
       "authority_scope": [
         "regional cross-check"
       ]
+    },
+    {
+      "id": "ahobilam",
+      "name": "Ahobilam, Andhra Pradesh",
+      "latitude": 15.134,
+      "longitude": 78.72,
+      "authority_scope": [
+        "Ahobilam Divya Desam / Ahobila Mutt calendar cross-check"
+      ]
     }
   ]
 }

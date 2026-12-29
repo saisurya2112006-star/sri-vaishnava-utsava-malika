@@ -328,13 +328,20 @@
       "condition": {
         "tithi_number": 23,
         "paksha": "kṛṣṇa",
-        "nakshatra_number": 4,
+        "nakshatra_number": null,
         "masa_number": 4,
         "adhika_masa": false,
         "tamil_month": null
       },
       "review_status": "needs_review",
-      "rule_note": "Shravana Krishna Ashtami with Rohini condition; midnight and sunrise conventions differ; strict conjunction is only a candidate filter."
+      "rule_note": "Śrāvaṇa Kṛṣṇa Aṣṭamī is the primary tithi/month filter. Rohiṇī is retained as a supporting traditional condition, not a mandatory same-sunrise conjunction: Rohiṇī and Aṣṭamī can fall on different sunrise dates, while midnight/temple conventions require authority review. A skipped tithi between successive sunrises is retained as a review-only candidate.",
+      "allow_skipped_tithi": true,
+      "tithi_selection": "sunrise_or_tithi_skipped_between_successive_sunrises",
+      "secondary_nakshatra": {
+        "number": 4,
+        "name": "Rohiṇī",
+        "role": "supporting_traditional_condition_not_a_required_same_sunrise_match"
+      }
     },
     {
       "rule_id": "narasimha-jayanti",
@@ -354,7 +361,9 @@
         "tamil_month": null
       },
       "review_status": "needs_review",
-      "rule_note": "Vaishakha Shukla Chaturdashi; pradosha/madhyahna convention requires authority review."
+      "rule_note": "Vaiśākha Śukla Caturdaśī is the primary tithi/month filter. If Caturdaśī is skipped between successive sunrise snapshots, retain the civil date on which it occurs as a review-only candidate. Pradoṣa/madhyāhna and regional month conventions still require authority review.",
+      "allow_skipped_tithi": true,
+      "tithi_selection": "sunrise_or_tithi_skipped_between_successive_sunrises"
     },
     {
       "rule_id": "hayagriva-jayanti",
@@ -394,7 +403,9 @@
         "tamil_month": null
       },
       "review_status": "needs_review",
-      "rule_note": "Bhadrapada Shukla Tritiya is one widely published convention; other almanacs preserve different tithis. Do not treat as settled."
+      "rule_note": "Bhādrapada Śukla Tṛtīyā is the primary tithi/month filter. If Tṛtīyā is skipped between successive sunrise snapshots, retain the civil date on which it occurs as a review-only candidate. Published almanacs differ; authority review remains required.",
+      "allow_skipped_tithi": true,
+      "tithi_selection": "sunrise_or_tithi_skipped_between_successive_sunrises"
     },
     {
       "rule_id": "vamana-jayanti",
@@ -408,13 +419,20 @@
       "condition": {
         "tithi_number": 12,
         "paksha": "śukla",
-        "nakshatra_number": 22,
+        "nakshatra_number": null,
         "masa_number": 5,
         "adhika_masa": false,
         "tamil_month": null
       },
       "review_status": "needs_review",
-      "rule_note": "Bhadrapada Shukla Dwadashi; Shravana nakshatra is included as a secondary conjunction condition in some descriptions."
+      "rule_note": "Bhādrapada Śukla Dvādaśī is the primary tithi/month filter. Śravaṇa is retained as a supporting traditional condition, not a mandatory same-sunrise conjunction, because it may fall on a different sunrise date. Temple/maṭham convention requires authority review.",
+      "allow_skipped_tithi": true,
+      "tithi_selection": "sunrise_or_tithi_skipped_between_successive_sunrises",
+      "secondary_nakshatra": {
+        "number": 22,
+        "name": "Śravaṇa",
+        "role": "supporting_traditional_condition_not_a_required_same_sunrise_match"
+      }
     },
     {
       "rule_id": "matsya-jayanti",

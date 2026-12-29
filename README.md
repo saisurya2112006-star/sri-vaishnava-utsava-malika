@@ -107,7 +107,7 @@ The annual calendar is not complete: the full TTD Panchangam has not been transc
 
 ## Automatic Panchanga engine (new)
 
-SVM now includes a Drik Panchanga calculation pipeline using the `drik-panchanga` Python package (Swiss Ephemeris based). It generates daily location-specific Panchanga snapshots for Tirupati, Bhadrachalam, Warangal and Srirangam. The initial horizon starts on 1 January 2027 and extends nine years beyond the generation year. The annual GitHub Actions workflow refreshes the rolling horizon; it can also be run manually with a chosen date range.
+SVM now includes a Drik Panchanga calculation pipeline using the `drik-panchanga` Python package (Swiss Ephemeris based). It generates daily location-specific Panchanga snapshots for Tirupati, Bhadrachalam, Warangal, Srirangam and Ahobilam. The initial horizon starts on 1 January 2027 and extends nine years beyond the generation year. The annual GitHub Actions workflow refreshes the rolling horizon; it can also be run manually with a chosen date range.
 
 Generated data includes sunrise/sunset, tithi, paksha, nakṣatra, amānta māsa and the calculation profile. These are astronomical calculations, not proof of a Śrī Vaiṣṇava festival date.
 
