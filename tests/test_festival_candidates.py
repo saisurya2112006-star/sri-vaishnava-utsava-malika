@@ -41,6 +41,13 @@ class FestivalCandidateTests(unittest.TestCase):
         self.assertEqual(candidates[0]["review_status"],"needs_review")
         self.assertFalse(candidates[0]["announcement_eligible"])
 
+    def test_avatar_skipped_tithi_flags_are_in_conditions(self):
+        rules=json.loads((ROOT/"festival_rules.json").read_text(encoding="utf-8"))["rules"]
+        required={"krishna-jayanti","narasimha-jayanti","varaha-jayanti","vamana-jayanti"}
+        for rule in rules:
+            if rule["rule_id"] in required:
+                self.assertTrue(rule["condition"].get("allow_skipped_tithi"),rule["rule_id"])
+
     def test_missing_source_rejected(self):
         self.assertIn("missing_or_invalid:source_url",validate_rule({"rule_id":"bad"}))
 

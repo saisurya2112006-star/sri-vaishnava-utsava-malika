@@ -331,7 +331,8 @@
         "nakshatra_number": null,
         "masa_number": 4,
         "adhika_masa": false,
-        "tamil_month": null
+        "tamil_month": null,
+        "allow_skipped_tithi": true
       },
       "review_status": "needs_review",
       "rule_note": "Śrāvaṇa Kṛṣṇa Aṣṭamī is the primary tithi/month filter. Rohiṇī is retained as a supporting traditional condition, not a mandatory same-sunrise conjunction: Rohiṇī and Aṣṭamī can fall on different sunrise dates, while midnight/temple conventions require authority review. A skipped tithi between successive sunrises is retained as a review-only candidate.",
@@ -358,7 +359,8 @@
         "nakshatra_number": null,
         "masa_number": 1,
         "adhika_masa": false,
-        "tamil_month": null
+        "tamil_month": null,
+        "allow_skipped_tithi": true
       },
       "review_status": "needs_review",
       "rule_note": "Vaiśākha Śukla Caturdaśī is the primary tithi/month filter. If Caturdaśī is skipped between successive sunrise snapshots, retain the civil date on which it occurs as a review-only candidate. Pradoṣa/madhyāhna and regional month conventions still require authority review.",
@@ -400,7 +402,8 @@
         "nakshatra_number": null,
         "masa_number": 5,
         "adhika_masa": false,
-        "tamil_month": null
+        "tamil_month": null,
+        "allow_skipped_tithi": true
       },
       "review_status": "needs_review",
       "rule_note": "Bhādrapada Śukla Tṛtīyā is the primary tithi/month filter. If Tṛtīyā is skipped between successive sunrise snapshots, retain the civil date on which it occurs as a review-only candidate. Published almanacs differ; authority review remains required.",
@@ -422,7 +425,8 @@
         "nakshatra_number": null,
         "masa_number": 5,
         "adhika_masa": false,
-        "tamil_month": null
+        "tamil_month": null,
+        "allow_skipped_tithi": true
       },
       "review_status": "needs_review",
       "rule_note": "Bhādrapada Śukla Dvādaśī is the primary tithi/month filter. Śravaṇa is retained as a supporting traditional condition, not a mandatory same-sunrise conjunction, because it may fall on a different sunrise date. Temple/maṭham convention requires authority review.",
