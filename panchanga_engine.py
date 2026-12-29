@@ -36,6 +36,9 @@ NAKSHATRA_NAMES = [
 ]
 MASA_NAMES = ["Caitra","Vaiśākha","Jyeṣṭha","Āṣāḍha","Śrāvaṇa","Bhādrapada",
               "Āśvina","Kārtika","Mārgaśīrṣa","Pauṣa","Māgha","Phālguna"]
+# Tamil solar months correspond to sidereal solar signs (Mesha through Meena).
+TAMIL_SOLAR_MONTHS = ["Chithirai","Vaikasi","Aani","Aadi","Aavani","Purattasi",
+                      "Aippasi","Karthigai","Margazhi","Thai","Maasi","Panguni"]
 
 def load_config():
     config=json.loads(CONFIG.read_text(encoding="utf-8"))
@@ -53,6 +56,11 @@ def compute_day(day: date, location: dict) -> dict:
     nak_result=panchanga.nakshatra(jd,place)
     masa_result=panchanga.masa(jd,place,amanta=True)
     sunrise_jd=panchanga.sunrise(jd,place)
+    # raasi() returns the Lahiri sidereal solar sign at the instant supplied.
+    # Tamil month is the solar sign prevailing at local sunrise.
+    solar_rasi=int(panchanga.raasi(sunrise_jd[0]))
+    tamil_month_index=(solar_rasi-1)%12
+    tamil_month=TAMIL_SOLAR_MONTHS[tamil_month_index]
     sunset_jd=panchanga.sunset(jd,place)
     tithi_number=int(tithi_result[0])
     nak_number=int(nak_result[0])
@@ -73,6 +81,10 @@ def compute_day(day: date, location: dict) -> dict:
         "nakshatra_name":NAKSHATRA_NAMES[(nak_number-1)%27],
         "masa_number":masa_number,
         "masa_name":MASA_NAMES[masa_number],
+        "tamil_month":tamil_month,
+        "tamil_month_number":tamil_month_index+1,
+        "tamil_solar_rasi":solar_rasi,
+        "tamil_month_basis":"Lahiri sidereal solar sign at local sunrise",
         "adhika_masa":bool(masa_result[1]),
         "sunrise_utc_jd":float(sunrise_jd),
         "sunset_utc_jd":float(sunset_jd),
