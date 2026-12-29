@@ -81,8 +81,9 @@ def merge_matching_event(events: list[dict], incoming: dict) -> dict | None:
     for existing in events:
         if not isinstance(existing,dict) or existing.get("date")!=incoming.get("date"):
             continue
-        existing_title=existing.get("canonical_name") or existing.get("title","")
-        if normalise_event_title(existing_title)!=key:
+        existing_names=[existing.get("canonical_name"),existing.get("title"),
+                        *existing.get("name_variants",[])]
+        if not any(name and normalise_event_title(name)==key for name in existing_names):
             continue
         existing_context=_event_context(existing)
         if incoming_context and existing_context and incoming_context!=existing_context:
