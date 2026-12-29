@@ -150,10 +150,10 @@
         "daily poojas and special sevas",
         "official festival notices and schedule changes"
       ],
-      "availability": "Official temple-specific HR&CE portal. Use as the controlling source for Srirangam temple-issued dates and changes. Do not infer a date from page availability alone; transcribe only clearly dated official notices or linked official schedules.",
-      "status": "official temple portal added; event schedule extraction and source reachability to be tested",
+      "availability": "Official temple-specific HR&CE portal. Use as the controlling source for Srirangam temple-issued dates and changes. Do not infer a date from page availability alone; transcribe only clearly dated official notices or linked official schedules. The daily source monitor is enabled for this official portal; availability or page changes are review signals only and never promote needs_review events.",
+      "status": "official temple portal monitored for availability; dated event extraction still requires review against the temple-issued annual schedule",
       "annual_refresh": true,
-      "monitor": false
+      "monitor": true
     },
     {
       "authority": "SrirangamIQ — Srirangam Festival Calendar",
