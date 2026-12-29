@@ -42,10 +42,11 @@
         "Adhyayanotsavam"
       ],
       "availability": "A daily importer discovers the newest year-labelled official TTD e-Publications Panchangam, downloads its PDF, records source hashes and extracts text into source_candidates/ttd.json. The current Telugu PDF's text encoding is not reliably machine-readable, so extracted material remains review-only and is never auto-promoted. Future annual editions are discovered by title/year without hard-coded years.",
-      "status": "automatic annual PDF discovery operational; text extraction snapshot review-only; date transcription/verification pending",
+      "status": "temporarily disabled in source monitoring: latest e-Publications search timed out",
       "annual_panchangam_title": "Śrī Parabhavanāma Saṃvatsara Pañcāṅgam 2026–2027",
       "annual_panchangam_url": "https://ebooks.tirumala.org/downloads/SRI%20PARABHAVANAMA%20SAMVATSARA%20PANCHANGAM%202026-2027.PDF",
-      "annual_refresh": true
+      "annual_refresh": true,
+      "monitor": false
     },
     {
       "authority": "Śrī Sītārāmacandra Swāmy Devasthanam, Bhadrachalam",
@@ -59,8 +60,9 @@
         "temple special sevas"
       ],
       "availability": "Official portal remains without an extracted full dated annual schedule. A 11 Dec 2026 secondary report quoting the temple Executive Officer gives the 10–30 Dec 2026 Adhyayanotsavam programme, Teppotsavam on 19 Dec, and Vilasotsavams 31 Dec–2 Jan. These have been entered as pending source claims, not verified announcements. A secondary Hyderabad Panchangam comparison places Rama Navami 2027 on 15 Apr; the temple's 2027 programme is not yet announced.",
-      "status": "secondary schedule claims captured; official annual schedule pending",
-      "secondary_schedule_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara"
+      "status": "temporarily disabled in source monitoring: latest check timed out",
+      "secondary_schedule_url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
+      "monitor": false
     },
     {
       "authority": "Global Panchang Hyderabad 2027 yearbook",
@@ -84,7 +86,8 @@
         "Nammalvar Thirunakshatram"
       ],
       "availability": "2027 listing exposes 20 India-wide observances. Seventeen additional claims have been captured as needs_review candidates; the three early-year items already independently checked against the official India table remain governed by that primary source. Secondary listing is not approval for announcement.",
-      "status": "2027 secondary candidate coverage captured; primary verification pending"
+      "status": "temporarily disabled in source monitoring: latest check returned HTTP 403 Forbidden",
+      "monitor": false
     },
     {
       "authority": "USA Panchang Hyderabad 2027",
