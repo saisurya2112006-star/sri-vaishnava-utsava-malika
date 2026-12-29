@@ -38,14 +38,11 @@ class LegacyCalendarSafetyTests(unittest.TestCase):
             self.assertTrue(event["verification"]["verified_by"])
             self.assertTrue(event["verification"]["verified_at"])
 
-    def test_sourced_pending_records_can_be_announced(self):
+    def test_sourced_pending_records_are_withheld_until_verified(self):
         for event in self.events:
             if event["review_status"]=="needs_review":
                 result=select_announcements([event],event["date"])
-                if event.get("source_url"):
-                    self.assertEqual(len(result),1,msg=f"Sourced pending event was withheld: {event['title']}")
-                else:
-                    self.assertEqual(result,[],msg=f"Event without source was announced: {event['title']}")
+                self.assertEqual(result,[],msg=f"Unverified event was announced: {event['title']}")
 
 if __name__=="__main__":
     unittest.main()
