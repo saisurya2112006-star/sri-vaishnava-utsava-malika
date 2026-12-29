@@ -2148,42 +2148,6 @@
     },
     {
       "date": "2027-05-04",
-      "title": "Varāha Jayantī — Parakāla Maṭham",
-      "canonical_name": "Varāha Jayantī — Parakāla Maṭham",
-      "name_variants": [
-        "Varāha Jayantī — Parakāla Maṭham"
-      ],
-      "category": "Parakāla Maṭham observance",
-      "event_type": "Acharya Thirunakshatram / Jayanthi",
-      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
-      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
-      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
-      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
-      "source_year": "2027",
-      "authority": "Mypanchang (secondary Parakāla date listing)",
-      "source_region": "India",
-      "event_id": "svm-parakala-2027-varaha-jayanti-parakala",
-      "claim_id": "claim-svm-parakala-2027-varaha-jayanti-parakala",
-      "date_basis": "source_published_civil_date",
-      "region": "India",
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "review_status": "needs_review",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
-      },
-      "correction_history": [],
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      }
-    },
-    {
-      "date": "2027-05-04",
       "title": "Varāha Jayanti — Parakāla Maṭham observance",
       "category": "Viṣṇu Avatāra Jayanti",
       "details": "Listed in the Parakāla Maṭham observance calendar. This date is attributed to that calendar listing and should be checked against the Maṭham's primary notice if a revised schedule is issued.",
@@ -2217,6 +2181,42 @@
         "notes": "The official Maṭham page identifies an embedded Panchangam, but the corresponding 2027 city-view event rows have not yet been independently retrieved and inspected. Keep pending until the automated source importer captures the actual event text and date."
       },
       "correction_history": []
+    },
+    {
+      "date": "2027-05-04",
+      "title": "Varāha Jayantī — Parakāla Maṭham",
+      "canonical_name": "Varāha Jayantī — Parakāla Maṭham",
+      "name_variants": [
+        "Varāha Jayantī — Parakāla Maṭham"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-varaha-jayanti-parakala",
+      "claim_id": "claim-svm-parakala-2027-varaha-jayanti-parakala",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
     },
     {
       "date": "2027-05-08",
@@ -3033,6 +3033,42 @@
     },
     {
       "date": "2027-08-05",
+      "title": "Vedānta Brahmatantra (27th) Thirunakṣatram",
+      "canonical_name": "Vedānta Brahmatantra (27th) Thirunakṣatram",
+      "name_variants": [
+        "Vedānta Brahmatantra (27th) Thirunakṣatram"
+      ],
+      "category": "Parakāla Maṭham observance",
+      "event_type": "Acharya Thirunakshatram / Jayanthi",
+      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
+      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
+      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
+      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
+      "source_year": "2027",
+      "authority": "Mypanchang (secondary Parakāla date listing)",
+      "source_region": "India",
+      "event_id": "svm-parakala-2027-vedanta-brahmatantra",
+      "claim_id": "claim-svm-parakala-2027-vedanta-brahmatantra",
+      "date_basis": "source_published_civil_date",
+      "region": "India",
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "review_status": "needs_review",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
+      },
+      "correction_history": [],
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      }
+    },
+    {
+      "date": "2027-08-05",
       "title": "Āṇḍāḷ (Godā Devī) Thirunakṣatram",
       "canonical_name": "Āṇḍāḷ (Godā Devī) Thirunakṣatram",
       "name_variants": [
@@ -3073,42 +3109,6 @@
           "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table"
         }
       ]
-    },
-    {
-      "date": "2027-08-05",
-      "title": "Vedānta Brahmatantra (27th) Thirunakṣatram",
-      "canonical_name": "Vedānta Brahmatantra (27th) Thirunakṣatram",
-      "name_variants": [
-        "Vedānta Brahmatantra (27th) Thirunakṣatram"
-      ],
-      "category": "Parakāla Maṭham observance",
-      "event_type": "Acharya Thirunakshatram / Jayanthi",
-      "details": "2027 Parakāla listing date claim. Secondary Panchanga calculation aid; do not announce until checked against the Maṭham's own annual calendar.",
-      "source": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending) — https://www.mypanchang.com/parakala?yr=2027",
-      "source_label": "Mypanchang Parakāla 2027 listing (secondary; primary confirmation pending)",
-      "source_url": "https://www.mypanchang.com/parakala?yr=2027",
-      "source_year": "2027",
-      "authority": "Mypanchang (secondary Parakāla date listing)",
-      "source_region": "India",
-      "event_id": "svm-parakala-2027-vedanta-brahmatantra",
-      "claim_id": "claim-svm-parakala-2027-vedanta-brahmatantra",
-      "date_basis": "source_published_civil_date",
-      "region": "India",
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "review_status": "needs_review",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Secondary listing only; verify against official Parakāla Maṭham calendar before announcement."
-      },
-      "correction_history": [],
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      }
     },
     {
       "date": "2027-08-06",
@@ -3939,42 +3939,6 @@
     },
     {
       "date": "2027-12-12",
-      "title": "Śrī Nampillai Thirunakṣatram",
-      "category": "Ācārya Thirunakṣatram",
-      "details": "Srirangam sampradāya calendar date. This is a secondary cross-check and must be reconciled with the Andhra Pradesh Maṭham/temple calendar before final confirmation.",
-      "source": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
-      "event_id": "svm-event-bf8f1228",
-      "canonical_name": "Śrī Nampillai Thirunakṣatram",
-      "name_variants": [
-        "Śrī Nampillai Thirunakṣatram"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Srirangam, Tamil Nadu",
-      "claim_id": "claim-fe702b7a",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Acharya Thirunakshatram",
-      "authority": "Vyloka (secondary Śrī Vaiṣṇava calendar)",
-      "source_url": "https://vyloka.in/calendar?m=2027-01",
-      "source_year": null,
-      "source_label": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
-      "source_region": "Srirangam, Tamil Nadu",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-12-12",
       "title": "Tirumaṅgai Āḻvār Thirunakṣatram",
       "category": "Āḻvār Thirunakṣatram",
       "details": "Date taken from the Hyderabad 2027 yearbook. This is a regional panchangam reference, not a substitute for a conflicting official Maṭham or temple announcement.",
@@ -4015,6 +3979,42 @@
           "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table (secondary date cross-check; follow Maṭham/temple date if it differs): https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14"
         }
       ]
+    },
+    {
+      "date": "2027-12-12",
+      "title": "Śrī Nampillai Thirunakṣatram",
+      "category": "Ācārya Thirunakṣatram",
+      "details": "Srirangam sampradāya calendar date. This is a secondary cross-check and must be reconciled with the Andhra Pradesh Maṭham/temple calendar before final confirmation.",
+      "source": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
+      "event_id": "svm-event-bf8f1228",
+      "canonical_name": "Śrī Nampillai Thirunakṣatram",
+      "name_variants": [
+        "Śrī Nampillai Thirunakṣatram"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Srirangam, Tamil Nadu",
+      "claim_id": "claim-fe702b7a",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Acharya Thirunakshatram",
+      "authority": "Vyloka (secondary Śrī Vaiṣṇava calendar)",
+      "source_url": "https://vyloka.in/calendar?m=2027-01",
+      "source_year": null,
+      "source_label": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
+      "source_region": "Srirangam, Tamil Nadu",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Legacy record; primary calendar evidence and event identity have not yet been reviewed."
+      },
+      "correction_history": []
     },
     {
       "date": "2027-12-13",
@@ -4061,42 +4061,6 @@
     },
     {
       "date": "2027-12-26",
-      "title": "Śrī Periya Nambi Thirunakṣatram",
-      "category": "Ācārya Thirunakṣatram",
-      "details": "Srirangam sampradāya calendar date. This is a secondary cross-check and must be reconciled with the Andhra Pradesh Maṭham/temple calendar before final confirmation.",
-      "source": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
-      "event_id": "svm-event-9a262e2e",
-      "canonical_name": "Śrī Periya Nambi Thirunakṣatram",
-      "name_variants": [
-        "Śrī Periya Nambi Thirunakṣatram"
-      ],
-      "date_basis": "source_published_civil_date",
-      "region": "Srirangam, Tamil Nadu",
-      "claim_id": "claim-c4b166ae",
-      "review_status": "needs_review",
-      "relationship": {
-        "type": "standalone",
-        "parent_event_id": null
-      },
-      "identity_status": "needs_review",
-      "announcement_group_id": null,
-      "event_type": "Acharya Thirunakshatram",
-      "authority": "Vyloka (secondary Śrī Vaiṣṇava calendar)",
-      "source_url": "https://vyloka.in/calendar?m=2027-01",
-      "source_year": null,
-      "source_label": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
-      "source_region": "Srirangam, Tamil Nadu",
-      "verification": {
-        "status": "pending",
-        "method": null,
-        "verified_by": null,
-        "verified_at": null,
-        "notes": "Retained needs_review. The 2027 Hyderabad yearbook lists Toṇḍaraḍippoḍi Āḻvār on 26 December, while this separate Vyloka Periya Nambi attribution is not independently confirmed."
-      },
-      "correction_history": []
-    },
-    {
-      "date": "2027-12-26",
       "title": "Toṇḍaraḍippoḍi Āḻvār Thirunakṣatram",
       "canonical_name": "Toṇḍaraḍippoḍi Āḻvār Thirunakṣatram",
       "name_variants": [
@@ -4137,6 +4101,42 @@
           "source_label": "Global Panchang 2027 Hyderabad yearbook, Sri Vaishnava Acharyas and Alvars table"
         }
       ]
+    },
+    {
+      "date": "2027-12-26",
+      "title": "Śrī Periya Nambi Thirunakṣatram",
+      "category": "Ācārya Thirunakṣatram",
+      "details": "Srirangam sampradāya calendar date. This is a secondary cross-check and must be reconciled with the Andhra Pradesh Maṭham/temple calendar before final confirmation.",
+      "source": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
+      "event_id": "svm-event-9a262e2e",
+      "canonical_name": "Śrī Periya Nambi Thirunakṣatram",
+      "name_variants": [
+        "Śrī Periya Nambi Thirunakṣatram"
+      ],
+      "date_basis": "source_published_civil_date",
+      "region": "Srirangam, Tamil Nadu",
+      "claim_id": "claim-c4b166ae",
+      "review_status": "needs_review",
+      "relationship": {
+        "type": "standalone",
+        "parent_event_id": null
+      },
+      "identity_status": "needs_review",
+      "announcement_group_id": null,
+      "event_type": "Acharya Thirunakshatram",
+      "authority": "Vyloka (secondary Śrī Vaiṣṇava calendar)",
+      "source_url": "https://vyloka.in/calendar?m=2027-01",
+      "source_year": null,
+      "source_label": "Vyloka Śrī Vaiṣṇava calendar, Srirangam 2027 view (secondary sampradāya cross-check; confirm regional date with the relevant Maṭham/temple): https://vyloka.in/calendar?m=2027-01",
+      "source_region": "Srirangam, Tamil Nadu",
+      "verification": {
+        "status": "pending",
+        "method": null,
+        "verified_by": null,
+        "verified_at": null,
+        "notes": "Retained needs_review. The 2027 Hyderabad yearbook lists Toṇḍaraḍippoḍi Āḻvār on 26 December, while this separate Vyloka Periya Nambi attribution is not independently confirmed."
+      },
+      "correction_history": []
     },
     {
       "date": "2027-12-31",
