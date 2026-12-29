@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-29T00:00:00Z",
+  "source_landing_url": "https://www.andavan.org/srivaishnavacalendar/",
+  "source_landing_sha256": null,
+  "pages": [
+    {
+      "year_label": "Parābhava 2026–27",
+      "heading": "Parabhava Margazhi Masam Highlights",
+      "format": "Readable HTML text",
+      "coverage": "The page lists highlights from December 2026 and January 2027. It also links 12 Tamil and 12 English monthly PDF files; inspection shows those linked PDF issues are for 2026.",
+      "linked_pdf_years_verified": [
+        "2026"
+      ],
+      "linked_pdf_urls_checked": 24
+    }
+  ],
+  "candidate_count": 9,
+  "policy": "Source-captured candidates only. Every record remains needs_review and announcement_eligible=false. The official page is authoritative for the dates it publishes for its own calendar, but the current year context and corresponding monthly PDF should be reconciled before promotion. Do not infer unlisted dates or extend the partial highlights to the full year.",
+  "candidates": [
+    {
+      "date": "2026-12-16",
+      "title": "Sadāśīti Puṇyakālam",
+      "source_year": "2026",
+      "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
+      "source_label": "Official Śrī Vaiṣṇava Calendar — Parābhava 2026–27 highlights",
+      "source_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "source_region": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam calendar",
+      "date_basis": "official_calendar_page_highlight",
+      "review_status": "needs_review",
+      "identity_status": "needs_review",
+      "announcement_eligible": false,
+      "review_note": "Explicitly listed in the official HTML highlights. Year assigned from the Parābhava 2026–27 context (December 2026 / January 2027). Retain as a source candidate until reconciled with the corresponding monthly PDF and existing event claim."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Mārgaḻi Māsa Pirappu Tarpanam",
+      "source_year": "2026",
+      "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
+      "source_label": "Official Śrī Vaiṣṇava Calendar — Parābhava 2026–27 highlights",
+      "source_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "source_region": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam calendar",
+      "date_basis": "official_calendar_page_highlight",
+      "review_status": "needs_review",
+      "identity_status": "needs_review",
+      "announcement_eligible": false,
+      "review_note": "Explicitly listed in the official HTML highlights. Year assigned from the Parābhava 2026–27 context (December 2026 / January 2027). Retain as a source candidate until reconciled with the corresponding monthly PDF and existing event claim."
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Dhanur Māsa Ārādhanam Commencement",
+      "source_year": "2026",
+      "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
+      "source_label": "Official Śrī Vaiṣṇava Calendar — Parābhava 2026–27 highlights",
+      "source_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "source_region": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam calendar",
+      "date_basis": "official_calendar_page_highlight",
+      "review_status": "needs_review",
+      "identity_status": "needs_review",
+      "announcement_eligible": false,
+      "review_note": "Explicitly listed in the official HTML highlights. Year assigned from the Parābhava 2026–27 context (December 2026 / January 2027). Retain as a source candidate until reconciled with the corresponding monthly PDF and existing event claim."
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Toṇḍaraḍippoḍi Āḻvār Thirunakṣatram",
+      "source_year": "2027",
+      "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
+      "source_label": "Official Śrī Vaiṣṇava Calendar — Parābhava 2026–27 highlights",
+      "source_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "source_region": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam calendar",
+      "date_basis": "official_calendar_page_highlight",
+      "review_status": "needs_review",
+      "identity_status": "needs_review",
+      "announcement_eligible": false,
+      "review_note": "Explicitly listed in the official HTML highlights. Year assigned from the Parābhava 2026–27 context (December 2026 / January 2027). Retain as a source candidate until reconciled with the corresponding monthly PDF and existing event claim."
+    },
+    {
+      "date": "2027-01-05",
+      "title": "Śrī Periya Nambi Swāmi Thirunakṣatram",
+      "source_year": "2027",
+      "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
+      "source_label": "Official Śrī Vaiṣṇava Calendar — Parābhava 2026–27 highlights",
+      "source_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "source_region": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam calendar",
+      "date_basis": "official_calendar_page_highlight",
+      "review_status": "needs_review",
+      "identity_status": "needs_review",
+      "announcement_eligible": false,
+      "review_note": "Explicitly listed in the official HTML highlights. Year assigned from the Parābhava 2026–27 context (December 2026 / January 2027). Retain as a source candidate until reconciled with the corresponding monthly PDF and existing event claim."
+    },
+    {
+      "date": "2027-01-09",
+      "title": "Śravaṇa Vratham",
+      "source_year": "2027",
+      "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
+      "source_label": "Official Śrī Vaiṣṇava Calendar — Parābhava 2026–27 highlights",
+      "source_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "source_region": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam calendar",
+      "date_basis": "official_calendar_page_highlight",
+      "review_status": "needs_review",
+      "identity_status": "needs_review",
+      "announcement_eligible": false,
+      "review_note": "Explicitly listed in the official HTML highlights. Year assigned from the Parābhava 2026–27 context (December 2026 / January 2027). Retain as a source candidate until reconciled with the corresponding monthly PDF and existing event claim."
+    },
+    {
+      "date": "2027-01-14",
+      "title": "Dhanur Māsa Ārādhanam Conclusion",
+      "source_year": "2027",
+      "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
+      "source_label": "Official Śrī Vaiṣṇava Calendar — Parābhava 2026–27 highlights",
+      "source_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "source_region": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam calendar",
+      "date_basis": "official_calendar_page_highlight",
+      "review_status": "needs_review",
+      "identity_status": "needs_review",
+      "announcement_eligible": false,
+      "review_note": "Explicitly listed in the official HTML highlights. Year assigned from the Parābhava 2026–27 context (December 2026 / January 2027). Retain as a source candidate until reconciled with the corresponding monthly PDF and existing event claim."
+    },
+    {
+      "date": "2027-01-14",
+      "title": "Thiruppāvai Sāṟṟumuṟai",
+      "source_year": "2027",
+      "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
+      "source_label": "Official Śrī Vaiṣṇava Calendar — Parābhava 2026–27 highlights",
+      "source_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "source_region": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam calendar",
+      "date_basis": "official_calendar_page_highlight",
+      "review_status": "needs_review",
+      "identity_status": "needs_review",
+      "announcement_eligible": false,
+      "review_note": "Explicitly listed in the official HTML highlights. Year assigned from the Parābhava 2026–27 context (December 2026 / January 2027). Retain as a source candidate until reconciled with the corresponding monthly PDF and existing event claim."
+    },
+    {
+      "date": "2027-01-14",
+      "title": "Śrīmad Chinna Āṇḍavan Pādukā Sevaka Rāmānuja Mahādeśikan Varṣika Kaiṅkaryam",
+      "source_year": "2027",
+      "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
+      "source_label": "Official Śrī Vaiṣṇava Calendar — Parābhava 2026–27 highlights",
+      "source_url": "https://www.andavan.org/srivaishnavacalendar/",
+      "source_region": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam calendar",
+      "date_basis": "official_calendar_page_highlight",
+      "review_status": "needs_review",
+      "identity_status": "needs_review",
+      "announcement_eligible": false,
+      "review_note": "Explicitly listed in the official HTML highlights. Year assigned from the Parābhava 2026–27 context (December 2026 / January 2027). Retain as a source candidate until reconciled with the corresponding monthly PDF and existing event claim."
+    }
+  ]
+}

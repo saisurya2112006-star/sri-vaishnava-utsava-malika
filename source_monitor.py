@@ -13,13 +13,30 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urljoin
 
 ROOT=Path(__file__).resolve().parent
 SOURCES=ROOT/"calendar_sources.json"
 OUTPUT=ROOT/"source_status.json"
 TIMEOUT=20
 USER_AGENT="SVM-Calendar-Source-Monitor/1.0 (GitHub Actions; public calendar-source audit)"
+
+def discover_pdf_urls(page_url):
+    """Discover same-site monthly PDF links from the Andavan calendar landing page."""
+    request=urllib.request.Request(page_url,headers={"User-Agent":USER_AGENT,"Accept":"text/html,*/*"})
+    try:
+        with urllib.request.urlopen(request,timeout=TIMEOUT) as response:
+            html=response.read(2_000_000).decode("utf-8","replace")
+            final_url=response.geturl()
+    except Exception:
+        return []
+    urls=[]
+    for href in re.findall(r"""href\s*=\s*["']([^"']+\.pdf(?:\?[^"']*)?)["']""",html,re.I):
+        absolute=urllib.parse.urljoin(final_url,href)
+        parsed=urlparse(absolute)
+        if parsed.scheme in {"http","https"} and parsed.netloc.lower()==urlparse(final_url).netloc.lower():
+            urls.append(absolute)
+    return sorted(set(urls))
 
 def collect_urls(payload):
     found={}
@@ -37,6 +54,9 @@ def collect_urls(payload):
         for key,value in source.items():
             if key.endswith("_url") or key=="url":
                 add(f"{authority} [{key}]",value)
+                if key=="url" and source.get("source_adapter")=="andavan_monthly_pdf_links" and source.get("discover_pdf_links"):
+                    for pdf_url in discover_pdf_urls(value):
+                        add(f"{authority} [discovered monthly PDF]",pdf_url)
     return [{"url":url,"labels":sorted(set(labels))} for url,labels in sorted(found.items())]
 
 def inspect(url):

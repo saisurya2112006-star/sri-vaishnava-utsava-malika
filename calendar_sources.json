@@ -112,16 +112,21 @@
     },
     {
       "authority": "Śrīraṅgam Śrīmad Āṇḍavan Āśramam",
-      "type": "primary institution calendar for its own observances; cross-check for wider Śrī Vaiṣṇava dates",
+      "type": "primary Śrī Vaiṣṇava sampradāya institution calendar; authoritative for Āśramam-published observances",
       "url": "https://www.andavan.org/srivaishnavacalendar/",
       "coverage": [
-        "Monthly Śrī Vaiṣṇava calendar",
+        "Monthly Śrī Vaiṣṇava Pañcāṅgam",
         "Āḻvār and Ācārya Thirunakṣatrams",
-        "Āśrama-specific observances"
+        "Dhanurmasa and other Āśramam observances",
+        "Śrīraṅgam Āṇḍavan Āśramam annual observances and programmes"
       ],
-      "availability": "Public calendar page provides monthly highlights and links to Parabhava 2026-27 monthly PDF calendars. Each monthly PDF must be opened and reviewed; page presence alone is not event verification.",
-      "status": "public monthly calendar identified; monthly PDF extraction and event-by-event review pending",
-      "annual_refresh": true
+      "availability": "Landing page currently exposes Parābhava 2026–27 highlights in readable HTML and links to Tamil and English monthly PDFs. The highlights explicitly list selected December 2026 and January 2027 observances. Inspection of all 12 linked Tamil and English PDFs found they are 2026 monthly issues; no complete 2027 monthly PDF set or machine-readable feed is currently linked. Linked PDF URLs are discovered and fingerprinted by source_monitor.py.",
+      "status": "official HTML calendar monitored; selected 2026-12/2027-01 highlights extracted to source_candidates/andavan.json; linked PDF set is 2026 only; full 2027 annual extraction pending publication",
+      "annual_refresh": true,
+      "format": "HTML highlights page plus 12 linked monthly Pañcāṅgam PDFs in Tamil and English; no visible ICS or JSON feed and no readable HTML event table.",
+      "monitor": true,
+      "discover_pdf_links": true,
+      "source_adapter": "andavan_monthly_pdf_links"
     },
     {
       "authority": "Parakāla Maṭham official embedded Panchangam",
