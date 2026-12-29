@@ -20,14 +20,8 @@ OFFICIAL_PATH = "/thirunakshatra-aradhana-dates-india/"
 
 
 def normalise_name(value: str) -> str:
-    value = unicodedata.normalize("NFKD", value).casefold()
-    value = "".join(c for c in value if not unicodedata.combining(c))
-    value = re.sub(r"\([^)]*\)", " ", value)
-    value = re.sub(r"[^a-z0-9]+", " ", value)
-    value = re.sub(r"\b(thirunakshatram|tirunakshatram|thirunaksatram|tirunaksatram)\b", " ", value)
-    # Normalise common English transliteration of Sanskrit ś as "sh" vs "s".
-    value = value.replace("sh", "s")
-    return " ".join(value.split())
+    """Compatibility wrapper around the shared title normaliser."""
+    return normalise_event_title(value)
 
 
 def stable_id(prefix: str, *parts: str) -> str:

@@ -16,6 +16,7 @@ def normalise_event_title(value: str) -> str:
     """Conservative cross-calendar key; preserve names and temple qualifiers."""
     value=unicodedata.normalize("NFKD",str(value)).casefold()
     value="".join(c for c in value if not unicodedata.combining(c))
+    value=value.replace("sh","s")
     value=re.sub(r"\(\s*\d+(?:st|nd|rd|th)?\s*\)"," ",value)
     value=re.sub(r"[^a-z0-9]+"," ",value)
     aliases={
