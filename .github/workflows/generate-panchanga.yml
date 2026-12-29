@@ -45,7 +45,7 @@ jobs:
           if [ -z "$END_DATE" ]; then END_DATE="$(python -c 'from datetime import date; print(f"{date.today().year+9}-12-31")')"; fi
           python panchanga_engine.py --start "$START_DATE" --end "$END_DATE"
       - name: Generate review-only festival candidates
-        run: python festival_candidates.py
+        run: python festival_candidates.py --year 2027
       - name: Run regression tests
         run: python -m unittest discover -s tests -v
       - name: Commit generated calendar data
