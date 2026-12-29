@@ -20,4 +20,6 @@ class PanchangaConfigurationTests(unittest.TestCase):
         rules=json.loads((ROOT/"festival_rules.json").read_text(encoding="utf-8"))
         self.assertFalse(rules["policy"]["auto_verify"])
         self.assertFalse(rules["policy"]["auto_announce"])
-        self.assertEqual(rules["rules"],[])
+        self.assertEqual(len(rules["rules"]),23)
+        self.assertTrue(all(rule["review_status"]=="needs_review" for rule in rules["rules"]))
+        self.assertEqual(len({rule["rule_id"] for rule in rules["rules"]}),23)
