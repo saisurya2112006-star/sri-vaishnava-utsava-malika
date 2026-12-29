@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-29T07:02:11+00:00",
+  "checked_at_utc": "2026-12-29T07:45:42+00:00",
   "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
   "results": [
     {
@@ -57,10 +57,370 @@
       "final_url": "https://www.andavan.org/srivaishnavacalendar/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 158364,
-      "sha256_sample": "2e0d6f464da0796af56ce6206c36f45721cd3028ac25bcaa00cdc29e25fbbf2c",
+      "sha256_sample": "2ec779ebf2479b06eb104112c5bd071f3bba217610c6f1ebae6b8c117beb7f10",
       "title": "Srivaishnava Calendar - Srirangam Srimad Andavan Ashramam",
       "error": null,
       "content_changed": true
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SRP_Dec_English_Panchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SRP_Dec_English_Panchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 898595,
+      "sha256_sample": "a511ddd4959349da374dae831c35ac2abd89acff5c3a4e7bbc3b43f741bc409d",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SRP_Dec_Tamil_Panchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SRP_Dec_Tamil_Panchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 2000000,
+      "sha256_sample": "ef1bd947e83dbc23eb1bf038efcb14eb61b571750a3a772e55448fa9bca67b54",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SRP_Nov_English_Panchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SRP_Nov_English_Panchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 783298,
+      "sha256_sample": "87db80c1c5f550da21b75a835e9e9643f09402931c432487911354565e941dfa",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SRP_Nov_Tamil_Panchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SRP_Nov_Tamil_Panchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 101388,
+      "sha256_sample": "920836c5d61fe3ae9dabcd73496c7cfd85642639cf8592bb748c0ced1ed87b9e",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SriRanganathaPaduka2026OctEnglishPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SriRanganathaPaduka2026OctEnglishPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 799544,
+      "sha256_sample": "0ba0d7f61a98dcff94651aedc46ff28aaebe44540034671b92b78904be4a45ff",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SriRanganathaPaduka2026OctTamilPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SriRanganathaPaduka2026OctTamilPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 121584,
+      "sha256_sample": "950acfb528ccfd75f03e41e4fbc3e877407a807696e101fed372386931628431",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SriRanganathaPaduka2026SepEnglishPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SriRanganathaPaduka2026SepEnglishPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 785810,
+      "sha256_sample": "762fb459b64b4713f52888b0375aa16ac82f5ee65e8918176fc38a04194c4c8d",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SriRanganathaPaduka2026SepTamilPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/SSAA/Assets/Calendar/SriRanganathaPaduka2026SepTamilPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 2000000,
+      "sha256_sample": "be371cd8a65a81101695a3d95e5d6bb0c9a15d37d4bbb18093d0b2bc145b6fbb",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/01/SriRanganathaPaduka2026JanEnglishPanchaang-1.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/01/SriRanganathaPaduka2026JanEnglishPanchaang-1.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 1479971,
+      "sha256_sample": "ce95c1f1ea6617abb71a9209931d6000af01e5c9259b35f44aac16524f133ebc",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/01/SriRanganathaPaduka2026JanTamilPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/01/SriRanganathaPaduka2026JanTamilPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 1238124,
+      "sha256_sample": "56cb702f632bef6558aa84e7cf1e39e0295d91cdce4452e961d4426d5490edef",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/02/SriRanganathaPaduka2026FebEnglishPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/02/SriRanganathaPaduka2026FebEnglishPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 2000000,
+      "sha256_sample": "a10fa35a64e7a887ebd56a2b9550d36adb78e55c81c69bac9c3decf8cde324fe",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/02/SriRanganathaPaduka2026FebTamilPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/02/SriRanganathaPaduka2026FebTamilPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 1262825,
+      "sha256_sample": "648f32c1a1b8d5c1a685488377d4165176b8be7d61b9b3a683f8c01fdd4dfd76",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/03/SriRanganathaPaduka2026MarchEnglishPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/03/SriRanganathaPaduka2026MarchEnglishPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 1028718,
+      "sha256_sample": "dc1b304cd274583153819b93ea8106a913e03c83b122484e48edd4456ba70f1a",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/03/SriRanganathaPaduka2026MarchTamilPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/03/SriRanganathaPaduka2026MarchTamilPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 419782,
+      "sha256_sample": "ec94ed3224d9196903e4fdc05eb9c5e221ff572f6d41ba9b5bc2c30ccbb4a26f",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/04/SriRanganathaPaduka2026AprilEnglishPanchangam.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/04/SriRanganathaPaduka2026AprilEnglishPanchangam.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 1270375,
+      "sha256_sample": "b8d88513f2c09cb3f3c452f976fcbeafd4ccbffcba31fc29b4d5db3020e1b97b",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/04/SriRanganathaPaduka2026AprilTamizhPanchangam.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/04/SriRanganathaPaduka2026AprilTamizhPanchangam.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 1024835,
+      "sha256_sample": "ab01bcbcd07f873df427d6f452a179eb6c12f7b0a29c3a45d8da328725e32740",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/05/SriRanganathaPaduka2026MayEnglishPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/05/SriRanganathaPaduka2026MayEnglishPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 2000000,
+      "sha256_sample": "10987ba8bf14428921c44e9f580cd5fe87959b3713d05385e23311e605fae634",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/05/SriRanganathaPaduka2026MayTamilPanchaang.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/05/SriRanganathaPaduka2026MayTamilPanchaang.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 2000000,
+      "sha256_sample": "c7c059177ebe332a7c67fde0d6b3c5cbb7718af1da1681e00263daf6f54bd7e4",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/06/SriRanganathaPaduka2026JuneEnglishPanchangam.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/06/SriRanganathaPaduka2026JuneEnglishPanchangam.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 997057,
+      "sha256_sample": "35b25a5f497eac57da5f6e3071edb1bcef73a75dee2be5738c4db79c50f2b391",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/06/SriRanganathaPaduka2026JuneTamilPanchangam.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/06/SriRanganathaPaduka2026JuneTamilPanchangam.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 493462,
+      "sha256_sample": "39dfbe0b1ff8fb838a1a1eb1aa915306684410fb0d60f20c1735b03d63ff352c",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/07/SriRanganathaPaduka2026JulyEnglishPanchangam.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/07/SriRanganathaPaduka2026JulyEnglishPanchangam.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 973153,
+      "sha256_sample": "b979141612498617e318cc0690b78abf4d209a9de35eca343ab8c7341e7d72dc",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/07/SriRanganathaPaduka2026JulyTamilPanchangam.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/07/SriRanganathaPaduka2026JulyTamilPanchangam.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 476652,
+      "sha256_sample": "bbc4a8f4467c3414f6449f8551f38fdc643a15952bfa5c84e0c9c5a0b5c9004a",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/08/SriRanganathaPaduka2026AugEnglishPanchangam.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/08/SriRanganathaPaduka2026AugEnglishPanchangam.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 992414,
+      "sha256_sample": "e2867707fc9ae9b3161b658e932cf4812a147464f8d2d31f1d893c968c8a17d5",
+      "title": null,
+      "error": null,
+      "content_changed": false
+    },
+    {
+      "url": "https://www.andavan.org/wp-content/uploads/2026/08/SriRanganathaPaduka2026AugTamilPanchangam.pdf",
+      "labels": [
+        "Śrīraṅgam Śrīmad Āṇḍavan Āśramam [discovered monthly PDF]"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.andavan.org/wp-content/uploads/2026/08/SriRanganathaPaduka2026AugTamilPanchangam.pdf",
+      "content_type": "application/pdf",
+      "bytes_sampled": 543882,
+      "sha256_sample": "32be55621a839c9cf57e53a9b2eb4ca306d7537528e368df6578045f3c41275e",
+      "title": null,
+      "error": null,
+      "content_changed": false
     },
     {
       "url": "https://www.parakalamatham.org/events/tirunakshataram-calendar-for-sri-parakala-mutt/",
