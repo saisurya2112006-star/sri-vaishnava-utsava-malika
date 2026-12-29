@@ -4,6 +4,8 @@ import unittest
 from pathlib import Path
 from festival_candidates import build_candidates, matches, validate_rule
 
+ROOT = Path(__file__).resolve().parents[1]
+
 class FestivalCandidateTests(unittest.TestCase):
     def test_location_and_panchanga_conditions_are_respected(self):
         record={"tithi_number":9,"paksha":"śukla","nakshatra_number":8,"masa_number":0,"adhika_masa":False,"location_id":"tirupati"}
