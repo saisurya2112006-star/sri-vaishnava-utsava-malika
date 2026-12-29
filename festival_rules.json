@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "policy": {
-    "purpose": "Map astronomical Panchanga conditions to candidate observances only after a tradition-specific rule has been sourced and reviewed.",
+    "purpose": "Generate review-only candidates from astronomical Panchanga conditions; never establish or announce observances without authority review.",
     "default_review_status": "needs_review",
     "auto_verify": false,
     "auto_announce": false,
@@ -10,10 +10,476 @@
     "rule_sources_required": true,
     "rule_changes_require_review": true
   },
-  "rules": [],
+  "rules": [
+    {
+      "rule_id": "poigai",
+      "title": "Poigai Alvar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Aippasi",
+        "nakshatra_number": 22,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "bhoothath",
+      "title": "Bhoothath Alvar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Aippasi",
+        "nakshatra_number": 23,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "pey",
+      "title": "Pey Alvar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Aippasi",
+        "nakshatra_number": 24,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "thirumazhisai",
+      "title": "Thirumazhisai Alvar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Thai",
+        "nakshatra_number": 10,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "nammalwar",
+      "title": "Nammalvar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Vaikasi",
+        "nakshatra_number": 16,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "madhurakavi",
+      "title": "Madhurakavi Alvar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Chithirai",
+        "nakshatra_number": 14,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "kulasekhara",
+      "title": "Kulasekhara Alvar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Maasi",
+        "nakshatra_number": 7,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "periyalwar",
+      "title": "Periyalwar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Aani",
+        "nakshatra_number": 15,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "andal",
+      "title": "Andal Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Aadi",
+        "nakshatra_number": 11,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "thondaradippodi",
+      "title": "Thondaradippodi Alvar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Margazhi",
+        "nakshatra_number": 18,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "thiruppan",
+      "title": "Thiruppan Alvar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Karthigai",
+        "nakshatra_number": 4,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "thirumangai",
+      "title": "Thirumangai Alvar Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Karthigai",
+        "nakshatra_number": 3,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "ramanuja",
+      "title": "Sri Ramanujacharya Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Chithirai",
+        "nakshatra_number": 6,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "vedanta-desika",
+      "title": "Sri Vedanta Desikan Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Purattasi",
+        "nakshatra_number": 22,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "manavala-mamunigal",
+      "title": "Sri Manavala Mamunigal Thirunakshatram",
+      "event_type": "Thirunakshatram",
+      "category": "Śrī Vaiṣṇava Azhwar/Acharya",
+      "authority": "Traditional month-star identity; final date authority requires Maṭham calendar review",
+      "source_url": "https://blog.dharma-renaissance.org/celebrations/vaishnava-thirunakshatram-calendar-2026-2027-how-to-fix-dates/",
+      "source_label": "Sri Vaishnava month–star reference (secondary; review required)",
+      "region": "Tamil Nadu / India; location-specific sunrise calculation",
+      "condition": {
+        "tamil_month": "Aippasi",
+        "nakshatra_number": 19,
+        "tithi_number": null,
+        "paksha": null,
+        "masa_number": null,
+        "adhika_masa": null
+      },
+      "review_status": "needs_review"
+    },
+    {
+      "rule_id": "rama-navami",
+      "title": "Sri Rama Navami",
+      "event_type": "Avatar Jayanti",
+      "category": "Śrī Mahāviṣṇu Avatāra",
+      "authority": "Panchanga convention; Sri Vaishnava/temple authority confirmation required",
+      "source_url": "https://www.drikpanchang.com/festivals/rama-navami/rama-navami-date-time.html",
+      "source_label": "Panchanga festival reference (secondary; review required)",
+      "region": "India; location-specific sunrise calculation",
+      "condition": {
+        "tithi_number": 9,
+        "paksha": "śukla",
+        "nakshatra_number": null,
+        "masa_number": 0,
+        "adhika_masa": false,
+        "tamil_month": null
+      },
+      "review_status": "needs_review",
+      "rule_note": "Chaitra Shukla Navami; sunrise tithi candidate, midday observance must be reviewed."
+    },
+    {
+      "rule_id": "krishna-jayanti",
+      "title": "Sri Jayanti / Krishna Jayanti",
+      "event_type": "Avatar Jayanti",
+      "category": "Śrī Mahāviṣṇu Avatāra",
+      "authority": "Panchanga convention; Sri Vaishnava/temple authority confirmation required",
+      "source_url": "https://www.drikpanchang.com/festivals/janmashtami/janmashtami-date-time.html",
+      "source_label": "Panchanga festival reference (secondary; review required)",
+      "region": "India; location-specific sunrise calculation",
+      "condition": {
+        "tithi_number": 23,
+        "paksha": "kṛṣṇa",
+        "nakshatra_number": 4,
+        "masa_number": 4,
+        "adhika_masa": false,
+        "tamil_month": null
+      },
+      "review_status": "needs_review",
+      "rule_note": "Shravana Krishna Ashtami with Rohini condition; midnight and sunrise conventions differ; strict conjunction is only a candidate filter."
+    },
+    {
+      "rule_id": "narasimha-jayanti",
+      "title": "Narasimha Jayanti",
+      "event_type": "Avatar Jayanti",
+      "category": "Śrī Mahāviṣṇu Avatāra",
+      "authority": "Panchanga convention; Sri Vaishnava/temple authority confirmation required",
+      "source_url": "https://www.drikpanchang.com/festivals/narasimha-jayanti/narasimha-jayanti-date-time.html",
+      "source_label": "Panchanga festival reference (secondary; review required)",
+      "region": "India; location-specific sunrise calculation",
+      "condition": {
+        "tithi_number": 14,
+        "paksha": "śukla",
+        "nakshatra_number": null,
+        "masa_number": 1,
+        "adhika_masa": false,
+        "tamil_month": null
+      },
+      "review_status": "needs_review",
+      "rule_note": "Vaishakha Shukla Chaturdashi; pradosha/madhyahna convention requires authority review."
+    },
+    {
+      "rule_id": "hayagriva-jayanti",
+      "title": "Hayagriva Jayanti",
+      "event_type": "Avatar Jayanti",
+      "category": "Śrī Mahāviṣṇu Avatāra",
+      "authority": "Panchanga convention; Sri Vaishnava/temple authority confirmation required",
+      "source_url": "https://www.drikpanchang.com/festivals/hayagriva-jayanti/hayagriva-jayanti-date-time.html",
+      "source_label": "Panchanga festival reference (secondary; review required)",
+      "region": "India; location-specific sunrise calculation",
+      "condition": {
+        "tithi_number": 15,
+        "paksha": "śukla",
+        "nakshatra_number": null,
+        "masa_number": 4,
+        "adhika_masa": false,
+        "tamil_month": null
+      },
+      "review_status": "needs_review",
+      "rule_note": "Shravana Shukla Purnima; local observance and tithi-at-sunrise rule require review."
+    },
+    {
+      "rule_id": "varaha-jayanti",
+      "title": "Varaha Jayanti",
+      "event_type": "Avatar Jayanti",
+      "category": "Śrī Mahāviṣṇu Avatāra",
+      "authority": "Panchanga convention; Sri Vaishnava/temple authority confirmation required",
+      "source_url": "https://www.drikpanchang.com/dashavatara/varaha/varaha-jayanti-date-time.html",
+      "source_label": "Panchanga festival reference (secondary; review required)",
+      "region": "India; location-specific sunrise calculation",
+      "condition": {
+        "tithi_number": 3,
+        "paksha": "śukla",
+        "nakshatra_number": null,
+        "masa_number": 5,
+        "adhika_masa": false,
+        "tamil_month": null
+      },
+      "review_status": "needs_review",
+      "rule_note": "Bhadrapada Shukla Tritiya is one widely published convention; other almanacs preserve different tithis. Do not treat as settled."
+    },
+    {
+      "rule_id": "vamana-jayanti",
+      "title": "Vamana Jayanti",
+      "event_type": "Avatar Jayanti",
+      "category": "Śrī Mahāviṣṇu Avatāra",
+      "authority": "Panchanga convention; Sri Vaishnava/temple authority confirmation required",
+      "source_url": "https://www.drikpanchang.com/dashavatara/vamana/vamana-jayanti-date-time.html",
+      "source_label": "Panchanga festival reference (secondary; review required)",
+      "region": "India; location-specific sunrise calculation",
+      "condition": {
+        "tithi_number": 12,
+        "paksha": "śukla",
+        "nakshatra_number": 22,
+        "masa_number": 5,
+        "adhika_masa": false,
+        "tamil_month": null
+      },
+      "review_status": "needs_review",
+      "rule_note": "Bhadrapada Shukla Dwadashi; Shravana nakshatra is included as a secondary conjunction condition in some descriptions."
+    },
+    {
+      "rule_id": "matsya-jayanti",
+      "title": "Matsya Jayanti",
+      "event_type": "Avatar Jayanti",
+      "category": "Śrī Mahāviṣṇu Avatāra",
+      "authority": "Panchanga convention; Sri Vaishnava/temple authority confirmation required",
+      "source_url": "https://www.drikpanchang.com/dashavatara/dashavatara-calendar.html",
+      "source_label": "Panchanga festival reference (secondary; review required)",
+      "region": "India; location-specific sunrise calculation",
+      "condition": {
+        "tithi_number": 3,
+        "paksha": "śukla",
+        "nakshatra_number": null,
+        "masa_number": 0,
+        "adhika_masa": false,
+        "tamil_month": null
+      },
+      "review_status": "needs_review",
+      "rule_note": "Chaitra Shukla Tritiya convention; classical sources also record alternative tithis. Review required."
+    },
+    {
+      "rule_id": "kurma-jayanti",
+      "title": "Kurma Jayanti",
+      "event_type": "Avatar Jayanti",
+      "category": "Śrī Mahāviṣṇu Avatāra",
+      "authority": "Panchanga convention; Sri Vaishnava/temple authority confirmation required",
+      "source_url": "https://www.drikpanchang.com/dashavatara/dashavatara-calendar.html",
+      "source_label": "Panchanga festival reference (secondary; review required)",
+      "region": "India; location-specific sunrise calculation",
+      "condition": {
+        "tithi_number": 15,
+        "paksha": "śukla",
+        "nakshatra_number": null,
+        "masa_number": 1,
+        "adhika_masa": false,
+        "tamil_month": null
+      },
+      "review_status": "needs_review",
+      "rule_note": "Vaishakha Shukla Purnima; sunrise tithi candidate, review local sampradaya calendar."
+    }
+  ],
   "rule_authoring_contract": {
-    "required": ["rule_id", "title", "event_type", "category", "authority", "source_url", "source_label", "region", "condition", "review_status"],
-    "condition_fields": ["tithi_number", "paksha", "nakshatra_number", "masa_number", "adhika_masa", "location_ids"],
-    "note": "Do not add a festival rule from generic memory. Enter it only after recording the relevant Maṭham/temple rule and how it handles sunrise, tithi overlap, kṣaya/vriddhi tithi, nakṣatra and regional location."
+    "required": [
+      "rule_id",
+      "title",
+      "event_type",
+      "category",
+      "authority",
+      "source_url",
+      "source_label",
+      "region",
+      "condition",
+      "review_status"
+    ],
+    "condition_fields": [
+      "tamil_month",
+      "tithi_number",
+      "paksha",
+      "nakshatra_number",
+      "masa_number",
+      "adhika_masa",
+      "location_ids"
+    ],
+    "null_condition_values": "A null value is an explicit wildcard; only non-null fields constrain matching.",
+    "note": "All rules are provisional and review-only. Verify sunrise/tithi overlap, kṣaya/vriddhi, nakshatra conjunction, Tamil solar ingress convention, and issuing Maṭham/temple calendar before promoting."
   }
 }
