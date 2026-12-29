@@ -1,52 +1,7 @@
 {
-  "checked_at_utc": "2026-12-29T04:19:32+00:00",
+  "checked_at_utc": "2026-12-29T07:02:11+00:00",
   "note": "Availability and content fingerprints do not verify religious dates. Review changes against the issuing authority.",
   "results": [
-    {
-      "url": "https://bhadradritemple.telangana.gov.in/",
-      "labels": [
-        "Śrī Sītārāmacandra Swāmy Devasthanam, Bhadrachalam [url]"
-      ],
-      "status": "unreachable",
-      "http_status": null,
-      "final_url": null,
-      "content_type": null,
-      "bytes_sampled": 0,
-      "sha256_sample": null,
-      "title": null,
-      "error": "URLError: <urlopen error timed out>",
-      "content_changed": false
-    },
-    {
-      "url": "https://ebooks.tirumala.org/downloads/SRI%20PARABHAVANAMA%20SAMVATSARA%20PANCHANGAM%202026-2027.PDF",
-      "labels": [
-        "TTD [annual_panchangam_url]"
-      ],
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://ebooks.tirumala.org/downloads/SRI%20PARABHAVANAMA%20SAMVATSARA%20PANCHANGAM%202026-2027.PDF",
-      "content_type": "application/pdf",
-      "bytes_sampled": 2000000,
-      "sha256_sample": "f5d93f84c10696dbe046c27bbe04827d884cbf978bfdd39773dbe8a0b6012eaa",
-      "title": null,
-      "error": null,
-      "content_changed": false
-    },
-    {
-      "url": "https://ebooks.tirumala.org/search?key=search&value=PANCHANGAM",
-      "labels": [
-        "TTD [calendar_url]"
-      ],
-      "status": "unreachable",
-      "http_status": null,
-      "final_url": null,
-      "content_type": null,
-      "bytes_sampled": 0,
-      "sha256_sample": null,
-      "title": null,
-      "error": "TimeoutError: The read operation timed out",
-      "content_changed": false
-    },
     {
       "url": "https://globalpanchang.com/yearbook/2027/hyderabad-en.pdf#page=14",
       "labels": [
@@ -75,22 +30,7 @@
       "sha256_sample": "a433877a77339573ac5cf904ae2cf83293b58282d046e3b59e093646982b1f3e",
       "title": "TTD 2027 CALENDARS AND DIARIES AVAILABLE FOR ONLINE BOOKING _ భక్తులకు ఆన్‌లైన్‌లో టీటీడీ 2027 క్యాలెండర్లు, డైరీల బుకింగ్ సదుపాయం &#8211; TTD News",
       "error": null,
-      "content_changed": true
-    },
-    {
-      "url": "https://tirumala.org/",
-      "labels": [
-        "TTD [url]"
-      ],
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://tirumala.org/",
-      "content_type": "text/html; charset=utf-8",
-      "bytes_sampled": 226115,
-      "sha256_sample": "e77922d8f6ea5b0a849669330d4faa15725eb9940914be6944e4cca41b5eb45b",
-      "title": "Tirumala Tirupati Devasthanams (Official Website)",
-      "error": null,
-      "content_changed": true
+      "content_changed": false
     },
     {
       "url": "https://usapanchang.com/panchang/2027/Hyderabad/Telangana/India/",
@@ -105,7 +45,7 @@
       "sha256_sample": "2300baa4d108683f1e89a762f785529cb062503327282b6d55ad8ad677cdd89b",
       "title": "2027 Panchang (Panchangam) for Hyderabad, Telangana — Daily Tithi, Nakshatra &amp; Muhurta",
       "error": null,
-      "content_changed": true
+      "content_changed": false
     },
     {
       "url": "https://www.andavan.org/srivaishnavacalendar/",
@@ -117,40 +57,10 @@
       "final_url": "https://www.andavan.org/srivaishnavacalendar/",
       "content_type": "text/html; charset=UTF-8",
       "bytes_sampled": 158364,
-      "sha256_sample": "c5ffdb5a485ef3d3ca6394a13c1c89903e12ac629bb688004d2eedb46b743a17",
+      "sha256_sample": "2e0d6f464da0796af56ce6206c36f45721cd3028ac25bcaa00cdc29e25fbbf2c",
       "title": "Srivaishnava Calendar - Srirangam Srimad Andavan Ashramam",
       "error": null,
       "content_changed": true
-    },
-    {
-      "url": "https://www.andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
-      "labels": [
-        "Śrī Sītārāmacandra Swāmy Devasthanam, Bhadrachalam [secondary_schedule_url]"
-      ],
-      "status": "reachable",
-      "http_status": 200,
-      "final_url": "https://andhravani.com/article/bhadrachalam-vaikunta-ekadasi-adhyayanotsavams-underway-kurmavatara-darshan-today-ahead-of-dec-20-uttara-dwara",
-      "content_type": "text/html; charset=utf-8",
-      "bytes_sampled": 112772,
-      "sha256_sample": "416f35544b7a8a13f4e201d93574639335870196b8a998baeb0bafba97da4cec",
-      "title": "Bhadrachalam Vaikunta Ekadasi Adhyayanotsavams underway: Kurmavatara darshan today ahead of Dec 20 Uttara Dwara | ఆంధ్రావని",
-      "error": null,
-      "content_changed": true
-    },
-    {
-      "url": "https://www.mypanchang.com/parakala?yr=2027",
-      "labels": [
-        "Mypanchang Parakala listing [url]"
-      ],
-      "status": "http_error",
-      "http_status": 403,
-      "final_url": "https://www.mypanchang.com/parakala?yr=2027",
-      "content_type": "text/html; charset=UTF-8",
-      "bytes_sampled": 0,
-      "sha256_sample": null,
-      "title": null,
-      "error": "HTTP Error 403: Forbidden",
-      "content_changed": false
     },
     {
       "url": "https://www.parakalamatham.org/events/tirunakshataram-calendar-for-sri-parakala-mutt/",
@@ -165,7 +75,7 @@
       "sha256_sample": "3df48aa092249228cc340237efdc0fd42b03d7283e0253f6423c03c119b1da7c",
       "title": "Tirunakshatra &amp; Aradhana Dates (India) - Parakalamatham",
       "error": null,
-      "content_changed": true
+      "content_changed": false
     },
     {
       "url": "https://www.parakalamatham.org/sri-parakala-swamy-mutt-panchangam/",
@@ -180,7 +90,7 @@
       "sha256_sample": "07591525210efadeef456d2e0b7d1ed18c8022e688eca7599e496cc01bb1ca9b",
       "title": "Sri Parakala Swamy Mutt Panchangam - Parakalamatham",
       "error": null,
-      "content_changed": true
+      "content_changed": false
     },
     {
       "url": "https://www.parakalamatham.org/thirunakshatra-aradhana-dates-india/",
@@ -195,7 +105,7 @@
       "sha256_sample": "3df48aa092249228cc340237efdc0fd42b03d7283e0253f6423c03c119b1da7c",
       "title": "Tirunakshatra &amp; Aradhana Dates (India) - Parakalamatham",
       "error": null,
-      "content_changed": true
+      "content_changed": false
     }
   ]
 }
