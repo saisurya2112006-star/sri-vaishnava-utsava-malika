@@ -40,6 +40,21 @@ class EventIdentityTests(unittest.TestCase):
         self.assertIsNone(merge_matching_event([existing],incoming))
         self.assertNotIn("sources",existing)
 
+    def test_generic_temple_specific_utsavam_from_different_sources_is_not_merged(self):
+        existing=ev("a","Brahmotsavam",date="2027-05-10",authority="Srirangam Temple",
+                    source_url="https://srirangam.example/calendar")
+        incoming={"date":"2027-05-10","title":"Brahmotsavam","authority":"TTD",
+                  "source_url":"https://ttd.example/calendar","source_label":"TTD Calendar"}
+        self.assertIsNone(merge_matching_event([existing],incoming))
+
+    def test_same_venue_temple_specific_utsavam_can_merge(self):
+        existing=ev("a","Brahmotsavam",date="2027-05-10",authority="Srirangam Temple",
+                    source_url="https://srirangam.example/calendar",temple_name="Sri Ranganathaswamy Temple")
+        incoming={"date":"2027-05-10","title":"Brahmotsavam","authority":"Srirangam Ashram",
+                  "source_url":"https://andavan.example/calendar","source_label":"Ashram calendar",
+                  "temple_name":"Sri Ranganathaswamy Temple"}
+        self.assertIs(merge_matching_event([existing],incoming),existing)
+
     def test_distinct_named_observances_have_distinct_keys(self):
         self.assertNotEqual(normalise_event_title("Srirangam Ranganatha Utsavam"),
                             normalise_event_title("Tirupati Venkateswara Utsavam"))

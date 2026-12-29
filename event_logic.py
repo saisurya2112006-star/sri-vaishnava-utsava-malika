@@ -80,9 +80,9 @@ def merge_matching_event(events: list[dict], incoming: dict) -> dict | None:
         if incoming_context and existing_context and incoming_context!=existing_context:
             continue
         if _temple_specific_title(title) and not (incoming_context and existing_context and incoming_context==existing_context):
-            old_authority=existing.get("authority")
-            new_authority=incoming.get("authority")
-            if old_authority and new_authority and old_authority!=new_authority:
+            same_source=(existing.get("authority")==incoming.get("authority")
+                         and existing.get("source_url")==incoming.get("source_url"))
+            if not same_source:
                 continue
         return existing if merge_source_claim(existing,incoming) else None
     return None
