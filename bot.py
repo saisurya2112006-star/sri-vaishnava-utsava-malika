@@ -34,7 +34,24 @@ def render_item(item,index):
     lines.extend("• "+s for s in item["sources"])
     return "\n".join(lines)
 
+def deduplicate_announcement_items(items):
+    """Defensive guard: one numbered entry per event_id and announcement group."""
+    output=[];seen_events=set();seen_groups=set()
+    for item in items:
+        event_id=item.get("event_id")
+        group_id=item.get("announcement_group_id")
+        if event_id and event_id in seen_events:
+            continue
+        if group_id and group_id in seen_groups:
+            continue
+        if event_id: seen_events.add(event_id)
+        if group_id: seen_groups.add(group_id)
+        output.append(item)
+    return output
+
+
 def render_batches(items,target_date,limit=2000):
+    items=deduplicate_announcement_items(items)
     header=f"🌸 **Śrī Vaiṣṇava Utsava Mālikā**\n📅 **{date.fromisoformat(target_date).strftime('%d %B %Y')} — Today's Observances**"
     closing="*Śrīmate Rāmānujāya Namaḥ* 🙏"
     batches=[];current=[];current_length=len(header)+2+len(closing)

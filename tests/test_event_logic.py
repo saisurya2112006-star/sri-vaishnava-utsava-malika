@@ -1,5 +1,5 @@
 import unittest
-from event_logic import announcement_key,is_excluded,select_announcements,validate_dataset,validate_event
+from event_logic import announcement_key,is_excluded,normalise_event_title,select_announcements,validate_dataset,validate_event
 
 def ev(event_id,title,date="2027-05-10",**kw):
     item={"event_id":event_id,"claim_id":"claim-"+event_id+"-"+title[:4],"date":date,"title":title,"canonical_name":"Canonical "+event_id,"category":"Acharya Thirunakshatram","source":"Authority calendar","source_label":"Authority calendar","authority":"Test authority","source_url":"https://example.org/calendar","source_year":"2027","source_region":"Andhra Pradesh","event_type":"Acharya Thirunakshatram","date_basis":"source_published_civil_date","review_status":"verified","identity_status":"verified","announcement_group_id":None,"verification":{"status":"verified","method":"test fixture","verified_by":"test","verified_at":"2027-01-01T00:00:00Z"},"correction_history":[],"relationship":{"type":"standalone","parent_event_id":None}}
@@ -11,9 +11,19 @@ class EventIdentityTests(unittest.TestCase):
         b=ev("ramanuja","Ramanuja listing",claim_id="claim-b",announcement_group_id="ramanuja-2027")
         out=select_announcements([a,b],"2027-05-10")
         self.assertEqual(len(out),1);self.assertEqual(len(out[0]["claim_ids"]),2)
-    def test_same_id_without_group_keeps_claims_separate(self):
+    def test_same_event_id_is_listed_once_without_group(self):
         a=ev("same","First spelling");b=ev("same","Second spelling",claim_id="claim-second")
-        self.assertEqual(len(select_announcements([a,b],"2027-05-10")),2)
+        self.assertEqual(len(select_announcements([a,b],"2027-05-10")),1)
+
+    def test_title_normalisation_handles_transliteration_variants(self):
+        self.assertEqual(normalise_event_title("Śrī Rāmānuja Jayanthi Utsavam"),
+                         normalise_event_title("Sri Ramanuja Jayanti Utsav"))
+        self.assertEqual(normalise_event_title("Toṇḍaraḍippoḍi Āḻvār Thirunakṣatram"),
+                         normalise_event_title("Tondaradipodi Alvar Thirunatchathiram"))
+
+    def test_distinct_named_observances_have_distinct_keys(self):
+        self.assertNotEqual(normalise_event_title("Srirangam Ranganatha Utsavam"),
+                            normalise_event_title("Tirupati Venkateswara Utsavam"))
     def test_announcement_group_cannot_merge_different_event_ids(self):
         a=ev("event-a","A",announcement_group_id="bad-group")
         b=ev("event-b","B",claim_id="claim-b",announcement_group_id="bad-group")

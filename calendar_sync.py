@@ -13,6 +13,8 @@ import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
+from event_logic import normalise_event_title, merge_source_claim
+
 OFFICIAL_HOST = "www.parakalamatham.org"
 OFFICIAL_PATH = "/thirunakshatra-aradhana-dates-india/"
 
@@ -110,15 +112,17 @@ def promote(calendar: dict, candidate_payload: dict, verified_at: str | None = N
 
         source_url = candidate["source_url"]
         normal_title = normalise_name(title)
-        duplicate = any(
-            isinstance(existing, dict)
+        # Match only the same date and normalized full title. Temple/place/name
+        # qualifiers remain in the key, so same-date distinct observances survive.
+        match = next((
+            existing for existing in calendar["events"]
+            if isinstance(existing, dict)
             and existing.get("date") == civil_date
-            and existing.get("source_url") == source_url
-            and normalise_name(str(existing.get("title", ""))) == normal_title
-            for existing in calendar["events"]
-        )
-        if duplicate:
-            continue
+            and normalise_name(str(existing.get("canonical_name") or existing.get("title", ""))) == normal_title
+        ), None)
+        if match is not None:
+            if merge_source_claim(match, candidate):
+                continue
 
         authority = candidate["authority"]
         event_id = stable_id("svm-parakala-", authority, normal_title)
@@ -134,6 +138,7 @@ def promote(calendar: dict, candidate_payload: dict, verified_at: str | None = N
             "source": candidate["source_label"] + " — " + source_url,
             "source_label": candidate["source_label"],
             "source_url": source_url,
+            "sources": [{"authority": candidate["authority"], "source_url": source_url, "source_label": candidate["source_label"]}],
             "source_year": str(candidate.get("source_year") or civil_date[:4]),
             "authority": authority,
             "source_region": "India (Maṭham-published calendar)",

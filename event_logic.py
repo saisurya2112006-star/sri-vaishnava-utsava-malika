@@ -12,10 +12,53 @@ ALLOWED_RELATIONSHIPS={"standalone","component","part_of"}
 def stable_key(*parts: str) -> str:
     return hashlib.sha256("|".join(str(p).strip() for p in parts).encode("utf-8")).hexdigest()
 
-def _normalise(value: str) -> str:
+def normalise_event_title(value: str) -> str:
+    """Conservative cross-calendar key; preserve names and temple qualifiers."""
     value=unicodedata.normalize("NFKD",str(value)).casefold()
     value="".join(c for c in value if not unicodedata.combining(c))
-    return " ".join(re.sub(r"[^a-z0-9]+"," ",value).split())
+    value=re.sub(r"\(\s*\d+(?:st|nd|rd|th)?\s*\)"," ",value)
+    value=re.sub(r"[^a-z0-9]+"," ",value)
+    aliases={
+        "jayanthi":"jayanti", "jayanti":"jayanti",
+        "utsavam":"utsav", "utsava":"utsav", "utsav":"utsav",
+        "thirunatchathiram":"thirunakshatram",
+        "thirunakshatram":"thirunakshatram",
+        "tirunakshatram":"thirunakshatram",
+        "thirunaksatram":"thirunakshatram",
+        "tirunaksatram":"thirunakshatram",
+        "thirunakshathram":"thirunakshatram",
+        "tirunakshathram":"thirunakshatram",
+    }
+    tokens=[]
+    for token in value.split():
+        if token in {"sri","shri","sree"}:
+            continue
+        tokens.append(aliases.get(token,token))
+    return " ".join(tokens)
+
+
+def _normalise(value: str) -> str:
+    return normalise_event_title(value)
+
+
+def merge_source_claim(existing: dict, incoming: dict) -> bool:
+    """Append a distinct source record without replacing the canonical event."""
+    url=incoming.get("source_url")
+    authority=incoming.get("authority")
+    if not isinstance(url,str) or not url.strip() or not isinstance(authority,str) or not authority.strip():
+        return False
+    sources=existing.setdefault("sources",[])
+    if not isinstance(sources,list):
+        sources=[]
+        existing["sources"]=sources
+    record={"authority":authority,"source_url":url,"source_label":incoming.get("source_label","")}
+    if record not in sources:
+        sources.append(record)
+    existing.setdefault("name_variants",[])
+    for name in (incoming.get("title"),*incoming.get("name_variants",[])):
+        if name and name not in existing["name_variants"]:
+            existing["name_variants"].append(name)
+    return True
 
 def is_excluded(event: dict) -> bool:
     tags=event.get("tags",[])
@@ -89,7 +132,7 @@ def validate_dataset(events: list[dict]) -> list[str]:
     return errors
 
 def announcement_key(event: dict) -> str:
-    identity=event.get("announcement_group_id") or event["claim_id"]
+    identity=event.get("announcement_group_id") or event.get("event_id") or event["claim_id"]
     return stable_key(identity,event["date"],event.get("date_basis","unspecified"),event.get("source_region","unspecified"))
 
 def select_announcements(events: list[dict], target_date: str) -> list[dict]:
