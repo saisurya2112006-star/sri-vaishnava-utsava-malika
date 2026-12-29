@@ -23,6 +23,7 @@ class EventIdentityTests(unittest.TestCase):
 
     def test_cross_authority_source_claims_merge_by_date_and_normalized_title(self):
         existing=ev("ramanuja","Śrī Rāmānuja Jayanthi Utsavam",date="2027-05-10")
+        existing["canonical_name"]=existing["title"]
         incoming={"date":"2027-05-10","title":"Sri Ramanuja Jayanti Utsav",
                   "authority":"TTD","source_url":"https://www.tirumala.org/calendar",
                   "source_label":"TTD Festival Calendar"}
