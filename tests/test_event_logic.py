@@ -6,6 +6,15 @@ def ev(event_id,title,date="2027-05-10",**kw):
     item.update(kw);return item
 
 class EventIdentityTests(unittest.TestCase):
+    def test_merged_source_list_is_rendered_in_announcement_sources(self):
+        a=ev("ramanuja","Ramanuja Jayanthi",sources=[
+            {"authority":"Parakāla Maṭham","source_label":"Maṭham Calendar","source_url":"https://parakala.example/calendar"},
+            {"authority":"TTD","source_label":"TTD Calendar","source_url":"https://ttd.example/calendar"}])
+        out=select_announcements([a],"2027-05-10")
+        self.assertEqual(len(out),1)
+        self.assertEqual(len(out[0]["sources"]),2)
+        self.assertTrue(any("TTD" in source for source in out[0]["sources"]))
+
     def test_alias_group_requires_explicit_group_id(self):
         a=ev("ramanuja","Bhagavad Ramanuja",announcement_group_id="ramanuja-2027")
         b=ev("ramanuja","Ramanuja listing",claim_id="claim-b",announcement_group_id="ramanuja-2027")

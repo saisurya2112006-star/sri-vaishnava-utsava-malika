@@ -219,9 +219,23 @@ def select_announcements(events: list[dict], target_date: str) -> list[dict]:
         for field,target in (("title","titles"),("category","categories"),("details","details"),("claim_id","claim_ids")):
             value=event.get(field)
             if value and value not in item[target]: item[target].append(value)
-        source_entry=event.get("source_label","")
-        if source_url: source_entry += " — " + source_url
-        if source_entry and source_entry not in item["sources"]: item["sources"].append(source_entry)
+        source_records=event.get("sources")
+        if isinstance(source_records,list) and source_records:
+            for record in source_records:
+                if not isinstance(record,dict):
+                    continue
+                record_url=record.get("source_url")
+                if not isinstance(record_url,str) or urlparse(record_url).scheme not in {"http","https"}:
+                    continue
+                parts=[record.get("authority",""),record.get("source_label",""),record_url]
+                source_entry=" — ".join(str(part) for part in parts if part)
+                if source_entry and source_entry not in item["sources"]:
+                    item["sources"].append(source_entry)
+        else:
+            source_entry=event.get("source_label","")
+            if source_url: source_entry += " — " + source_url
+            if source_entry and source_entry not in item["sources"]:
+                item["sources"].append(source_entry)
     return sorted(grouped.values(),key=lambda x:(x["canonical_name"].casefold(),x["event_id"]))
 
 if __name__=="__main__":
