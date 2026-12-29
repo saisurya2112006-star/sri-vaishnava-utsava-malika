@@ -32,7 +32,7 @@ def discover_pdf_urls(page_url):
         return []
     urls=[]
     for href in re.findall(r"""href\s*=\s*["']([^"']+\.pdf(?:\?[^"']*)?)["']""",html,re.I):
-        absolute=urllib.parse.urljoin(final_url,href)
+        absolute=urljoin(final_url,href)
         parsed=urlparse(absolute)
         if parsed.scheme in {"http","https"} and parsed.netloc.lower()==urlparse(final_url).netloc.lower():
             urls.append(absolute)
