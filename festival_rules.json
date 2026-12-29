@@ -309,7 +309,7 @@
         "tithi_number": 9,
         "paksha": "śukla",
         "nakshatra_number": null,
-        "masa_number": 0,
+        "masa_number": 1,
         "adhika_masa": false,
         "tamil_month": null
       },
@@ -329,7 +329,7 @@
         "tithi_number": 23,
         "paksha": "kṛṣṇa",
         "nakshatra_number": null,
-        "masa_number": 4,
+        "masa_number": 5,
         "adhika_masa": false,
         "tamil_month": null,
         "allow_skipped_tithi": true
@@ -357,7 +357,7 @@
         "tithi_number": 14,
         "paksha": "śukla",
         "nakshatra_number": null,
-        "masa_number": 1,
+        "masa_number": 2,
         "adhika_masa": false,
         "tamil_month": null,
         "allow_skipped_tithi": true
@@ -380,7 +380,7 @@
         "tithi_number": 15,
         "paksha": "śukla",
         "nakshatra_number": null,
-        "masa_number": 4,
+        "masa_number": 5,
         "adhika_masa": false,
         "tamil_month": null
       },
@@ -400,7 +400,7 @@
         "tithi_number": 3,
         "paksha": "śukla",
         "nakshatra_number": null,
-        "masa_number": 5,
+        "masa_number": 6,
         "adhika_masa": false,
         "tamil_month": null,
         "allow_skipped_tithi": true
@@ -423,7 +423,7 @@
         "tithi_number": 12,
         "paksha": "śukla",
         "nakshatra_number": null,
-        "masa_number": 5,
+        "masa_number": 6,
         "adhika_masa": false,
         "tamil_month": null,
         "allow_skipped_tithi": true
@@ -451,7 +451,7 @@
         "tithi_number": 3,
         "paksha": "śukla",
         "nakshatra_number": null,
-        "masa_number": 0,
+        "masa_number": 1,
         "adhika_masa": false,
         "tamil_month": null
       },
@@ -471,7 +471,7 @@
         "tithi_number": 15,
         "paksha": "śukla",
         "nakshatra_number": null,
-        "masa_number": 1,
+        "masa_number": 2,
         "adhika_masa": false,
         "tamil_month": null
       },
