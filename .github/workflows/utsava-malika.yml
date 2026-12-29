@@ -31,7 +31,7 @@ jobs:
         env:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
           DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
-          TEST_MODE: ${{ github.event_name == 'workflow_dispatch' }}
+          TEST_MODE: "false"
         run: python bot.py
       - name: Persist announcement ledger
         if: always()
