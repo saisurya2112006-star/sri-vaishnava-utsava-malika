@@ -58,7 +58,7 @@ def compute_day(day: date, location: dict) -> dict:
     sunrise_jd=panchanga.sunrise(jd,place)
     # raasi() returns the Lahiri sidereal solar sign at the instant supplied.
     # Tamil month is the solar sign prevailing at local sunrise.
-    solar_rasi=int(panchanga.raasi(sunrise_jd[0]))
+    solar_rasi=int(panchanga.raasi(sunrise_jd))
     tamil_month_index=(solar_rasi-1)%12
     tamil_month=TAMIL_SOLAR_MONTHS[tamil_month_index]
     sunset_jd=panchanga.sunset(jd,place)
