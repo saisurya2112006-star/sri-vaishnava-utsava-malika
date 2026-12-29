@@ -58,7 +58,8 @@ async def main():
     pasuram=daily_pasuram(target)
     if os.environ.get("DRY_RUN","").lower()=="true":
         print(f"DRY RUN {target}: {len(announcements)} eligible announcement(s)")
-        for item in announcements: print("---\n"+render(item))
+        if pasuram: print("--- Tiruppāvai ---\n"+render_pasuram(pasuram))
+        for message,_ in render_batches(announcements,target): print("---\n"+message)
         return
     client=discord.Client(intents=discord.Intents.default())
     @client.event
