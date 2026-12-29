@@ -30,8 +30,8 @@ def validate_rule(rule):
     return errors
 
 def matches(record,condition):
-    for key in ("tithi_number","paksha","nakshatra_number","masa_number","adhika_masa"):
-        if key in condition and condition[key]!=record.get(key): return False
+    for key in ("tithi_number","paksha","nakshatra_number","masa_number","adhika_masa","tamil_month"):
+        if key in condition and condition[key] is not None and condition[key]!=record.get(key): return False
     locations=condition.get("location_ids")
     if locations and record.get("location_id") not in locations: return False
     return True
@@ -40,7 +40,7 @@ def candidate_id(rule_id,civil_date,location_id):
     raw="|".join((rule_id,civil_date,location_id))
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:20]
 
-def build_candidates(rules_payload,snapshot_paths):
+def build_candidates(rules_payload,snapshot_paths,year=None):
     rules=rules_payload.get("rules",[])
     errors=[]
     for index,rule in enumerate(rules):
@@ -50,6 +50,8 @@ def build_candidates(rules_payload,snapshot_paths):
     for path in sorted(snapshot_paths):
         payload=json.loads(Path(path).read_text(encoding="utf-8"))
         for record in payload.get("records",[]):
+            if year is not None and not str(record.get("civil_date","")).startswith(f"{year:04d}-"):
+                continue
             for rule in rules:
                 if not matches(record,rule["condition"]): continue
                 candidates.append({
@@ -57,7 +59,7 @@ def build_candidates(rules_payload,snapshot_paths):
                     "date":record["civil_date"],"title":rule["title"],"event_type":rule["event_type"],
                     "category":rule["category"],"authority":rule["authority"],"source_url":rule["source_url"],
                     "source_label":rule["source_label"],"region":rule["region"],"location_id":record["location_id"],
-                    "panchanga_reference":{key:record[key] for key in ("tithi_number","paksha","nakshatra_number","masa_number","adhika_masa")},
+                    "panchanga_reference":{key:record.get(key) for key in ("tithi_number","paksha","nakshatra_number","masa_number","adhika_masa","tamil_month")},
                     "rule_id":rule["rule_id"],"rule_review_status":rule["review_status"],
                     "review_status":"needs_review","identity_status":"needs_review","announcement_eligible":False
                 })
@@ -68,13 +70,14 @@ def main():
     parser.add_argument("--rules",default=str(RULES_PATH))
     parser.add_argument("--panchanga-dir",default=str(PANCHANGA_DIR))
     parser.add_argument("--output",default=str(OUTPUT))
+    parser.add_argument("--year",type=int,default=None,help="Include only records in this Gregorian year.")
     args=parser.parse_args()
     rules=json.loads(Path(args.rules).read_text(encoding="utf-8"))
     paths=list(Path(args.panchanga_dir).glob("*.json"))
-    candidates=build_candidates(rules,paths)
-    result={"schema_version":1,"generated_from_rules":len(rules.get("rules",[])),"candidate_count":len(candidates),
+    candidates=build_candidates(rules,paths,args.year)
+    result={"schema_version":1,"generated_from_rules":len(rules.get("rules",[])),"year_filter":args.year,"candidate_count":len(candidates),
             "policy":"Candidates require human/authority review; never auto-verified or announced.","candidates":candidates}
     Path(args.output).write_text(json.dumps(result,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
-    print(f"Generated {len(candidates)} review-only candidates from {len(rules.get('rules',[]))} rules.")
+    print(f"Generated {len(candidates)} review-only candidates from {len(rules.get('rules',[]))} rules" + (f" for {args.year}." if args.year else "."))
 
 if __name__=="__main__": main()
