@@ -41,6 +41,19 @@ def _normalise(value: str) -> str:
     return normalise_event_title(value)
 
 
+def merge_matching_event(events: list[dict], incoming: dict) -> dict | None:
+    """Find same-date normalized title and merge its official source claim."""
+    title=incoming.get("canonical_name") or incoming.get("title","")
+    if not title or not incoming.get("date"):
+        return None
+    key=normalise_event_title(title)
+    for existing in events:
+        if (isinstance(existing,dict) and existing.get("date")==incoming.get("date")
+                and normalise_event_title(existing.get("canonical_name") or existing.get("title",""))==key):
+            return existing if merge_source_claim(existing,incoming) else None
+    return None
+
+
 def merge_source_claim(existing: dict, incoming: dict) -> bool:
     """Append a distinct source record without replacing the canonical event."""
     url=incoming.get("source_url")

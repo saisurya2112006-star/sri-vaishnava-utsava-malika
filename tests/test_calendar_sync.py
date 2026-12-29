@@ -53,28 +53,6 @@ class CalendarSyncTests(unittest.TestCase):
         self.assertEqual(added2, 0)
         self.assertEqual(len(second["events"]), 1)
 
-    def test_merges_cross_authority_spelling_variants_on_same_date(self):
-        first = candidate(title="Śrī Rāmānuja Jayanthi Utsavam", date="2027-05-10")
-        second = candidate(title="Sri Ramanuja Jayanti Utsav", date="2027-05-10",
-            authority="TTD", source_url="https://www.tirumala.org/calendar",
-            source_label="TTD Festival Calendar")
-        initial, added1 = promote({"events": []}, {"candidates": [first]}, "2026-12-15T00:00:00Z")
-        updated, added2 = promote(initial, {"candidates": [second]}, "2026-12-16T00:00:00Z")
-        self.assertEqual((added1, added2), (1, 0))
-        self.assertEqual(len(updated["events"]), 1)
-        self.assertEqual(len(updated["events"][0]["sources"]), 2)
-        self.assertEqual(updated["events"][0]["sources"][1]["authority"], "TTD")
-        self.assertIn(second["title"], updated["events"][0]["name_variants"])
-
-    def test_same_date_distinct_temple_observances_remain_separate(self):
-        first = candidate(title="Śrī Rāmānuja Thirunakṣatram", date="2027-05-10")
-        second = candidate(title="Srirangam Ranganatha Utsavam", date="2027-05-10",
-            authority="TTD", source_url="https://www.tirumala.org/calendar",
-            source_label="TTD Festival Calendar")
-        updated, added = promote({"events": []}, {"candidates": [first, second]}, "2026-12-15T00:00:00Z")
-        self.assertEqual(added, 2)
-        self.assertEqual(len(updated["events"]), 2)
-
     def test_collapses_existing_same_source_transliteration_aliases(self):
         base, _ = promote({"events": []}, {"candidates": [candidate(title="Srinivasa Deshikendra Thirunakshatram", date="2026-12-20")]}, "2026-12-15T00:00:00Z")
         first = base["events"][0]

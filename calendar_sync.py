@@ -13,7 +13,7 @@ import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
-from event_logic import normalise_event_title, merge_source_claim
+from event_logic import normalise_event_title, merge_matching_event
 
 OFFICIAL_HOST = "www.parakalamatham.org"
 OFFICIAL_PATH = "/thirunakshatra-aradhana-dates-india/"
@@ -114,15 +114,8 @@ def promote(calendar: dict, candidate_payload: dict, verified_at: str | None = N
         normal_title = normalise_name(title)
         # Match only the same date and normalized full title. Temple/place/name
         # qualifiers remain in the key, so same-date distinct observances survive.
-        match = next((
-            existing for existing in calendar["events"]
-            if isinstance(existing, dict)
-            and existing.get("date") == civil_date
-            and normalise_name(str(existing.get("canonical_name") or existing.get("title", ""))) == normal_title
-        ), None)
-        if match is not None:
-            if merge_source_claim(match, candidate):
-                continue
+        if merge_matching_event(calendar["events"], {"date": civil_date, "title": title, **candidate}):
+            continue
 
         authority = candidate["authority"]
         event_id = stable_id("svm-parakala-", authority, normal_title)

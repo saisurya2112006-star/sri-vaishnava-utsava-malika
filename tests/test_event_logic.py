@@ -1,5 +1,5 @@
 import unittest
-from event_logic import announcement_key,is_excluded,normalise_event_title,select_announcements,validate_dataset,validate_event
+from event_logic import announcement_key,is_excluded,merge_matching_event,normalise_event_title,select_announcements,validate_dataset,validate_event
 
 def ev(event_id,title,date="2027-05-10",**kw):
     item={"event_id":event_id,"claim_id":"claim-"+event_id+"-"+title[:4],"date":date,"title":title,"canonical_name":"Canonical "+event_id,"category":"Acharya Thirunakshatram","source":"Authority calendar","source_label":"Authority calendar","authority":"Test authority","source_url":"https://example.org/calendar","source_year":"2027","source_region":"Andhra Pradesh","event_type":"Acharya Thirunakshatram","date_basis":"source_published_civil_date","review_status":"verified","identity_status":"verified","announcement_group_id":None,"verification":{"status":"verified","method":"test fixture","verified_by":"test","verified_at":"2027-01-01T00:00:00Z"},"correction_history":[],"relationship":{"type":"standalone","parent_event_id":None}}
@@ -20,6 +20,25 @@ class EventIdentityTests(unittest.TestCase):
                          normalise_event_title("Sri Ramanuja Jayanti Utsav"))
         self.assertEqual(normalise_event_title("Toṇḍaraḍippoḍi Āḻvār Thirunakṣatram"),
                          normalise_event_title("Tondaradipodi Alvar Thirunatchathiram"))
+
+    def test_cross_authority_source_claims_merge_by_date_and_normalized_title(self):
+        existing=ev("ramanuja","Śrī Rāmānuja Jayanthi Utsavam",date="2027-05-10")
+        incoming={"date":"2027-05-10","title":"Sri Ramanuja Jayanti Utsav",
+                  "authority":"TTD","source_url":"https://www.tirumala.org/calendar",
+                  "source_label":"TTD Festival Calendar"}
+        match=merge_matching_event([existing],incoming)
+        self.assertIs(match,existing)
+        self.assertEqual(len(existing["sources"]),1)
+        self.assertEqual(existing["sources"][0]["authority"],"TTD")
+        self.assertIn(incoming["title"],existing["name_variants"])
+
+    def test_same_date_distinct_temple_observances_are_not_merged(self):
+        existing=ev("ramanuja","Srirangam Ranganatha Utsavam",date="2027-05-10")
+        incoming={"date":"2027-05-10","title":"Tirupati Venkateswara Utsavam",
+                  "authority":"TTD","source_url":"https://www.tirumala.org/calendar",
+                  "source_label":"TTD Festival Calendar"}
+        self.assertIsNone(merge_matching_event([existing],incoming))
+        self.assertNotIn("sources",existing)
 
     def test_distinct_named_observances_have_distinct_keys(self):
         self.assertNotEqual(normalise_event_title("Srirangam Ranganatha Utsavam"),
