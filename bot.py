@@ -25,14 +25,30 @@ def save_sent_ids(ids):
     tmp=LEDGER_PATH.with_suffix(".json.tmp")
     tmp.write_text(json.dumps({"sent_ids":sorted(ids)},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     tmp.replace(LEDGER_PATH)
-def render(item):
-    lines=["🌸 **Śrī Vaiṣṇava Utsava Mālikā**","📅 **Today's observance**",f"🙏 **{item['canonical_name']}**"]
+def render_item(item,index):
+    lines=[f"**{index}. {item['canonical_name']}**"]
     if len(item["titles"])>1: lines.append("**Also listed as:** "+"; ".join(item["titles"]))
     if item["categories"]: lines.append("**Category:** "+" / ".join(item["categories"]))
-    if item["details"]:
-        lines.extend("• "+str(detail) for detail in item["details"])
-    lines.append("**Calendar source(s):**");lines.extend("• "+s for s in item["sources"])
-    lines.append("\n*Śrīmate Rāmānujāya Namaḥ*");return "\n".join(lines)
+    if item["details"]: lines.extend("• "+str(detail) for detail in item["details"])
+    lines.append("**Calendar source(s):**")
+    lines.extend("• "+s for s in item["sources"])
+    return "\n".join(lines)
+
+def render_batches(items,target_date,limit=2000):
+    header=f"🌸 **Śrī Vaiṣṇava Utsava Mālikā**\n📅 **{date.fromisoformat(target_date).strftime('%d %B %Y')} — Today's Observances**"
+    closing="*Śrīmate Rāmānujāya Namaḥ* 🙏"
+    batches=[];current=[];current_length=len(header)+2+len(closing)
+    for index,item in enumerate(items,1):
+        block=render_item(item,index);extra=len(block)+2
+        if current and current_length+extra>limit:
+            batches.append((header+"\n\n"+"\n\n".join(x[0] for x in current)+"\n\n"+closing,[x[1] for x in current]))
+            current=[];current_length=len(header)+2+len(closing)
+        if current_length+extra>limit:
+            raise ValueError(f"Single observance exceeds Discord's {limit}-character message limit: {item['canonical_name']}")
+        key=announcement_key({"claim_id":item["claim_ids"][0],"announcement_group_id":item.get("announcement_group_id"),"date":item["date"],"date_basis":item["date_basis"],"source_region":item["region"]})
+        current.append((block,key));current_length+=extra
+    if current: batches.append((header+"\n\n"+"\n\n".join(x[0] for x in current)+"\n\n"+closing,[x[1] for x in current]))
+    return batches
 async def main():
     token=os.environ.get("DISCORD_TOKEN");channel_value=os.environ.get("DISCORD_CHANNEL_ID")
     if not token or not channel_value: raise RuntimeError("DISCORD_TOKEN and DISCORD_CHANNEL_ID are required")
@@ -57,12 +73,17 @@ async def main():
                     await channel.send(render_pasuram(pasuram));sent.add(key);save_sent_ids(sent)
                     print("Announced Tiruppāvai pāsuram "+str(pasuram["number"]))
                 else: print("Tiruppāvai already announced; skipping")
-            for item in announcements:
-                key=announcement_key({"claim_id":item["claim_ids"][0],"announcement_group_id":item.get("announcement_group_id"),"date":item["date"],"date_basis":item["date_basis"],"source_region":item["region"]})
-                if key in sent: print("Already announced; skipping: "+item["canonical_name"]);continue
-                await channel.send(render(item));sent.add(key);save_sent_ids(sent)
-                print("Announced: "+item["canonical_name"])
-            if not announcements: print(f"No verified observances for {target}; pending records withheld.")
+            unsent=[item for item in announcements if announcement_key({"claim_id":item["claim_ids"][0],"announcement_group_id":item.get("announcement_group_id"),"date":item["date"],"date_basis":item["date_basis"],"source_region":item["region"]}) not in sent]
+            if unsent:
+                batches=render_batches(unsent,target)
+                for message,keys in batches:
+                    await channel.send(message)
+                    sent.update(keys)
+                    save_sent_ids(sent)
+                print(f"Announced {len(unsent)} observance(s) in {len(batches)} message(s)")
+            else:
+                print(f"No new verified observances for {target}; pending records withheld.")
+
         finally: await client.close()
     await client.start(token)
 if __name__=="__main__": asyncio.run(main())
