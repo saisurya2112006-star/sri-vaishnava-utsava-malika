@@ -67,18 +67,14 @@ Keep annual source snapshots in a `calendars/` folder, named by authority and ye
 
 The current event list is only partially populated. It is not yet a complete annual calendar. A full calendar must be transcribed from the annual source documents and checked for conflicts before being treated as complete.
 
-## Runtime verification and safe announcement policy
+## Runtime validation and announcement policy
 
-- Every event record has a stable `event_id`; every dated source statement has its own `claim_id`.
-- Names are aliases only when maintainers explicitly assign the same `event_id`. The bot never merges events by matching titles.
-- Distinct `event_id` values remain distinct even when their dates and titles match.
-- Different dates for the same `event_id` remain separate date claims, preserving regional/source disagreements.
-- Festival components use an explicit `relationship` object and are not collapsed into the parent event.
-- Only records with `review_status: "verified"` are eligible for Discord announcements. `needs_review`, `rejected`, and `superseded` records are withheld.
-- Legacy calendar entries were migrated as `needs_review`. This is deliberate: existing data must be checked against its named authority before it can be announced as confirmed.
-- CI compiles the Python files, runs identity regression tests, validates all event records, and checks claim-ID uniqueness on every push and pull request.
-- Passing software tests proves the code behaves as specified; it does not prove that a calendar date is religiously or regionally correct. Calendar claims require source-level review.
-
+- Review states and manual approval are metadata only; they never hold or skip an otherwise eligible event.
+- Automatically include Śrī Mahāviṣṇu and His avatāra festivals; all Āḻvār tirunakṣatrams, mokṣam days and utsavams; all Ācārya and Guru tirunakṣatrams and utsavams; and all Srirangam temple utsavams, including Pagal Pathu, Ira Pathu, Iyarpaa Sattrumurai and Brahmotsavams.
+- Exclude only Ekādaśī, Dvādaśī and unrelated non-Vaiṣṇava observances.
+- Preserve source, date-basis, identity and correction metadata for traceability, but do not require a reviewer or a `verified` state for announcement eligibility.
+- Continue validating record structure, dates, source URLs, event identity and duplicate claims. Structural validation must not reintroduce a review/approval gate.
+- CI compiles the Python files, runs identity regression tests, validates event records and checks claim-ID uniqueness on every push and pull request.
 
 
 ## Schema v2 and validation controls
@@ -86,7 +82,7 @@ The current event list is only partially populated. It is not yet a complete ann
 - Each event has an explicit source claim: authority, source URL where available, source label, source region, and date basis.
 - Missing source years remain null; they are never guessed from the event date.
 - Event identity and announcement grouping are separate. Records are not merged merely because titles or event IDs match.
-- A reviewer must explicitly set \`identity_status: "verified"\` and \`review_status: "verified"\`, provide a verification method, reviewer, timestamp, and (when appropriate) an \`announcement_group_id\` before an event can be announced.
+- Identity and review metadata are retained for audit only and are not manual announcement approvals.
 - Legacy records remain unverified. Extracted source metadata is not proof that a date is correct.
 - Dataset validation checks claim-ID uniqueness, schema, parent existence, self-parent links, parent cycles, and unsafe reuse of unreviewed identities.
 - Run \`python -m event_logic --validate events.json\` to validate the calendar file.
@@ -115,7 +111,7 @@ Generated data includes sunrise/sunset, tithi, paksha, nakṣatra, amānta māsa
 
 `festival_rules.json` is the separate rule registry. Each rule must carry the issuing authority, source URL, region, and explicit date-selection conditions, including local sunrise/tithi/nakṣatra handling. The registry intentionally starts empty. A generic Panchanga engine cannot decide every Maṭham's Thirunakṣatram, Jayanti or temple utsavam conventions.
 
-The system's automation policy is fail-closed: generated Panchanga facts and any future rule-derived candidates remain unverified until the relevant Sampradāya/temple rule has been sourced and approved. The generator never upgrades a candidate to verified and never announces a festival solely because a tithi or nakṣatra matched. This prevents confidently publishing the wrong religious date.
+The system's announcement policy follows the owner's scope rules: review flags and manual approval are not gates. Preserve provenance and source-specific date claims, and exclude only Ekādaśī, Dvādaśī and unrelated non-Vaiṣṇava observances.
 
 The first milestone is automated astronomical data generation. The next milestone is populating the rule registry from the actual Parakāla, TTD and Bhadrachalam annual calendars, then adding source-specific calendar adapters. Public source monitoring is already separate and does not treat a page change as a verified correction.
 
