@@ -207,9 +207,8 @@ def select_announcements(events: list[dict], target_date: str) -> list[dict]:
     grouped={}
     for event in events:
         if event["date"]!=target_date or is_excluded(event): continue
-        # Only manually verified records are eligible for announcement.
-        if event["review_status"] != "verified": continue
-        if event["identity_status"] not in {"verified","needs_review"}: continue
+        # Per owner policy, review/approval states never gate eligible announcements.
+        # Exclusion is limited to Ekadashi, Dwadashi and unrelated observances.
         source_url=event.get("source_url")
         if not isinstance(source_url,str) or urlparse(source_url).scheme not in {"http","https"} or not urlparse(source_url).netloc: continue
         key=announcement_key(event)
